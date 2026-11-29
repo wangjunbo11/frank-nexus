@@ -35,7 +35,47 @@
     ],
     "url": "https://doi.org/10.1016/S1573-4412(01)05012-7",
     "usedIn": [
-      "chapter-7-intro"
+      "chapter-7-section-1"
+    ]
+  },
+  {
+    "id": "ref-913af6138932",
+    "text": "Burke, M., & Emerick, K. (2016). Adaptation to climate change: Evidence from US agriculture. American Economic Journal: Economic Policy, 8(3), 106–140. https://doi.org/10.1257/pol.20130025",
+    "author": "Burke",
+    "year": "2016",
+    "aliases": [
+      "Burke"
+    ],
+    "url": "https://doi.org/10.1257/pol.20130025",
+    "usedIn": [
+      "chapter-7-section-3"
+    ]
+  },
+  {
+    "id": "ref-9b9d333a8408",
+    "text": "Butts, K. (2021). Difference-in-differences estimation with spatial spillovers [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2105.03737",
+    "author": "Butts",
+    "year": "2021",
+    "aliases": [
+      "Butts"
+    ],
+    "url": "https://doi.org/10.48550/arXiv.2105.03737",
+    "usedIn": [
+      "chapter-7-section-5"
+    ]
+  },
+  {
+    "id": "ref-a48de543650c",
+    "text": "Callaway, B., & Sant’Anna, P. H. C. (2021). Difference-in-differences with multiple time periods. Journal of Econometrics, 225(2), 200–230. https://doi.org/10.1016/j.jeconom.2020.12.001",
+    "author": "Callaway",
+    "year": "2021",
+    "aliases": [
+      "Callaway"
+    ],
+    "url": "https://doi.org/10.1016/j.jeconom.2020.12.001",
+    "usedIn": [
+      "chapter-7-section-4",
+      "chapter-7-section-5"
     ]
   },
   {
@@ -132,6 +172,19 @@
     "usedIn": []
   },
   {
+    "id": "ref-76127da8886f",
+    "text": "Goodman-Bacon, A. (2021). Difference-in-differences with variation in treatment timing. Journal of Econometrics, 225(2), 254–277. https://doi.org/10.1016/j.jeconom.2021.03.014",
+    "author": "Goodman-Bacon",
+    "year": "2021",
+    "aliases": [
+      "Goodman-Bacon"
+    ],
+    "url": "https://doi.org/10.1016/j.jeconom.2021.03.014",
+    "usedIn": [
+      "chapter-7-section-4"
+    ]
+  },
+  {
     "id": "ref-4ad5667c200d",
     "text": "Grafton, R. Q., Williams, J., Perry, C. J., Molle, F., Ringler, C., Steduto, P., Udall, B., Wheeler, S. A., Wang, Y., Garrick, D., & Allen, R. G. (2018). The paradox of irrigation efficiency. Science, 361(6404), 748–750. https://doi.org/10.1126/science.aat9314",
     "author": "Grafton",
@@ -191,6 +244,19 @@
     "usedIn": []
   },
   {
+    "id": "ref-d121173ea49e",
+    "text": "Hultgren, A., Carleton, T., Delgado, M., Gergel, D. R., Greenstone, M., Houser, T., Hsiang, S., Jina, A., Kopp, R. E., Malevich, S. B., McCusker, K. E., Mayer, T., Nath, I., Rising, J., Rode, A., & Yuan, J. (2025). Impacts of climate change on global agriculture accounting for adaptation. Nature, 642(8068), 644–652. https://doi.org/10.1038/s41586-025-09085-w",
+    "author": "Hultgren",
+    "year": "2025",
+    "aliases": [
+      "Hultgren"
+    ],
+    "url": "https://doi.org/10.1038/s41586-025-09085-w",
+    "usedIn": [
+      "chapter-7-section-3"
+    ]
+  },
+  {
     "id": "ref-b1c8d7fa92d5",
     "text": "Li, H., Zhao, R., Xiao, L., Xie, Z., Xu, W., Shan, W., Liang, X., & Jin, X. (2026). Dynamic Bayesian modeling and optimization of agricultural water–energy–food–carbon systems under resource constraints: Evidence from the North China Plain. Agricultural Water Management, 335, Article 110748. https://doi.org/10.1016/j.agwat.2026.110748",
     "author": "Li",
@@ -214,6 +280,19 @@
     "url": "https://doi.org/10.1007/s13201-026-02992-x",
     "usedIn": [
       "chapter-3-section-2"
+    ]
+  },
+  {
+    "id": "ref-f04624f2e411",
+    "text": "Liu, J., Umer, M., Zhao, J., Li, Q., & Qu, M. (2025). Does water rights trading cause economic losses from agricultural water scarcity? Evidence from 264 Chinese cities. Agricultural Water Management, 307, Article 109233. https://doi.org/10.1016/j.agwat.2024.109233",
+    "author": "Liu",
+    "year": "2025",
+    "aliases": [
+      "Liu"
+    ],
+    "url": "https://doi.org/10.1016/j.agwat.2024.109233",
+    "usedIn": [
+      "chapter-7-section-5"
     ]
   },
   {
@@ -320,7 +399,7 @@
     ],
     "url": "https://doi.org/10.1088/1748-9326/ae90c4",
     "usedIn": [
-      "chapter-7-intro"
+      "chapter-7-section-1"
     ]
   },
   {
@@ -347,6 +426,36 @@
     "url": "https://doi.org/10.1038/nature08238",
     "usedIn": [
       "chapter-3-section-3"
+    ]
+  },
+  {
+    "id": "ref-96a9ea460d50",
+    "text": "Schlenker, W., & Roberts, M. J. (2009). Nonlinear temperature effects indicate severe damages to U.S. crop yields under climate change. Proceedings of the National Academy of Sciences, 106(37), 15594-15598. https://doi.org/10.1073/pnas.0906865106",
+    "author": "Schlenker",
+    "year": "2009",
+    "aliases": [
+      "Schlenker"
+    ],
+    "url": "https://doi.org/10.1073/pnas.0906865106",
+    "usedIn": [
+      "chapter-5-section-3",
+      "chapter-5-section-7",
+      "chapter-7-section-3"
+    ],
+    "verifiedSource": "https://api.crossref.org/works/10.1073%2Fpnas.0906865106",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-2bded172733b",
+    "text": "Schroeder, J. P. (2007). Target-density weighting interpolation and uncertainty evaluation for temporal analysis of census data. Geographical Analysis, 39(3), 311–335. https://doi.org/10.1111/j.1538-4632.2007.00706.x",
+    "author": "Schroeder",
+    "year": "2007",
+    "aliases": [
+      "Schroeder"
+    ],
+    "url": "https://doi.org/10.1111/j.1538-4632.2007.00706.x",
+    "usedIn": [
+      "chapter-7-section-2"
     ]
   },
   {
@@ -583,22 +692,6 @@
       "chapter-5-section-2"
     ],
     "verifiedSource": "https://api.crossref.org/works/10.1016%2FS1161-0301%2802%2900107-7",
-    "origin": "网站补充核对"
-  },
-  {
-    "id": "ref-96a9ea460d50",
-    "text": "Schlenker, W., & Roberts, M. J. (2009). Nonlinear temperature effects indicate severe damages to U.S. crop yields under climate change. Proceedings of the National Academy of Sciences, 106(37), 15594-15598. https://doi.org/10.1073/pnas.0906865106",
-    "author": "Schlenker",
-    "year": "2009",
-    "aliases": [
-      "Schlenker"
-    ],
-    "url": "https://doi.org/10.1073/pnas.0906865106",
-    "usedIn": [
-      "chapter-5-section-3",
-      "chapter-5-section-7"
-    ],
-    "verifiedSource": "https://api.crossref.org/works/10.1073%2Fpnas.0906865106",
     "origin": "网站补充核对"
   }
 ]
