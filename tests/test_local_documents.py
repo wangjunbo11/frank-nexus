@@ -37,4 +37,9 @@ class ReviewImportTests(unittest.TestCase):
   refs=['Food and Agriculture Organization of the United Nations. (2021). Water. https://doi.org/10.1/fao',*self.refs()]
   a,b,c=self.parse(self.source('FAO（2021）提出节水建议。',refs))
   self.assertEqual(c['linkedReferences'],1)
+ def test_ipcc_alias_maps_to_corporate_author(self):
+  refs=['Intergovernmental Panel on Climate Change. (2022). Impacts. https://doi.org/10.1/ipcc',*self.refs()]
+  a,b,c=self.parse(self.source('IPCC（2022）讨论适应不当。',refs,True))
+  self.assertEqual(c['linkedReferences'],1)
+  self.assertEqual(c['unmatched'],[])
 if __name__=='__main__':unittest.main()

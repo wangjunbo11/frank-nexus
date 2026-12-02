@@ -2212,5 +2212,143 @@
     "source": "云端课程Day41推荐；原始来源独立核验",
     "note": "正式期刊论文为2019年；所链arXiv作者版本最后修订于2018年，不混淆版本状态。",
     "added": "2026-11-28"
+  },
+  {
+    "id": "L042",
+    "title": "Irrigation and Climate Change: Long-Run Adaptation and Its Externalities",
+    "year": 2026,
+    "journal": "Journal of the Association of Environmental and Resource Economists",
+    "url": "https://doi.org/10.1086/741141",
+    "authors": [
+      "Charles A. Taylor"
+    ],
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "气候变化",
+      "农食系统"
+    ],
+    "summary": "考察长期干旱变化与灌溉扩张之间的联系，并讨论农业适应对含水层与土壤的潜在代价。",
+    "abstract": {
+      "text": "考察长期干旱变化与灌溉扩张之间的联系，并讨论农业适应对含水层与土壤的潜在代价。",
+      "kind": "中文概述",
+      "source": "https://doi.org/10.1086/741141"
+    },
+    "analysis": {
+      "background": "灌溉能减轻农业气候风险，但其水资源代价也影响长期粮食安全。",
+      "methods": "利用全球网格及美国县级数据，结合1960—2005年长差分与十年尺度面板，考察气候变化、地下水开发条件与灌溉变化。",
+      "conclusions": "干旱加剧与具有地下水潜力地区的灌溉扩张相关；卫星与盐渍化证据提示潜在环境代价，不能将补充关联分析直接解释为已识别的因果外部性。",
+      "implications": "评估灌溉适应时，同时追踪粮食收益、地下水存量与能源投入；新增资源消耗本身不足以判定适应不当。"
+    },
+    "added": "2026-12-02",
+    "relatedDataIds": [
+      "D012"
+    ],
+    "links": [
+      {
+        "label": "论文数据",
+        "url": "https://doi.org/10.7910/DVN/OZMN66"
+      }
+    ],
+    "status": "正式发表"
+  },
+  {
+    "id": "L043",
+    "title": "The Shadow Price of Irrigation Water in Major Groundwater-Depleting Countries",
+    "year": 2019,
+    "journal": "Water Resources Research",
+    "url": "https://doi.org/10.1029/2018WR023086",
+    "authors": [
+      "Marc F. P. Bierkens",
+      "Stijn Reinhard",
+      "Jens A. de Bruijn",
+      "Willeke Veninga",
+      "Yoshihide Wada"
+    ],
+    "categories": [
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "气候变化",
+      "农食系统"
+    ],
+    "summary": "将作物经济统计与水文模型耗水数据结合，通过生产函数估计灌溉水的边际生产价值。",
+    "abstract": {
+      "text": "将作物经济统计与水文模型耗水数据结合，通过生产函数估计灌溉水的边际生产价值。",
+      "kind": "中文概述",
+      "source": "https://doi.org/10.1029/2018WR023086"
+    },
+    "analysis": {
+      "background": "现实水价往往不充分体现稀缺性，需要分析不同作物用水的边际经济价值。",
+      "methods": "按国家和作物组织面板，将PCR-GLOBWB耗水估计与产量、价格结合，估计生产函数并计算边际价值，开展跨作物配置分析。",
+      "conclusions": "部分国家的作物间影子价格差异较大，提示配置改善空间；结果依赖生产函数、数据与配置假设。",
+      "implications": "可连接水文过程与农业经济分析。边际生产价值不同于社会最优水价，也未完整计入跨期稀缺成本与外部性。"
+    },
+    "added": "2026-12-02",
+    "relatedDataIds": [
+      "D013"
+    ],
+    "links": [
+      {
+        "label": "论文数据",
+        "url": "https://doi.org/10.5281/zenodo.2566506"
+      }
+    ],
+    "status": "正式发表"
+  },
+  {
+    "id": "D012",
+    "title": "灌溉与气候变化：论文复现数据",
+    "url": "https://doi.org/10.7910/DVN/OZMN66",
+    "year": 2026,
+    "categories": [
+      "数据资源"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "datasetType": "论文数据集",
+    "relatedLiteratureIds": [
+      "L042"
+    ],
+    "summary": "论文出版社明确链接的Harvard Dataverse数据入口，服务于长期灌溉适应研究。下载文件、许可与版本以存储库说明为准。",
+    "added": "2026-12-02",
+    "links": [
+      {
+        "label": "关联论文",
+        "url": "https://doi.org/10.1086/741141"
+      }
+    ],
+    "status": "论文官方关联数据入口"
+  },
+  {
+    "id": "D013",
+    "title": "灌溉水影子价格：生产函数面板数据",
+    "url": "https://zenodo.org/records/2566506",
+    "year": 2019,
+    "categories": [
+      "数据资源"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "datasetType": "论文数据集",
+    "relatedLiteratureIds": [
+      "L043"
+    ],
+    "summary": "11个主要地下水耗竭国家的作物面板，含柑橘、玉米、马铃薯、水稻和小麦表格及说明文件，用于灌溉水边际生产价值估计。",
+    "added": "2026-12-02",
+    "links": [
+      {
+        "label": "关联论文",
+        "url": "https://doi.org/10.1029/2018WR023086"
+      }
+    ],
+    "status": "论文官方关联数据入口"
   }
 ]

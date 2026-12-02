@@ -26,6 +26,33 @@
     "usedIn": []
   },
   {
+    "id": "ref-2b8568cfe646",
+    "text": "Athey, S., Tibshirani, J., & Wager, S. (2019). Generalized random forests. The Annals of Statistics, 47(2), 1148–1178. https://doi.org/10.1214/18-AOS1709",
+    "author": "Athey",
+    "year": "2019",
+    "aliases": [
+      "Athey"
+    ],
+    "url": "https://doi.org/10.1214/18-AOS1709",
+    "usedIn": [
+      "chapter-7-section-6",
+      "chapter-7-section-7"
+    ]
+  },
+  {
+    "id": "ref-a2c21e85949f",
+    "text": "Bierkens, M. F. P., Reinhard, S., de Bruijn, J. A., Veninga, W., & Wada, Y. (2019). The shadow price of irrigation water in major groundwater-depleting countries. Water Resources Research, 55(5), 4266–4287. https://doi.org/10.1029/2018WR023086",
+    "author": "Bierkens",
+    "year": "2019",
+    "aliases": [
+      "Bierkens"
+    ],
+    "url": "https://doi.org/10.1029/2018WR023086",
+    "usedIn": [
+      "chapter-8-section-2"
+    ]
+  },
+  {
     "id": "ref-d4ef9c867263",
     "text": "Bound, J., Brown, C., & Mathiowetz, N. (2001). Measurement error in survey data. In J. J. Heckman & E. E. Leamer (Eds.), Handbook of econometrics (Vol. 5, pp. 3705–3843). Elsevier. https://doi.org/10.1016/S1573-4412(01)05012-7",
     "author": "Bound",
@@ -75,7 +102,9 @@
     "url": "https://doi.org/10.1016/j.jeconom.2020.12.001",
     "usedIn": [
       "chapter-7-section-4",
-      "chapter-7-section-5"
+      "chapter-7-section-5",
+      "chapter-7-section-6",
+      "chapter-7-section-7"
     ]
   },
   {
@@ -90,6 +119,19 @@
     "usedIn": [
       "chapter-3-section-5",
       "chapter-3-section-7"
+    ]
+  },
+  {
+    "id": "ref-af13c15dd9a5",
+    "text": "Chernozhukov, V., Chetverikov, D., Demirer, M., Duflo, E., Hansen, C., Newey, W., & Robins, J. (2018). Double/debiased machine learning for treatment and structural parameters. The Econometrics Journal, 21(1), C1–C68. https://doi.org/10.1111/ectj.12097",
+    "author": "Chernozhukov",
+    "year": "2018",
+    "aliases": [
+      "Chernozhukov"
+    ],
+    "url": "https://doi.org/10.1111/ectj.12097",
+    "usedIn": [
+      "chapter-7-section-6"
     ]
   },
   {
@@ -194,7 +236,8 @@
     ],
     "url": "https://doi.org/10.1126/science.aat9314",
     "usedIn": [
-      "chapter-3-section-2"
+      "chapter-3-section-2",
+      "chapter-8-section-1"
     ]
   },
   {
@@ -253,7 +296,22 @@
     ],
     "url": "https://doi.org/10.1038/s41586-025-09085-w",
     "usedIn": [
-      "chapter-7-section-3"
+      "chapter-7-section-3",
+      "chapter-7-section-7"
+    ]
+  },
+  {
+    "id": "ref-ee41a6899a8f",
+    "text": "Intergovernmental Panel on Climate Change. (2022). Climate change 2022: Impacts, adaptation and vulnerability. Cambridge University Press. https://doi.org/10.1017/9781009325844",
+    "author": "Intergovernmental Panel on Climate Change",
+    "year": "2022",
+    "aliases": [
+      "Intergovernmental Panel on Climate Change",
+      "IPCC"
+    ],
+    "url": "https://doi.org/10.1017/9781009325844",
+    "usedIn": [
+      "chapter-8-section-1"
     ]
   },
   {
@@ -292,7 +350,8 @@
     ],
     "url": "https://doi.org/10.1016/j.agwat.2024.109233",
     "usedIn": [
-      "chapter-7-section-5"
+      "chapter-7-section-5",
+      "chapter-7-section-7"
     ]
   },
   {
@@ -399,7 +458,8 @@
     ],
     "url": "https://doi.org/10.1088/1748-9326/ae90c4",
     "usedIn": [
-      "chapter-7-section-1"
+      "chapter-7-section-1",
+      "chapter-7-section-7"
     ]
   },
   {
@@ -455,7 +515,8 @@
     ],
     "url": "https://doi.org/10.1111/j.1538-4632.2007.00706.x",
     "usedIn": [
-      "chapter-7-section-2"
+      "chapter-7-section-2",
+      "chapter-7-section-7"
     ]
   },
   {
@@ -526,6 +587,32 @@
     ]
   },
   {
+    "id": "ref-5c5b4b9cc97f",
+    "text": "Taylor, C. A. (2026). Irrigation and climate change: Long-run adaptation and its externalities. Journal of the Association of Environmental and Resource Economists, 13(4), 935–973. https://doi.org/10.1086/741141",
+    "author": "Taylor",
+    "year": "2026",
+    "aliases": [
+      "Taylor"
+    ],
+    "url": "https://doi.org/10.1086/741141",
+    "usedIn": [
+      "chapter-8-section-1"
+    ]
+  },
+  {
+    "id": "ref-96ec9e3ed416",
+    "text": "Tilmant, A., Pinte, D., & Goor, Q. (2008). Assessing marginal water values in multipurpose multireservoir systems via stochastic programming. Water Resources Research, 44(12), Article W12431. https://doi.org/10.1029/2008WR007024",
+    "author": "Tilmant",
+    "year": "2008",
+    "aliases": [
+      "Tilmant"
+    ],
+    "url": "https://doi.org/10.1029/2008WR007024",
+    "usedIn": [
+      "chapter-8-section-2"
+    ]
+  },
+  {
     "id": "ref-a435b6c8e911",
     "text": "Vinca, A., Parkinson, S., Byers, E., Burek, P., Khan, Z., Krey, V., Diuana, F. A., Wang, Y., Ilyas, A., Köberle, A. C., Staffell, I., Pfenninger, S., Muhammad, A., Rowe, A., Schaeffer, R., Rao, N. D., Wada, Y., Djilali, N., & Riahi, K. (2020). The NExus Solutions Tool (NEST) v1.0: An open platform for optimizing multi-scale energy–water–land system transformations. Geoscientific Model Development, 13(3), 1095–1121. https://doi.org/10.5194/gmd-13-1095-2020",
     "author": "Vinca",
@@ -537,6 +624,19 @@
     "usedIn": [
       "chapter-6-section-6",
       "chapter-6-section-7"
+    ]
+  },
+  {
+    "id": "ref-cb22621862eb",
+    "text": "Wager, S., & Athey, S. (2018). Estimation and inference of heterogeneous treatment effects using random forests. Journal of the American Statistical Association, 113(523), 1228–1242. https://doi.org/10.1080/01621459.2017.1319839",
+    "author": "Wager",
+    "year": "2018",
+    "aliases": [
+      "Wager"
+    ],
+    "url": "https://doi.org/10.1080/01621459.2017.1319839",
+    "usedIn": [
+      "chapter-7-section-6"
     ]
   },
   {
