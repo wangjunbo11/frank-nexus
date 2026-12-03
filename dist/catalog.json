@@ -946,7 +946,7 @@
     "id": "D000",
     "title": "FAOSTAT",
     "url": "https://www.fao.org/faostat/en/",
-    "summary": "农业生产、贸易、投入与农业排放；需逐表核对单位、覆盖年份及许可。",
+    "summary": "全球农业生产、贸易、投入与农业排放统计。补充核对土地利用域：国家年度数据，2026年7月发布的统计简报覆盖2001—2024年，含土地利用与灌溉等资源指标。",
     "categories": [
       "数据资源"
     ],
@@ -954,10 +954,37 @@
       "农食系统"
     ],
     "year": 0,
-    "status": "官方入口·内容待复核",
+    "status": "官方数据库与土地利用域说明已核对",
     "journal": "数据目录",
     "note": "此处提供数据入口，不托管数据文件；覆盖范围与使用许可请查阅官网。",
-    "datasetType": "公开数据集"
+    "datasetType": "公开数据集",
+    "updated": "2026-12-03",
+    "dataDetails": {
+      "提供机构": "联合国粮农组织（FAO）。",
+      "主要变量": "总库包括农业生产、贸易、投入和排放等；此次重点核对Land Use域的44类土地利用、灌溉及农业活动，以及5类相关指标。",
+      "覆盖与频率": "土地利用域为全球国家年度统计；本次核对的发布简报分析2001—2024年，不代表各域或每项变量均有相同起止年。",
+      "版本与发布": "土地利用域官方发布日为2026年7月17日，年度更新。2026年12月发布日历仍有待发布项目，未将计划日期当作已发布数据。",
+      "许可与访问": "官方网页与下载入口开放；通常适用CC BY 4.0及FAO数据库附加条款，单项元数据另有规定时从其规定。",
+      "适用边界": "适合国家资源结构、农业变化及跨国比较；国家年度土地利用无法替代含水层或县域实际地下水开采、补给和耗水资料。"
+    },
+    "links": [
+      {
+        "label": "土地利用数据域",
+        "url": "https://www.fao.org/faostat/en/#data/RL"
+      },
+      {
+        "label": "土地利用2026年7月发布说明",
+        "url": "https://www.fao.org/statistics/events/events-detail/land-use.-july-2026-update/en"
+      },
+      {
+        "label": "FAO统计数据库许可",
+        "url": "https://www.fao.org/contact-us/terms/db-terms-of-use/"
+      },
+      {
+        "label": "官方数据发布日历",
+        "url": "https://www.fao.org/statistics/data-releases"
+      }
+    ]
   },
   {
     "id": "D001",
@@ -2350,5 +2377,156 @@
       }
     ],
     "status": "论文官方关联数据入口"
+  },
+  {
+    "id": "L044",
+    "title": "Ending groundwater overdraft without affecting food security",
+    "year": 2024,
+    "journal": "Nature Sustainability",
+    "url": "https://doi.org/10.1038/s41893-024-01376-w",
+    "authors": [
+      "Nicostrato Perez",
+      "Vartika Singh",
+      "Claudia Ringler",
+      "Hua Xie",
+      "Tingju Zhu",
+      "Edwin H. Sutanudjaja",
+      "Karen G. Villholth"
+    ],
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "粮食安全",
+      "农食系统",
+      "气候变化"
+    ],
+    "summary": "通过气候—水资源—粮食系统情景模型，比较停止地下水超采及配套技术、雨水管理和膳食变化的粮食安全影响。",
+    "abstract": {
+      "text": "研究模拟地下水保护对农业市场和饥饿风险的影响，指出技术进步与降水利用改善可缓解资源保护的短期权衡；结果是条件性情景投影。",
+      "kind": "中文概述",
+      "source": "https://www.nature.com/articles/s41893-024-01376-w"
+    },
+    "analysis": {
+      "background": "农业依赖地下水，但持续超采削弱未来生产能力。保护资源时需要同时考虑食品可负担性和农业调整。",
+      "methods": "在IMPACT气候—水资源—粮食模型中比较基准、停止超采及生产率、降水管理、消费调整等配套情景，允许生产、贸易和价格响应。",
+      "conclusions": "模型显示，缺少配套措施的地下水保护会提高粮价并增加2050年饥饿风险；研发与降水管理可缓解多数不利影响。该结果依赖未来气候、技术和市场假设。",
+      "implications": "将资源约束与粮食市场、农户转型支持共同评价。停止新增超采不等于恢复已损失储量，情景结果不能充当政策因果效应。"
+    },
+    "reading": [
+      {
+        "title": "研究设计与结果解释",
+        "paragraphs": [
+          "作者以全球系统情景模型连接水文约束、作物生产及农业市场，预测期限至2050年；比较政策组合，而非估计已实施政策的平均处理效应。",
+          "地下水限制可能通过减产、价格与贸易向资源所在地以外传导。跨地区粮食供给与消费者福利，是区别于单一流域取水优化的重要环节。"
+        ]
+      },
+      {
+        "title": "数据、代码与复现边界",
+        "paragraphs": [
+          "论文Data availability引用二手数据，指向IFPRI IMPACT项目与模型说明。该声明提及Harvard Dataverse，但正文超链接实际仍指向模型项目；这里保留原始入口，不将其描述为已找到完整数据包。",
+          "Code availability说明代码需向作者索取，分析使用GAMS 45。未获得代码、原始输入和情景配置前，不能声称完整复现。"
+        ]
+      },
+      {
+        "title": "Nexus研究迁移",
+        "paragraphs": [
+          "区域应用需补充含水层补给、开采、作物响应、替代水源与转型成本资料。将水位变化换算为存量时，需要给水度或储水系数及适当水文边界。",
+          "经济评价可进一步纳入抽水扬程、能源投入和代际福利；这些是可扩展研究方向，并非本论文已经完整识别的结果。"
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "正式开放全文",
+        "url": "https://www.nature.com/articles/s41893-024-01376-w"
+      },
+      {
+        "label": "作者机构文献档案",
+        "url": "https://research-portal.uu.nl/en/publications/ending-groundwater-overdraft-without-affecting-food-security/"
+      },
+      {
+        "label": "IMPACT模型与数据说明入口",
+        "url": "https://www.ifpri.org/project/ifpri-impact-model/"
+      }
+    ],
+    "status": "正式发表",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "P110",
+    "title": "地下水管理条例",
+    "url": "https://app.www.gov.cn/govdata/gov/202111/09/477980/article.html",
+    "year": 2021,
+    "categories": [
+      "政策报告"
+    ],
+    "scope": "国内政策",
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "summary": "国务院令第748号，自2021年12月1日起施行。规定地下水取水总量与水位控制、禁止和限制开采区、超采综合治理及监测管理。",
+    "status": "官方发布说明已核对",
+    "added": "2026-12-03",
+    "note": "链接为国务院发布说明；具体适用以法规正式文本及有效配套规则为准。"
+  },
+  {
+    "id": "C005",
+    "title": "华北地下水超采综合治理：资源恢复与农业调整",
+    "url": "https://www.jingtai.gov.cn/zfxxgk/bmhxzxxgk/xzfzcbmzsjgml/xswj/fdzdgknr/hygq/art/2026/art_811a23b511a948abb9b1bc14b86e47b6.html",
+    "year": 2026,
+    "categories": [
+      "现实案例"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "粮食安全"
+    ],
+    "summary": "国新办2026年1月9日发布会报告，通过节水控水、水源置换、生态补水等综合措施，2025年底华北治理区浅层、深层地下水位较2020年分别回升3.76米、7.65米。属于官方报告的区域状态变化，不能单独归因于某项政策或等同于储量完全恢复。",
+    "status": "政府门户发布会实录已核对",
+    "added": "2026-12-03",
+    "note": "地区：华北治理区；问题：地下水超采与农业供水约束。经济机制包括替代供水、开采约束与生产调整成本；需另行评价农户收入、粮食产出及能源代价。",
+    "links": [
+      {
+        "label": "地下水管理制度",
+        "url": "https://app.www.gov.cn/govdata/gov/202111/09/477980/article.html"
+      }
+    ]
+  },
+  {
+    "id": "D014",
+    "title": "IGRAC GGIS：全球地下水监测与空间数据",
+    "url": "https://ggis.un-igrac.org/about/background/",
+    "year": 0,
+    "categories": [
+      "数据资源"
+    ],
+    "datasetType": "公开数据集",
+    "tags": [
+      "Nexus",
+      "气候变化",
+      "农食系统"
+    ],
+    "summary": "IGRAC维护的全球地下水信息平台，提供地图图层、文档、井点和地下水监测数据。可用于区域水位趋势及资源风险分析，覆盖与许可需逐记录核对。",
+    "dataDetails": {
+      "机构与产品": "International Groundwater Resources Assessment Centre（IGRAC）；Global Groundwater Information System（GGIS），整合原GGMN监测数据入口。",
+      "主要变量": "井点资料、地下水监测序列、相关地图图层与文档；实际变量依具体资源记录。",
+      "覆盖与分辨率": "面向全球共享，监测记录为井点数据，地图分辨率依图层；不能假定全球均匀覆盖或完整中国县域样本。",
+      "时间与频率": "每个站点起止时间、采样频率不同，须检查所选记录；平台未提供适用于全部资源的统一覆盖期。",
+      "版本与发布日期": "官方背景页注明当前平台世代于2021年1月上线；这是平台信息，并非所有数据的版本日期。此次为新收录入口，不声称新发布数据。",
+      "许可与访问": "官方说明地图、井点与监测资料开放访问，无需注册读取；具体许可依数据记录，不能将平台开放等同于全部数据采用同一许可证。",
+      "研究边界": "适合监测井趋势、区域比较及数据可用性审查；水位不是地下水开采量，也不能未经水文参数转换直接当作储量。"
+    },
+    "links": [
+      {
+        "label": "数据访问说明",
+        "url": "https://ggis.un-igrac.org/about/background/"
+      }
+    ],
+    "status": "官方平台说明已核对",
+    "added": "2026-12-03"
   }
 ]

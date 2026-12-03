@@ -42,4 +42,9 @@ class ReviewImportTests(unittest.TestCase):
   a,b,c=self.parse(self.source('IPCC（2022）讨论适应不当。',refs,True))
   self.assertEqual(c['linkedReferences'],1)
   self.assertEqual(c['unmatched'],[])
+ def test_unesco_and_state_council_citations_link(self):
+  refs=['UNESCO. (2022). Groundwater. https://unesco.org/report',"State Council of the People's Republic of China. (2021). Groundwater. https://gov.cn/report",*self.refs()]
+  a,b,c=self.parse(self.source('UNESCO（2022）与国务院（2021）提供资料。',refs,True))
+  self.assertEqual(c['linkedReferences'],2)
+  self.assertEqual(c['ambiguous'],[])
 if __name__=='__main__':unittest.main()

@@ -13,7 +13,7 @@ def year_of(text):
  return m.group(1) if m else None
 
 def is_reference(text):
- return bool(year_of(text) and (re.match(r'^[A-ZÀ-Ž][^,\n]{1,65},\s*[A-ZÀ-Ž]\.',text) or re.match(r'^(Food and Agriculture Organization|Intergovernmental Panel on Climate Change)',text)))
+ return bool(year_of(text) and (re.match(r'^[A-ZÀ-Ž][^,\n]{1,65},\s*[A-ZÀ-Ž]\.',text) or re.match(r"^(Food and Agriculture Organization|Intergovernmental Panel on Climate Change|International Groundwater Resources Assessment Centre|UNESCO|State Council of the People's Republic of China)",text)))
 
 def import_review(path,supplements=None):
  body=E.fromstring(zipfile.ZipFile(path).read('word/document.xml')).find('w:body',NS);els=list(body);texts=[text_of(e) for e in els]
@@ -40,6 +40,8 @@ def import_review(path,supplements=None):
     aliases=[surname]
     if author.startswith('Food and Agriculture Organization'):aliases+=['FAO']
     if author.startswith('Intergovernmental Panel on Climate Change'):aliases+=['IPCC']
+    if author.startswith('State Council'):aliases+=['国务院']
+    if author.startswith('International Groundwater Resources Assessment Centre'):aliases+=['IGRAC']
     key=url.lower() if url else norm(entry)
     refs.append({'id':'ref-'+hashlib.sha256(key.encode()).hexdigest()[:12],'text':entry.strip(),'author':surname,'year':year,'aliases':aliases,'url':url,'usedIn':[]})
  # De-duplicate by stable DOI/URL or complete bibliographic entry.

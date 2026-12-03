@@ -148,6 +148,19 @@
     ]
   },
   {
+    "id": "ref-dc2aec0c84c3",
+    "text": "Dalin, C., Wada, Y., Kastner, T., & Puma, M. J. (2017). Groundwater depletion embedded in international food trade. Nature, 543(7647), 700–704. https://doi.org/10.1038/nature21403",
+    "author": "Dalin",
+    "year": "2017",
+    "aliases": [
+      "Dalin"
+    ],
+    "url": "https://doi.org/10.1038/nature21403",
+    "usedIn": [
+      "chapter-8-section-3"
+    ]
+  },
+  {
     "id": "ref-0b49f00d44a4",
     "text": "Deylami, A., Hosseini-Yekani, S.-A., Zander, P., Abolhassani, L., Nejatiyanpour, E., & Sabouhi Sabouni, M. (2026). SSP-based multi-objective crop and irrigation allocation for sustainable water management in the Gorganroud watershed, Iran. Agricultural Water Management, 332, Article 110511. https://doi.org/10.1016/j.agwat.2026.110511",
     "author": "Deylami",
@@ -315,6 +328,33 @@
     ]
   },
   {
+    "id": "ref-4d4f219acec2",
+    "text": "International Groundwater Resources Assessment Centre. (n.d.). Global Groundwater Information System. https://ggis.un-igrac.org/about/background/",
+    "author": "International Groundwater Resources Assessment Centre",
+    "year": "n.d.",
+    "aliases": [
+      "International Groundwater Resources Assessment Centre",
+      "IGRAC"
+    ],
+    "url": "https://ggis.un-igrac.org/about/background/",
+    "usedIn": [
+      "chapter-8-section-3"
+    ]
+  },
+  {
+    "id": "ref-50f16cbaab24",
+    "text": "Jasechko, S., Seybold, H., Perrone, D., Fan, Y., Shamsudduha, M., Taylor, R. G., Fallatah, O., & Kirchner, J. W. (2024). Rapid groundwater decline and some cases of recovery in aquifers globally. Nature, 625(7996), 715–721. https://doi.org/10.1038/s41586-023-06879-8",
+    "author": "Jasechko",
+    "year": "2024",
+    "aliases": [
+      "Jasechko"
+    ],
+    "url": "https://doi.org/10.1038/s41586-023-06879-8",
+    "usedIn": [
+      "chapter-8-section-3"
+    ]
+  },
+  {
     "id": "ref-b1c8d7fa92d5",
     "text": "Li, H., Zhao, R., Xiao, L., Xie, Z., Xu, W., Shan, W., Liang, X., & Jin, X. (2026). Dynamic Bayesian modeling and optimization of agricultural water–energy–food–carbon systems under resource constraints: Evidence from the North China Plain. Agricultural Water Management, 335, Article 110748. https://doi.org/10.1016/j.agwat.2026.110748",
     "author": "Li",
@@ -463,6 +503,19 @@
     ]
   },
   {
+    "id": "ref-02a6411659f5",
+    "text": "Perez, N., Singh, V., Ringler, C., Xie, H., Zhu, T., Sutanudjaja, E. H., & Villholth, K. G. (2024). Ending groundwater overdraft without affecting food security. Nature Sustainability, 7, 1007–1017. https://doi.org/10.1038/s41893-024-01376-w",
+    "author": "Perez",
+    "year": "2024",
+    "aliases": [
+      "Perez"
+    ],
+    "url": "https://doi.org/10.1038/s41893-024-01376-w",
+    "usedIn": [
+      "chapter-8-section-3"
+    ]
+  },
+  {
     "id": "ref-0263a511cefd",
     "text": "Pradhan, P., Costa, L., Rybski, D., Lucht, W., & Kropp, J. P. (2017). A systematic study of Sustainable Development Goal (SDG) interactions. Earth's Future, 5(11), 1169–1179. https://doi.org/10.1002/2017EF000632",
     "author": "Pradhan",
@@ -548,6 +601,20 @@
     ]
   },
   {
+    "id": "ref-78e1fa398185",
+    "text": "State Council of the People's Republic of China. (2021). 地下水管理条例（国务院令第748号）. https://app.www.gov.cn/govdata/gov/202111/09/477980/article.html",
+    "author": "State Council of the People's Republic of China",
+    "year": "2021",
+    "aliases": [
+      "State Council of the People's Republic of China",
+      "国务院"
+    ],
+    "url": "https://app.www.gov.cn/govdata/gov/202111/09/477980/article.html",
+    "usedIn": [
+      "chapter-8-section-3"
+    ]
+  },
+  {
     "id": "ref-9cbb726320e6",
     "text": "Steduto, P., Hsiao, T. C., Raes, D., & Fereres, E. (2009). AquaCrop—The FAO crop model to simulate yield response to water: I. Concepts and underlying principles. Agronomy Journal, 101(3), 426–437. https://doi.org/10.2134/agronj2008.0139s",
     "author": "Steduto",
@@ -610,6 +677,19 @@
     "url": "https://doi.org/10.1029/2008WR007024",
     "usedIn": [
       "chapter-8-section-2"
+    ]
+  },
+  {
+    "id": "ref-64f0ec66c3db",
+    "text": "UNESCO. (2022). The United Nations world water development report 2022: Groundwater: Making the invisible visible. https://www.unesco.org/en/reports/wwdr/2022",
+    "author": "UNESCO",
+    "year": "2022",
+    "aliases": [
+      "UNESCO"
+    ],
+    "url": "https://www.unesco.org/en/reports/wwdr/2022",
+    "usedIn": [
+      "chapter-8-section-3"
     ]
   },
   {
