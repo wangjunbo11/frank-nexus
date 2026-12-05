@@ -2528,5 +2528,41 @@
     ],
     "status": "官方平台说明已核对",
     "added": "2026-12-03"
+  },
+  {
+    "id": "D015",
+    "title": "FAO食品价格指数（FFPI）",
+    "url": "https://www.fao.org/worldfoodsituation/foodpricesindex",
+    "year": 2026,
+    "categories": [
+      "数据资源"
+    ],
+    "datasetType": "公开数据集",
+    "tags": [
+      "粮食安全",
+      "农食系统",
+      "Nexus"
+    ],
+    "summary": "衡量国际食品商品价格篮子的月度变化，含谷物、植物油、乳制品、肉类和食糖分项。可用于研究全球价格冲击传导；不能直接替代国内零售价格或家庭食品负担指标。",
+    "dataDetails": {
+      "提供机构": "联合国粮农组织（FAO）。",
+      "变量与口径": "食品总指数与五类商品分项，采用2014—2016年出口份额权重；区分名义与实际指数。",
+      "覆盖与频率": "国际商品价格汇总，无栅格空间分辨率；月度与年度。官方提供1990年以来月度及年度文件，以及1961年以来年度文件，具体系列起止期以下载表为准。",
+      "版本与发布日期": "官方页面发布日为2026年12月4日，对应2026年11月观测期；历史值可能修订。",
+      "访问与许可": "官方提供Excel及CSV下载；按FAO统计数据库条款及所选文件元数据使用，通常为CC BY 4.0及附加条款。",
+      "适用边界": "适合作为全球农业市场价格背景。指数变化不能单独识别地下水政策、气候冲击或能源成本的因果影响；肉类近期指数包含预测及观测价格，可能修订。"
+    },
+    "links": [
+      {
+        "label": "月度名义指数CSV",
+        "url": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv?download=true"
+      },
+      {
+        "label": "FAO统计数据库使用条款",
+        "url": "https://www.fao.org/contact-us/terms/db-terms-of-use/"
+      }
+    ],
+    "status": "官方发布页与下载入口已核对",
+    "added": "2026-12-05"
   }
 ]
