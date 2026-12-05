@@ -13,7 +13,7 @@ def year_of(text):
  return m.group(1) if m else None
 
 def is_reference(text):
- return bool(year_of(text) and (re.match(r'^[A-ZÀ-Ž][^,\n]{1,65},\s*[A-ZÀ-Ž]\.',text) or re.match(r"^(Food and Agriculture Organization|Intergovernmental Panel on Climate Change|International Groundwater Resources Assessment Centre|UNESCO|State Council of the People's Republic of China)",text)))
+ return bool(year_of(text) and (re.match(r'^[A-ZÀ-Ž][^,\n]{1,65},\s*[A-ZÀ-Ž]\.',text) or re.match(r"^(Food and Agriculture Organization|Intergovernmental Panel on Climate Change|International Groundwater Resources Assessment Centre|National Academies of Sciences, Engineering, and Medicine|International Energy Agency|International Institute for Applied Systems Analysis|Joint Global Change Research Institute|UNESCO|State Council of the People's Republic of China)",text)))
 
 def import_review(path,supplements=None):
  body=E.fromstring(zipfile.ZipFile(path).read('word/document.xml')).find('w:body',NS);els=list(body);texts=[text_of(e) for e in els]
@@ -41,6 +41,8 @@ def import_review(path,supplements=None):
     if author.startswith('Food and Agriculture Organization'):aliases+=['FAO']
     if author.startswith('Intergovernmental Panel on Climate Change'):aliases+=['IPCC']
     if author.startswith('State Council'):aliases+=['国务院']
+    if author.startswith('National Academies'):aliases+=['NASEM']
+    if author.startswith('International Energy Agency'):aliases+=['IEA']
     if author.startswith('International Groundwater Resources Assessment Centre'):aliases+=['IGRAC']
     key=url.lower() if url else norm(entry)
     refs.append({'id':'ref-'+hashlib.sha256(key.encode()).hexdigest()[:12],'text':entry.strip(),'author':surname,'year':year,'aliases':aliases,'url':url,'usedIn':[]})
@@ -79,6 +81,8 @@ def import_review(path,supplements=None):
      if block['type']!='paragraph':continue
      text=block['text'];normalized=norm(text);matches={}
      for ref in refs:
+      # The old power-flexibility citation has not been tied to this AI report.
+      if s['id']=='chapter-4-section-3' and ref.get('url','').rstrip('/').endswith('key-questions-on-energy-and-ai'):continue
       for alias in ref['aliases']:
        pattern=r'(?<![a-zA-Z])'+re.escape(alias)+r'(?![a-zA-Z])[^。；;\n]{0,65}?[（(]\s*'+re.escape(ref['year'])+r'\s*[)）]'
        for m in re.finditer(pattern,text,re.I):matches.setdefault((m.start(),m.end()),[]).append(ref)

@@ -268,6 +268,19 @@
     ]
   },
   {
+    "id": "ref-d341e40cf859",
+    "text": "Haasnoot, M., Kwakkel, J. H., Walker, W. E., & ter Maat, J. (2013). Dynamic adaptive policy pathways: A method for crafting robust decisions for a deeply uncertain world. Global Environmental Change, 23(2), 485–498. https://doi.org/10.1016/j.gloenvcha.2012.12.006",
+    "author": "Haasnoot",
+    "year": "2013",
+    "aliases": [
+      "Haasnoot"
+    ],
+    "url": "https://doi.org/10.1016/j.gloenvcha.2012.12.006",
+    "usedIn": [
+      "chapter-8-section-6"
+    ]
+  },
+  {
     "id": "ref-f40100f31f1c",
     "text": "Hersbach, H., Bell, B., Berrisford, P., Hirahara, S., Horányi, A., Muñoz-Sabater, J., Nicolas, J., Peubey, C., Radu, R., Schepers, D., Simmons, A., Soci, C., Abdalla, S., Abellan, X., Balsamo, G., Bechtold, P., Biavati, G., Bidlot, J., Bonavita, M., . . . Thépaut, J.-N. (2020). The ERA5 global reanalysis. Quarterly Journal of the Royal Meteorological Society, 146(730), 1999–2049. https://doi.org/10.1002/qj.3803",
     "author": "Hersbach",
@@ -338,7 +351,34 @@
     ],
     "url": "https://doi.org/10.1017/9781009325844",
     "usedIn": [
-      "chapter-8-section-1"
+      "chapter-8-section-1",
+      "chapter-8-section-6"
+    ]
+  },
+  {
+    "id": "ref-5fe6e9b46dce",
+    "text": "International Energy Agency. (2025). Energy and AI. https://www.iea.org/reports/energy-and-ai",
+    "author": "International Energy Agency",
+    "year": "2025",
+    "aliases": [
+      "International Energy Agency",
+      "IEA"
+    ],
+    "url": "https://www.iea.org/reports/energy-and-ai",
+    "usedIn": []
+  },
+  {
+    "id": "ref-3d11c88555d2",
+    "text": "International Energy Agency. (2026). Key questions on energy and AI. https://www.iea.org/reports/key-questions-on-energy-and-ai",
+    "author": "International Energy Agency",
+    "year": "2026",
+    "aliases": [
+      "International Energy Agency",
+      "IEA"
+    ],
+    "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai",
+    "usedIn": [
+      "chapter-8-section-5"
     ]
   },
   {
@@ -356,6 +396,17 @@
     ]
   },
   {
+    "id": "ref-cc0e9d86d966",
+    "text": "International Institute for Applied Systems Analysis. (n.d.). Shared socioeconomic pathways scenario database. https://iiasa.ac.at/models-tools-data/ssp",
+    "author": "International Institute for Applied Systems Analysis",
+    "year": "n.d.",
+    "aliases": [
+      "International Institute for Applied Systems Analysis"
+    ],
+    "url": "https://iiasa.ac.at/models-tools-data/ssp",
+    "usedIn": []
+  },
+  {
     "id": "ref-50f16cbaab24",
     "text": "Jasechko, S., Seybold, H., Perrone, D., Fan, Y., Shamsudduha, M., Taylor, R. G., Fallatah, O., & Kirchner, J. W. (2024). Rapid groundwater decline and some cases of recovery in aquifers globally. Nature, 625(7996), 715–721. https://doi.org/10.1038/s41586-023-06879-8",
     "author": "Jasechko",
@@ -367,6 +418,17 @@
     "usedIn": [
       "chapter-8-section-3"
     ]
+  },
+  {
+    "id": "ref-9fcb845d341c",
+    "text": "Joint Global Change Research Institute. (n.d.). GCAM v5.1 documentation. https://jgcri.github.io/gcam-doc/v5.1/",
+    "author": "Joint Global Change Research Institute",
+    "year": "n.d.",
+    "aliases": [
+      "Joint Global Change Research Institute"
+    ],
+    "url": "https://jgcri.github.io/gcam-doc/v5.1/",
+    "usedIn": []
   },
   {
     "id": "ref-b1c8d7fa92d5",
@@ -464,6 +526,20 @@
     "usedIn": []
   },
   {
+    "id": "ref-49bd31897277",
+    "text": "National Academies of Sciences, Engineering, and Medicine. (2017). Valuing climate damages: Updating estimation of the social cost of carbon dioxide. The National Academies Press. https://doi.org/10.17226/24651",
+    "author": "National Academies of Sciences",
+    "year": "2017",
+    "aliases": [
+      "National Academies of Sciences",
+      "NASEM"
+    ],
+    "url": "https://doi.org/10.17226/24651",
+    "usedIn": [
+      "chapter-8-section-4"
+    ]
+  },
+  {
     "id": "ref-645ccdcb3740",
     "text": "Nilsson, M., Griggs, D., & Visbeck, M. (2016). Policy: Map the interactions between Sustainable Development Goals. Nature, 534(7607), 320–322. https://doi.org/10.1038/534320a",
     "author": "Nilsson",
@@ -540,6 +616,19 @@
     "url": "https://doi.org/10.1002/2017EF000632",
     "usedIn": [
       "chapter-2-section-3"
+    ]
+  },
+  {
+    "id": "ref-b62a6617790a",
+    "text": "Rennert, K., Errickson, F., Prest, B. C., Rennels, L., Newell, R. G., Pizer, W., Kingdon, C., Wingenroth, J., Cooke, R., Parthum, B., Smith, D., Cromar, K., Diaz, D., Moore, F. C., Müller, U. K., Plevin, R. J., Raftery, A. E., Ševčíková, H., Sheets, H., … Anthoff, D. (2022). Comprehensive evidence implies a higher social cost of CO₂. Nature, 610(7933), 687–692. https://doi.org/10.1038/s41586-022-05224-9",
+    "author": "Rennert",
+    "year": "2022",
+    "aliases": [
+      "Rennert"
+    ],
+    "url": "https://doi.org/10.1038/s41586-022-05224-9",
+    "usedIn": [
+      "chapter-8-section-4"
     ]
   },
   {
@@ -771,6 +860,19 @@
     "url": "https://doi.org/10.1038/s43016-026-01446-6",
     "usedIn": [
       "chapter-2-section-3"
+    ]
+  },
+  {
+    "id": "ref-835fe1f04694",
+    "text": "Xiao, T., Fuso Nerini, F., Matthews, H. D., Tavoni, M., & You, F. (2025). Environmental impact and net-zero pathways for sustainable artificial intelligence servers in the USA. Nature Sustainability, 8, 1541–1553. https://doi.org/10.1038/s41893-025-01681-y",
+    "author": "Xiao",
+    "year": "2025",
+    "aliases": [
+      "Xiao"
+    ],
+    "url": "https://doi.org/10.1038/s41893-025-01681-y",
+    "usedIn": [
+      "chapter-8-section-5"
     ]
   },
   {
