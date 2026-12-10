@@ -3270,5 +3270,140 @@
     ],
     "status": "官方覆盖与指标口径已核对",
     "added": "2026-12-10"
+  },
+  {
+    "id": "D019",
+    "title": "Climate risk expressions of public views and government responses in China｜中国气候风险公众表达与政府回应",
+    "url": "https://doi.org/10.6084/m9.figshare.28120541",
+    "year": 2026,
+    "categories": [
+      "数据资源"
+    ],
+    "datasetType": "论文数据集",
+    "relatedLiteratureIds": [
+      "L051"
+    ],
+    "tags": [
+      "气候变化",
+      "Nexus"
+    ],
+    "summary": "基于领导留言板构建气候风险公众表达与政府回应指标，提供国家、省、市指数、配对文本、词典和代码；作者最新指数说明已扩展至2011—2025年。",
+    "dataDetails": {
+      "提供机构与作者": "Sun、Li、Shen、Sheng、Zhang与Ji团队；对应Scientific Data 2025年数据论文，由作者发布在Figshare。",
+      "时间与版本": "论文原版覆盖2011年1月—2023年12月。国家v7、省级v6、城市v7的当前记录均于2026年3月8日更新，描述覆盖2011—2025年；文本v4同日更新。词典v3为2025年5月20日，代码v6为2025年5月19日。",
+      "空间与频率": "论文原版包含全国、31个省级单位及293个城市，不含港澳台。原版全国有日/月/年指标，省和城市有月/年指标；最新文件的具体样本、频率与缺失期须逐表核对，不将旧版城市数直接当作新版完整样本。",
+      "主要变量": "公众气候风险表达指数；政府回应状态、及时性、质量及综合指数；部分暴雨、高温、低温和干旱分项；气候特征及损失关切词典。",
+      "文本与格式": "指数及词典为Excel。最新配对文本记录说明含280,356条记录，以CSV提供，含主题、留言、回应、省、市及灾害类型。论文原版所述222,923对不与新版条数混用。",
+      "许可与访问": "官方Figshare页面开放下载；已核对国家级指数与代码页面标注CC BY 4.0，具体文件及其他记录的使用条件仍以各自页面为准。这里只提供官方入口，不转载原始留言或下载运行代码。",
+      "复现范围与限制": "代码页仍说明使用2011—2023年数据，并提供指数计算与月度聚合示例。数据更新到2025年不等于旧代码已完整复现新版；依赖、输入版本和口径需要自行匹配。",
+      "适用研究": "可与气象灾害、农业暴露及地方治理数据匹配，研究风险沟通与适应响应。指标反映特定网络平台上的表达及回应，不是全体居民代表性调查、物理灾害强度或政府实际治理成效，也不能单独支持因果结论。"
+    },
+    "links": [
+      {
+        "label": "国家级指数（当前v7）",
+        "url": "https://doi.org/10.6084/m9.figshare.28120541"
+      },
+      {
+        "label": "省级指数（当前v6）",
+        "url": "https://doi.org/10.6084/m9.figshare.28120544"
+      },
+      {
+        "label": "城市级指数（当前v7）",
+        "url": "https://doi.org/10.6084/m9.figshare.28120874"
+      },
+      {
+        "label": "留言—回应文本（当前v4）",
+        "url": "https://doi.org/10.6084/m9.figshare.28120850"
+      },
+      {
+        "label": "气候特征及损失关切词典（v3）",
+        "url": "https://doi.org/10.6084/m9.figshare.28524848"
+      },
+      {
+        "label": "指数生成代码（v6）",
+        "url": "https://doi.org/10.6084/m9.figshare.28120904"
+      },
+      {
+        "label": "关联数据论文",
+        "url": "https://doi.org/10.1038/s41597-025-05207-1"
+      }
+    ],
+    "status": "论文与作者Figshare记录已对应核对",
+    "added": "2026-12-10"
+  },
+  {
+    "id": "L051",
+    "title": "Climate risk expressions of public views and government responses in China",
+    "url": "https://doi.org/10.1038/s41597-025-05207-1",
+    "year": 2025,
+    "journal": "Scientific Data",
+    "authors": [
+      "Xiaolei Sun",
+      "Longfei Li",
+      "Yiran Shen",
+      "Yingjie Sheng",
+      "Dayong Zhang",
+      "Qiang Ji"
+    ],
+    "categories": [
+      "研究方法"
+    ],
+    "tags": [
+      "气候变化",
+      "Nexus"
+    ],
+    "summary": "介绍从领导留言板文本构建气候风险公众表达及政府回应指数的数据流程，提供多层级指标与配套文本、词典和代码。",
+    "abstract": {
+      "text": "研究通过词嵌入、专用词典和文本处理，构建气候风险公众表达及政府回应指标。原论文覆盖2011—2023年，并提供全国、省和城市尺度资料；作者存储库已有后续更新。",
+      "kind": "中文概述",
+      "source": "https://www.nature.com/articles/s41597-025-05207-1"
+    },
+    "analysis": {
+      "background": "气候风险沟通研究需要同时观察公众表达和政府回应，平台文本可补充物理风险指标。",
+      "methods": "以领导留言板文本为语料构建气候特征及损失关切词典，计算表达指标；按回应状态、及时性和内容质量构造政府回应指标并进行空间时间聚合。",
+      "conclusions": "形成可用于研究风险表达与回应互动的多尺度数据资源；这是指标构建与验证的数据论文，不是特定治理政策的因果效果评估。",
+      "implications": "可研究气候冲击、农业风险与地方回应的联系，但需处理平台参与选择、文字表述与实际损失的差异，以及数据版本变化。"
+    },
+    "citation": "Sun, X., Li, L., Shen, Y., Sheng, Y., Zhang, D., & Ji, Q. (2025). Climate risk expressions of public views and government responses in China. Scientific Data, 12, 877. https://doi.org/10.1038/s41597-025-05207-1",
+    "relatedDataIds": [
+      "D019"
+    ],
+    "links": [
+      {
+        "label": "国家级指数（当前v7）",
+        "url": "https://doi.org/10.6084/m9.figshare.28120541"
+      },
+      {
+        "label": "省级指数（当前v6）",
+        "url": "https://doi.org/10.6084/m9.figshare.28120544"
+      },
+      {
+        "label": "城市级指数（当前v7）",
+        "url": "https://doi.org/10.6084/m9.figshare.28120874"
+      },
+      {
+        "label": "留言—回应文本（当前v4）",
+        "url": "https://doi.org/10.6084/m9.figshare.28120850"
+      },
+      {
+        "label": "气候特征及损失关切词典（v3）",
+        "url": "https://doi.org/10.6084/m9.figshare.28524848"
+      },
+      {
+        "label": "指数生成代码（v6）",
+        "url": "https://doi.org/10.6084/m9.figshare.28120904"
+      }
+    ],
+    "reading": [
+      {
+        "title": "原论文与更新版本的区别",
+        "paragraphs": [
+          "论文于2025年5月27日发表，介绍2011—2023年资料；Figshare指数记录在2026年3月扩展至2011—2025年。下载时应记录具体DOI版本与日期。",
+          "政府回应质量基于文本内容等指标衡量，不能直接当作治理行动已经完成、适应效果已经实现或公众满意度的观测值。"
+        ]
+      }
+    ],
+    "status": "正式发表｜数据描述论文",
+    "added": "2026-12-10"
   }
 ]
