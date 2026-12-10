@@ -47,4 +47,15 @@ class ReviewImportTests(unittest.TestCase):
   a,b,c=self.parse(self.source('UNESCO（2022）与国务院（2021）提供资料。',refs,True))
   self.assertEqual(c['linkedReferences'],2)
   self.assertEqual(c['ambiguous'],[])
+ def test_parenthetical_citation_preserves_exact_span_and_backlink(self):
+  text='A previous result (Li et al., 2026) supports this comparison.'
+  a,b,c=self.parse(self.source(text,self.refs(),True))
+  section=a[0]['chapters'][0]['sections'][0];citation=section['blocks'][0]['citations'][0]
+  self.assertEqual(text[citation['start']:citation['end']],'Li et al., 2026')
+  self.assertEqual([r['author'] for r in b if r['usedIn']],['Li'])
+  self.assertEqual(section['referenceIds'],[citation['referenceId']])
+ def test_parenthetical_same_author_year_remains_ambiguous(self):
+  refs=['Li, A. (2026). One. https://doi.org/10.1/a','Li, B. (2026). Two. https://doi.org/10.1/b',self.refs()[2]]
+  a,b,c=self.parse(self.source('Comparison (Li et al., 2026).',refs,True))
+  self.assertEqual(c['linkedReferences'],0);self.assertEqual(len(c['ambiguous']),1)
 if __name__=='__main__':unittest.main()

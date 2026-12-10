@@ -23,7 +23,9 @@
       "Allen"
     ],
     "url": "",
-    "usedIn": []
+    "usedIn": [
+      "chapter-3-section-1"
+    ]
   },
   {
     "id": "ref-2b8568cfe646",
@@ -291,7 +293,9 @@
       "Hersbach"
     ],
     "url": "https://doi.org/10.1002/qj.3803",
-    "usedIn": []
+    "usedIn": [
+      "chapter-7-section-1"
+    ]
   },
   {
     "id": "ref-1cac34df23b6",
@@ -302,7 +306,9 @@
       "Hoekstra"
     ],
     "url": "",
-    "usedIn": []
+    "usedIn": [
+      "chapter-3-section-1"
+    ]
   },
   {
     "id": "ref-585990ede12d",
@@ -326,7 +332,9 @@
       "Howells"
     ],
     "url": "https://doi.org/10.1016/j.enpol.2011.06.033",
-    "usedIn": []
+    "usedIn": [
+      "chapter-4-section-4"
+    ]
   },
   {
     "id": "ref-d121173ea49e",
@@ -525,7 +533,9 @@
       "Muñoz-Sabater"
     ],
     "url": "https://doi.org/10.5194/essd-13-4349-2021",
-    "usedIn": []
+    "usedIn": [
+      "chapter-7-section-1"
+    ]
   },
   {
     "id": "ref-49bd31897277",
@@ -952,6 +962,83 @@
     ]
   },
   {
+    "id": "ref-9d17aa017a46",
+    "text": "Gibson, M., Sundiang, M., Mason-D’Croz, D., Diniz Oliveira, T., Beier, F., Benavidez, L., Bos, A., Chepeliev, M., Doelman, J., Dunston, S., Fujimori, S., Hasegawa, T., Havlik, P., Hristov, J., Jägermeyr, J., Kozicka, M., Kuiper, M., Kyle, P., de Lange, T., … Herrero, M. (2026). Food systems transformation would reshape global agriculture. Nature, 657, 156–163. https://doi.org/10.1038/s41586-026-10775-2",
+    "author": "Gibson",
+    "year": "2026",
+    "aliases": [
+      "Gibson"
+    ],
+    "url": "https://doi.org/10.1038/s41586-026-10775-2",
+    "usedIn": [
+      "chapter-9-section-1"
+    ],
+    "verifiedSource": "https://www.giss.nasa.gov/pubs/abs/gi06200a.html",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-6542f7928a4b",
+    "text": "Food and Agriculture Organization of the United Nations. (2024). The state of food and agriculture 2024: Value-driven transformation of agrifood systems. https://doi.org/10.4060/cd2616en",
+    "author": "Food and Agriculture Organization",
+    "year": "2024",
+    "aliases": [
+      "Food and Agriculture Organization of the United Nations",
+      "FAO",
+      "Food and Agriculture Organization"
+    ],
+    "url": "https://doi.org/10.4060/cd2616en",
+    "usedIn": [
+      "chapter-9-section-1"
+    ],
+    "verifiedSource": "https://www.fao.org/policy-support/policy-themes/data-for-policy/the-state-of-food-and-agriculture-2024---value-driven-transformation-of-agrifood-systems/",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-5d78138c6318",
+    "text": "Corong, E. L., Hertel, T. W., McDougall, R., Tsigas, M. E., & van der Mensbrugghe, D. (2017). The standard GTAP model, version 7. Journal of Global Economic Analysis, 2(1), 1–119. https://doi.org/10.21642/JGEA.020101AF",
+    "author": "Corong",
+    "year": "2017",
+    "aliases": [
+      "Corong"
+    ],
+    "url": "https://doi.org/10.21642/JGEA.020101AF",
+    "usedIn": [
+      "chapter-9-section-2"
+    ],
+    "verifiedSource": "https://jgea.org/ojs/index.php/jgea/article/view/47",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-b421f9ae7b16",
+    "text": "Janssens, C., Havlík, P., Krisztin, T., Baker, J., Frank, S., Hasegawa, T., Leclère, D., Ohrel, S., Ragnauth, S., Schmid, E., Valin, H., Van Lipzig, N., & Maertens, M. (2020). Global hunger and climate change adaptation through international trade. Nature Climate Change, 10, 829–835. https://doi.org/10.1038/s41558-020-0847-4",
+    "author": "Janssens",
+    "year": "2020",
+    "aliases": [
+      "Janssens"
+    ],
+    "url": "https://doi.org/10.1038/s41558-020-0847-4",
+    "usedIn": [
+      "chapter-9-section-3"
+    ],
+    "verifiedSource": "https://pure.iiasa.ac.at/16575/1/Janssensetal_Manuscript_29052020.pdf",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-ad3d617e4562",
+    "text": "Robinson, S., Cattaneo, A., & El-Said, M. (2001). Updating and estimating a social accounting matrix using cross entropy methods. Economic Systems Research, 13(1), 47–64. https://doi.org/10.1080/09535310120026247",
+    "author": "Robinson",
+    "year": "2001",
+    "aliases": [
+      "Robinson"
+    ],
+    "url": "https://doi.org/10.1080/09535310120026247",
+    "usedIn": [
+      "chapter-9-section-4"
+    ],
+    "verifiedSource": "https://www.tandfonline.com/doi/abs/10.1080/09535310120026247",
+    "origin": "网站补充核对"
+  },
+  {
     "id": "ref-8d20bb339d2a",
     "text": "Hirth, L. (2013). The market value of variable renewables. Energy Economics, 38, 218-236. https://doi.org/10.1016/j.eneco.2013.02.004",
     "author": "Hirth",
@@ -994,6 +1081,97 @@
       "chapter-5-section-2"
     ],
     "verifiedSource": "https://api.crossref.org/works/10.1016%2FS1161-0301%2802%2900107-7",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-e177c1b3ffc8",
+    "text": "van der Mensbrugghe, D. (2018). The standard GTAP model in GAMS, version 7. Journal of Global Economic Analysis, 3(1), 1–83. https://doi.org/10.21642/JGEA.030101AF",
+    "author": "van der Mensbrugghe",
+    "year": "2018",
+    "aliases": [
+      "van der Mensbrugghe",
+      "Mensbrugghe"
+    ],
+    "url": "https://doi.org/10.21642/JGEA.030101AF",
+    "usedIn": [
+      "chapter-9-section-2"
+    ],
+    "verifiedSource": "https://jgea.org/ojs/index.php/jgea/article/view/62",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-3a064686ebbf",
+    "text": "United Nations, European Commission, Food and Agriculture Organization of the United Nations, International Monetary Fund, Organisation for Economic Co-operation and Development, & World Bank. (2014). System of environmental-economic accounting 2012: Central framework. United Nations. https://seea.un.org/en/content/seea-central-framework-1",
+    "author": "United Nations",
+    "year": "2014",
+    "aliases": [
+      "United Nations"
+    ],
+    "url": "https://seea.un.org/en/content/seea-central-framework-1",
+    "usedIn": [
+      "chapter-9-section-4"
+    ],
+    "verifiedSource": "https://seea.un.org/en/methodology/seea-central-framework",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-69f173f14926",
+    "text": "GAMS Development Corporation. (n.d.-a). A standard CGE model (STDCGE). Retrieved December 10, 2026, from https://www.gams.com/latest/gamslib_ml/libhtml/gamslib_stdcge.html",
+    "author": "GAMS Development Corporation",
+    "year": "n.d.-a",
+    "aliases": [
+      "GAMS Development Corporation"
+    ],
+    "url": "https://www.gams.com/latest/gamslib_ml/libhtml/gamslib_stdcge.html",
+    "usedIn": [
+      "chapter-9-section-4"
+    ],
+    "verifiedSource": "https://www.gams.com/latest/gamslib_ml/libhtml/gamslib_stdcge.html",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-dac01d1be1dc",
+    "text": "Autoridad del Canal de Panamá. (2026, December 2). The Panama Canal announces draft adjustment as part of its operational water strategy. https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/",
+    "author": "Autoridad del Canal de Panamá",
+    "year": "2026",
+    "aliases": [
+      "Autoridad del Canal de Panamá"
+    ],
+    "url": "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/",
+    "usedIn": [
+      "chapter-9-section-3"
+    ],
+    "verifiedSource": "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-40f5a61b0dbd",
+    "text": "United Nations Statistics Division. (n.d.). UN Comtrade. Retrieved December 10, 2026, from https://comtrade.un.org/en/",
+    "author": "United Nations Statistics Division",
+    "year": "n.d.",
+    "aliases": [
+      "United Nations Statistics Division"
+    ],
+    "url": "https://comtrade.un.org/en/",
+    "usedIn": [
+      "chapter-9-section-3"
+    ],
+    "verifiedSource": "https://comtrade.un.org/en/",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-fa3cec101db8",
+    "text": "GAMS Development Corporation. (n.d.-b). Cross entropy SAM estimation (CESAM and CESAM2). Retrieved December 10, 2026, from https://www.gams.com/latest/gamslib_ml/libhtml/gamslib_cesam.html",
+    "author": "GAMS Development Corporation",
+    "year": "n.d.-b",
+    "aliases": [
+      "GAMS Development Corporation"
+    ],
+    "url": "https://www.gams.com/latest/gamslib_ml/libhtml/gamslib_cesam.html",
+    "usedIn": [
+      "chapter-9-section-4"
+    ],
+    "verifiedSource": "https://www.gams.com/latest/gamslib_ml/libhtml/gamslib_cesam.html",
     "origin": "网站补充核对"
   }
 ]

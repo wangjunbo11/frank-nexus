@@ -86,6 +86,9 @@ def import_review(path,supplements=None):
       for alias in ref['aliases']:
        pattern=r'(?<![a-zA-Z])'+re.escape(alias)+r'(?![a-zA-Z])[^。；;\n]{0,65}?[（(]\s*'+re.escape(ref['year'])+r'\s*[)）]'
        for m in re.finditer(pattern,text,re.I):matches.setdefault((m.start(),m.end()),[]).append(ref)
+       # APA parenthetical citations keep the author and year in one pair of brackets.
+       parenthetical=r'(?<![a-zA-Z])'+re.escape(alias)+r'(?![a-zA-Z])(?:\s+et al\.?|\s*等)?\s*[,，]\s*'+re.escape(ref['year'])+r'(?![a-zA-Z0-9])'
+       for m in re.finditer(parenthetical,text,re.I):matches.setdefault((m.start(),m.end()),[]).append(ref)
      citations=[]
      for (a,b),options in sorted(matches.items()):
       options=list({r['id']:r for r in options}.values())
