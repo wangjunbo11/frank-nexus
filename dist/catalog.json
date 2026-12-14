@@ -1024,7 +1024,7 @@
     "id": "D003",
     "title": "Copernicus Climate Data Store",
     "url": "https://cds.climate.copernicus.eu/",
-    "summary": "再分析与气候数据入口；下载可能需要账户及条款确认。",
+    "summary": "Copernicus气候数据入口；补充2026年11月水文公报及ERA5、ERA5-Land与EFAS的变量和基准期区别。",
     "categories": [
       "数据资源"
     ],
@@ -1032,10 +1032,30 @@
       "气候变化"
     ],
     "year": 0,
-    "status": "官方入口·内容待复核",
+    "status": "官方入口与2026年11月水文公报已核对",
     "journal": "数据目录",
     "note": "此处提供数据入口，不托管数据文件；覆盖范围与使用许可请查阅官网。",
-    "datasetType": "公开数据集"
+    "datasetType": "公开数据集",
+    "updated": "2026-12-14",
+    "dataDetails": {
+      "提供机构": "Copernicus Climate Change Service / ECMWF；欧洲河流流量图使用CEMS/EFAS资料。",
+      "变量与覆盖": "气温、降水和相对湿度等ERA5变量；ERA5-Land土壤含水量；本次水文公报另含欧洲EFAS河流流量。全球气象图与欧洲河流分析的覆盖范围不同。",
+      "时间与本次更新": "动态数据门户，具体起止期按产品核对。本次补充2026年11月及9—11月水文公报，不将公报月份等同所有底层产品的最新完整期。",
+      "统计口径": "气象及表层0—7厘米土壤湿度距平以1991—2020年为参照；欧洲河流常态分类使用1992—2020年，并仅显示汇水面积大于1000平方公里的河流。不可混用基准期。",
+      "频率与分辨率": "本公报展示月度或季节聚合。底层时间频率、网格和河网分辨率因ERA5、ERA5-Land及EFAS产品而异，应查具体记录，不将展示地图当成同一分辨率的数据集。",
+      "访问与许可": "公报与图示公开可读；部分图表提供数据入口。CDS具体下载可能需要账户及条款确认。许可、版本与再分发条件以所选产品为准，本次未批量下载底层数据。",
+      "研究边界": "适合气候暴露与流域风险的背景核对。降水距平、表层土壤湿度与径流代表不同过程；无法直接替代作物根区缺水、运输容量或粮价变化的测量及因果识别。"
+    },
+    "links": [
+      {
+        "label": "Climate Data Store",
+        "url": "https://cds.climate.copernicus.eu/"
+      },
+      {
+        "label": "2026年11月水文公报",
+        "url": "https://climate.copernicus.eu/precipitation-relative-humidity-soil-moisture-and-river-flow-november-2026"
+      }
+    ]
   },
   {
     "id": "D004",

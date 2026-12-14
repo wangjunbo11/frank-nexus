@@ -208,5 +208,19 @@
     "usedIn": [],
     "verifiedSource": "https://www.gams.com/latest/gamslib_ml/libhtml/gamslib_cesam.html",
     "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-f92362556391",
+    "text": "Copernicus Climate Change Service. (2026). Precipitation, relative humidity, soil moisture and river flow for November 2026. https://climate.copernicus.eu/precipitation-relative-humidity-soil-moisture-and-river-flow-november-2026",
+    "author": "Copernicus Climate Change Service",
+    "year": "2026",
+    "aliases": [
+      "C3S",
+      "Copernicus Climate Change Service"
+    ],
+    "url": "https://climate.copernicus.eu/precipitation-relative-humidity-soil-moisture-and-river-flow-november-2026",
+    "usedIn": [],
+    "verifiedSource": "https://climate.copernicus.eu/precipitation-relative-humidity-soil-moisture-and-river-flow-november-2026",
+    "origin": "网站补充核对"
   }
 ]
