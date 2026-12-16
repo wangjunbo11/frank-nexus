@@ -3774,5 +3774,74 @@
     },
     "status": "官方公告已核对｜计划2026-12-27实施",
     "added": "2026-12-10"
+  },
+  {
+    "id": "L054",
+    "title": "Optimizing agricultural irrigation as virtual energy storage to match renewable power profiles unlocks climate benefits during the energy transition",
+    "year": 2026,
+    "publishedDate": "2026-01-16",
+    "journal": "Nature Food",
+    "authors": [
+      "R. Wang",
+      "W. He",
+      "Y. Xue",
+      "Y. Yu",
+      "B. Liu"
+    ],
+    "url": "https://doi.org/10.1038/s43016-025-01285-x",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "summary": "以中国为案例，将灌溉调度与可再生能源供给匹配，评估农业柔性负荷的条件性减排潜力。",
+    "abstract": {
+      "text": "研究构建灌溉调度优化模型，在粮食—水—能源—碳框架中匹配灌溉时间与可再生能源间歇供给。以中国为案例，模拟表明调整用电时间具有减排及利用弃电的潜力，效果随能源结构和电气化情景变化。这里的虚拟储能来自负荷时间调整，不是增加实体电池；结果属于优化与情景分析。",
+      "kind": "中文概述",
+      "source": "https://www.nature.com/articles/s43016-025-01285-x"
+    },
+    "analysis": {
+      "background": "灌溉支撑粮食生产，同时消耗电力与柴油；农业负荷能否为可再生能源提供时间灵活性，需要跨系统分析。",
+      "methods": "构建Irrigation Scheduling Optimization Model，以中国为案例，比较灌溉优化、能源转型及柴油转电情景。已核验官方摘要及存储库，不补写未完整读取的方法细节。",
+      "conclusions": "作者摘要报告，调度优化在现有低可再生能源占比电网中可降低11.1%—25.8%的排放；减排效果随供电情景变化，不能解读为实际实施的政策效果。",
+      "implications": "模型耦合须匹配作物水分约束与电力时间结构，并将技术潜力与农户激励、设备和制度条件分别评价。"
+    },
+    "status": "正式发表｜摘要与配套档案已核对",
+    "added": "2026-12-16",
+    "citation": "Wang, R., He, W., Xue, Y., Yu, Y., & Liu, B. (2026c). Optimizing agricultural irrigation as virtual energy storage to match renewable power profiles unlocks climate benefits during the energy transition. Nature Food, 7, 27–37. https://doi.org/10.1038/s43016-025-01285-x",
+    "relatedDataIds": [
+      "D022"
+    ]
+  },
+  {
+    "id": "D022",
+    "title": "灌溉虚拟储能与可再生能源匹配：论文数据与代码",
+    "url": "https://doi.org/10.5281/zenodo.15754319",
+    "year": 2025,
+    "categories": [
+      "数据资源"
+    ],
+    "datasetType": "论文数据集",
+    "relatedLiteratureIds": [
+      "L054"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "summary": "作者Zenodo档案提供灌溉、水与能源情景资料，以及MATLAB和Stata脚本。",
+    "dataDetails": {
+      "对应关系": "出版商参考文献直接指向Zenodo 15754319；存储库使用较早的工作标题，作者为南京大学Rui Wang，匹配同一研究。",
+      "版本与许可": "记录发布日期2025-06-27，许可CC BY 4.0；核对日期2026-12-16。记录号15754319作为本次固定入口。",
+      "变量与尺度": "文件涉及2010年代及2050年代的水与能源情景、县级面板、日尺度水量资料及电源结构。空间格点精度和各表完整时间范围需依Readme及字段核对，不从文件名推断精度。",
+      "格式与代码": "CSV、DTA、XLSX、ZIP；含MATLAB .m及Stata .do脚本。多个情景CSV单文件约2.7GB。",
+      "复现范围及限制": "已读取官方文件目录及许可，未下载大文件、运行代码或验证完整复现。实际运行需适用MATLAB、Stata环境；外部输入是否齐备及依赖版本仍需按Readme确认。"
+    },
+    "status": "出版商与作者存储库对应已核对",
+    "added": "2026-12-16"
   }
 ]

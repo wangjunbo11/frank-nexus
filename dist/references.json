@@ -1039,6 +1039,21 @@
     "origin": "网站补充核对"
   },
   {
+    "id": "ref-e5e0bb84d751",
+    "text": "Wang, R., He, W., Xue, Y., Yu, Y., & Liu, B. (2026c). Optimizing agricultural irrigation as virtual energy storage to match renewable power profiles unlocks climate benefits during the energy transition. Nature Food, 7, 27–37. https://doi.org/10.1038/s43016-025-01285-x",
+    "author": "Wang",
+    "year": "2026c",
+    "aliases": [
+      "Wang"
+    ],
+    "url": "https://doi.org/10.1038/s43016-025-01285-x",
+    "usedIn": [
+      "chapter-9-section-5"
+    ],
+    "verifiedSource": "https://doi.org/10.1038/s43016-025-01285-x",
+    "origin": "网站补充核对"
+  },
+  {
     "id": "ref-8d20bb339d2a",
     "text": "Hirth, L. (2013). The market value of variable renewables. Energy Economics, 38, 218-236. https://doi.org/10.1016/j.eneco.2013.02.004",
     "author": "Hirth",
@@ -1188,6 +1203,22 @@
       "chapter-9-section-3"
     ],
     "verifiedSource": "https://climate.copernicus.eu/precipitation-relative-humidity-soil-moisture-and-river-flow-november-2026",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-b3fc04da7e6b",
+    "text": "Food and Agriculture Organization of the United Nations. (n.d.-c). AquaCrop: The FAO crop water productivity model. https://www.fao.org/aquacrop/overview/en",
+    "author": "Food and Agriculture Organization",
+    "year": "n.d.-c",
+    "aliases": [
+      "Food and Agriculture Organization",
+      "FAO"
+    ],
+    "url": "https://www.fao.org/aquacrop/overview/en",
+    "usedIn": [
+      "chapter-9-section-5"
+    ],
+    "verifiedSource": "https://www.fao.org/aquacrop/overview/en",
     "origin": "网站补充核对"
   }
 ]
