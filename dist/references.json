@@ -1054,6 +1054,21 @@
     "origin": "网站补充核对"
   },
   {
+    "id": "ref-f06c1f20ba67",
+    "text": "Costinot, A., Donaldson, D., & Smith, C. (2016). Evolving comparative advantage and the impact of climate change in agricultural markets: Evidence from 1.7 million fields around the world. Journal of Political Economy, 124(1), 205–248. https://doi.org/10.1086/684719",
+    "author": "Costinot",
+    "year": "2016",
+    "aliases": [
+      "Costinot"
+    ],
+    "url": "https://doi.org/10.1086/684719",
+    "usedIn": [
+      "chapter-9-section-6"
+    ],
+    "verifiedSource": "https://doi.org/10.1086/684719",
+    "origin": "网站补充核对"
+  },
+  {
     "id": "ref-8d20bb339d2a",
     "text": "Hirth, L. (2013). The market value of variable renewables. Energy Economics, 38, 218-236. https://doi.org/10.1016/j.eneco.2013.02.004",
     "author": "Hirth",
@@ -1219,6 +1234,22 @@
       "chapter-9-section-5"
     ],
     "verifiedSource": "https://www.fao.org/aquacrop/overview/en",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-f43e108f9ec1",
+    "text": "Food and Agriculture Organization of the United Nations. (n.d.-d). Global Agro-Ecological Zoning (GAEZ). https://www.fao.org/gaez/en",
+    "author": "Food and Agriculture Organization",
+    "year": "n.d.-d",
+    "aliases": [
+      "FAO",
+      "Food and Agriculture Organization"
+    ],
+    "url": "https://www.fao.org/gaez/en",
+    "usedIn": [
+      "chapter-9-section-6"
+    ],
+    "verifiedSource": "https://www.fao.org/gaez/en",
     "origin": "网站补充核对"
   }
 ]
