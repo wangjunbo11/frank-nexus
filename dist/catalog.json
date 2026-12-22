@@ -15,7 +15,7 @@
     ],
     "summary": "以中国省际隐含资源流动为切入点，结合投入产出、环境效率和空间分析讨论资源配置与SDGs的协同与权衡。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -28,7 +28,18 @@
       "text": "省际贸易连接了资源供应与消费地区，但经济收益与环境成本未必落在同一地区。研究将中国FEW资源流动与SDGs共同分析。 结合多区域投入产出、乘法型环境DEA、SDG测度、空间杜宾模型和网络分析，依次识别隐含资源流、环境效率、空间关联与干预重点。 资源流动存在明显空间差异。粮食和能源流动较易与SDGs正向关联，水资源及其交互项更易出现权衡；资源供应地区可能承担较高环境负担。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1016/j.geosus.2026.100486"
-    }
+    },
+    "authors": [
+      "Qiushi Mai",
+      "Deyong Yu",
+      "Jiangxiao Qiu",
+      "Bo Chen",
+      "Eliana Andréa Severo",
+      "Jose Antonio Puppim de Oliveira"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.geosus.2026.100486",
+    "metadataChecked": "2026-12-22",
+    "citation": "Qiushi Mai, Deyong Yu, Jiangxiao Qiu, Bo Chen, Eliana Andréa Severo, Jose Antonio Puppim de Oliveira (2026). Managing the food‒energy‒water nexus towards promoting holistic progress of the Sustainable Development Goals in China. Geography and Sustainability. https://doi.org/10.1016/j.geosus.2026.100486"
   },
   {
     "id": "L002",
@@ -47,7 +58,7 @@
     ],
     "summary": "在额尔齐斯河流域连接气候、水文、灌溉和水电情景，考察跨尺度资源约束与上下游差异。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -60,7 +71,17 @@
       "text": "跨境流域中的气候冲击会同时改变灌溉与水电条件；单一行政区或单一部门分析可能遗漏上下游影响。 以额尔齐斯河流域为对象，将气候驱动的水文变化与灌溉需求、农业生产和水电潜力连接，开展多尺度情景分析。 不同尺度和上下游地区面临的资源约束与适应能力并不一致，局部改善不能直接推广为整个流域的共同收益。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1016/j.isci.2026.117374"
-    }
+    },
+    "authors": [
+      "Xialin Wang",
+      "Xiaoning Wang",
+      "Hanyu Jin",
+      "Hongrui Liu",
+      "Yanbo Li"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.isci.2026.117374",
+    "metadataChecked": "2026-12-22",
+    "citation": "Xialin Wang, Xiaoning Wang, Hanyu Jin, Hongrui Liu, Yanbo Li (2026). Multiscale assessment of transboundary water-food-energy nexus under climate change in Irtysh River Basin. iScience. https://doi.org/10.1016/j.isci.2026.117374"
   },
   {
     "id": "L003",
@@ -77,7 +98,7 @@
     ],
     "summary": "评估淡水养殖与光伏共址的发电及碳减排潜力，关注空间复用与技术适用条件。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -90,7 +111,24 @@
       "text": "淡水养殖和光伏发电可能共享水面空间，但其技术协同、生态约束与经济收益需要联合评估。 利用卫星遥感识别相关生产空间，并结合光伏系统模拟评估全球渔光互补的发电潜力及抵消养殖碳足迹的可能性。 研究展示同一空间兼顾能源和食物生产的潜在协同；这种协同仍受到投资成本、生产效率、生态条件和市场制度约束。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1038/s43016-026-01446-6"
-    }
+    },
+    "authors": [
+      "Zilong Xia",
+      "Simon R. Bush",
+      "Nan Jia",
+      "Yingjie Li",
+      "Encai Bao",
+      "Shanchuan Guo",
+      "Ruishan Chen",
+      "Xiaoquan Pan",
+      "Kai Chen",
+      "Xiaona Guo",
+      "Penghui Jiang",
+      "Peijun Du"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s43016-026-01446-6",
+    "metadataChecked": "2026-12-22",
+    "citation": "Zilong Xia, Simon R. Bush, Nan Jia, Yingjie Li, Encai Bao, Shanchuan Guo, Ruishan Chen, Xiaoquan Pan, Kai Chen, Xiaona Guo, Penghui Jiang, Peijun Du (2026). The global potential of aquavoltaics for power generation and offsetting the carbon footprint of freshwater aquaculture. Nature Food. https://doi.org/10.1038/s43016-026-01446-6"
   },
   {
     "id": "L004",
@@ -108,7 +146,7 @@
     ],
     "summary": "通过动态贝叶斯模型描述华北平原农业水—能源—粮食—碳系统的条件依赖与情景响应。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -121,7 +159,20 @@
       "text": "农业水、能源、粮食和碳系统具有非线性动态关联，静态评价难以描述资源约束下的调整过程。 使用华北平原492个县2001—2020年数据，结合动态贝叶斯网络与贝叶斯神经网络，通过情景扰动分析潜在调整方向。 模型刻画了系统的时间依赖及地区差异，并为资源约束下的组合优化提供分析路径。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1016/j.agwat.2026.110748"
-    }
+    },
+    "authors": [
+      "Hanbing Li",
+      "Rongqin Zhao",
+      "Liangang Xiao",
+      "Zhixiang Xie",
+      "Weiyi Xu",
+      "Wei Shan",
+      "Xinyuan Liang",
+      "Xiaobin Jin"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.agwat.2026.110748",
+    "metadataChecked": "2026-12-22",
+    "citation": "Hanbing Li, Rongqin Zhao, Liangang Xiao, Zhixiang Xie, Weiyi Xu, Wei Shan, Xinyuan Liang, Xiaobin Jin (2026). Dynamic Bayesian modeling and optimization of agricultural water–energy–food–carbon systems under resource constraints: Evidence from the North China Plain. Agricultural Water Management. https://doi.org/10.1016/j.agwat.2026.110748"
   },
   {
     "id": "L005",
@@ -139,7 +190,7 @@
     ],
     "summary": "把共享社会经济路径与作物、灌溉多目标配置相结合，比较不同用水管理情景。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -152,7 +203,18 @@
       "text": "作物与灌溉配置同时涉及利润、农业就业和环境目标，不同发展偏好可能对应不同方案。 以伊朗Gorganroud流域为例，在土地、水、粮食与环境约束下构建多目标配置模型，利用SSP情景表达发展目标和政策偏好。 相较于受约束的利润最大化基准，综合目标情景可降低部分资源足迹和碳排放、改善就业，同时承担一定利润损失。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1016/j.agwat.2026.110511"
-    }
+    },
+    "authors": [
+      "Abolfazl Deylami",
+      "Seyed-Ali Hosseini-Yekani",
+      "Peter Zander",
+      "Leili Abolhassani",
+      "Elnaz Nejatiyanpour",
+      "Mahmood Sabouhi Sabouni"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.agwat.2026.110511",
+    "metadataChecked": "2026-12-22",
+    "citation": "Abolfazl Deylami, Seyed-Ali Hosseini-Yekani, Peter Zander, Leili Abolhassani, Elnaz Nejatiyanpour, Mahmood Sabouhi Sabouni (2026). SSP-based multi-objective crop and irrigation allocation for sustainable water management in the Gorganroud watershed, Iran. Agricultural Water Management. https://doi.org/10.1016/j.agwat.2026.110511"
   },
   {
     "id": "L006",
@@ -171,7 +233,7 @@
     ],
     "summary": "研究灌溉技术升级与针对性扩张的组合，讨论粮食生产、节水和气候韧性。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -184,7 +246,22 @@
       "text": "单独推广灌溉技术能否兼顾长期节水与气候变化下的粮食稳产，是农业适应的重要问题。 结合中国县域农业统计、农户调查和田间试验，评估既有技术升级，并以情景模拟和投资优化比较技术升级与针对性扩张的组合。 历史灌溉升级可以减少部分农业用水，但沿用现有趋势不足以同时满足长期节水与稳产要求；区域化组合可能改善结果。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1038/s43016-026-01455-5"
-    }
+    },
+    "authors": [
+      "Tianyi Zhang",
+      "Jinxia Wang",
+      "Huang Chen",
+      "Yuting Liu",
+      "Wei Chao",
+      "Feng Zhou",
+      "Shaozhong Kang",
+      "Zhenong Jin",
+      "Weston Anderson",
+      "Robert O. Mendelsohn"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s43016-026-01455-5",
+    "metadataChecked": "2026-12-22",
+    "citation": "Tianyi Zhang, Jinxia Wang, Huang Chen, Yuting Liu, Wei Chao, Feng Zhou, Shaozhong Kang, Zhenong Jin, Weston Anderson, Robert O. Mendelsohn (2026). Coupling irrigation technology upgrades with targeted expansion enables water-efficient and climate-resilient cereal production in China. Nature Food. https://doi.org/10.1038/s43016-026-01455-5"
   },
   {
     "id": "L007",
@@ -201,7 +278,7 @@
     ],
     "summary": "从季节、区域与适应行为出发理解美国气候驱动的水资源压力。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -214,7 +291,14 @@
       "text": "年度平均水压力可能遮蔽季节性短缺、地区差异及适应行为对风险的改变。 现有整理材料指出，研究以美国为对象，从季节、区域与适应角度评估气候驱动的水压力；材料未记录可复述的具体模型与参数。 题名及现有导读支持的核心判断是：水压力具有季节和区域差异，并受到适应方式影响；此处不扩展为具体效应量。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1038/s41467-026-78688-2"
-    }
+    },
+    "authors": [
+      "Joey Blumberg",
+      "Travis Warziniack"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41467-026-78688-2",
+    "metadataChecked": "2026-12-22",
+    "citation": "Joey Blumberg, Travis Warziniack (2026). Climate-driven water stress in the United States is seasonal, regional, and shaped by adaptation. Nature Communications. https://doi.org/10.1038/s41467-026-78688-2"
   },
   {
     "id": "L008",
@@ -232,7 +316,7 @@
     ],
     "summary": "核算塔里木河流域作物蓝水足迹的时空变化，识别潜在节水空间。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -245,12 +329,25 @@
       "text": "干旱流域农业既需要保障生产，也受到灌溉水资源约束；作物结构会影响节水空间。 以塔里木河流域小麦、玉米、棉花与水稻为对象，结合蓝水足迹核算和情景模拟比较种植结构及灌溉技术方案。 特定情景下，作物结构调整与滴灌推广能够降低所测度的灌溉需水，结果依赖技术参数与政策目标。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1007/s13201-026-02992-x"
-    }
+    },
+    "authors": [
+      "Xinyuan Lin",
+      "Yan Chen",
+      "Zheng He",
+      "Minghua Li",
+      "Baoxia Ci",
+      "Xin Zhang",
+      "Fuyu Ma",
+      "Yang Liu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s13201-026-02992-x",
+    "metadataChecked": "2026-12-22",
+    "citation": "Xinyuan Lin, Yan Chen, Zheng He, Minghua Li, Baoxia Ci, Xin Zhang, Fuyu Ma, Yang Liu (2026). Spatial-temporal evolution of blue water footprint of crop production and analysis of water-saving potential in the Tarim River Basin. Applied Water Science. https://doi.org/10.1007/s13201-026-02992-x"
   },
   {
     "id": "L009",
     "title": "The paradox of irrigation efficiency.",
-    "year": 2026,
+    "year": 2018,
     "url": "https://doi.org/10.1126/science.aat9314",
     "journal": "Science",
     "categories": [
@@ -262,9 +359,9 @@
     ],
     "summary": "讨论灌溉效率提升与总耗水量之间的差异：成本下降、面积扩张和回归水变化可能抵消工程节水。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
-    "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。原清单标为2026年，年份疑似错误，需核对。",
+    "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。年份据 Crossref 及 PubMed 30139857 更正为2018年。",
     "analysis": {
       "background": "灌溉效率提高常被当作节水证据，但田间少取水可能意味着减少回归水，也可能诱发种植扩张。",
       "methods": "文章从灌溉水量平衡与经济行为机制讨论效率悖论，区分取水、消耗性用水和可回收回归水。",
@@ -275,7 +372,23 @@
       "text": "灌溉效率提高常被当作节水证据，但田间少取水可能意味着减少回归水，也可能诱发种植扩张。 文章从灌溉水量平衡与经济行为机制讨论效率悖论，区分取水、消耗性用水和可回收回归水。 技术效率提升不能自动保证流域总量节水；面积、强度和作物选择变化可能抵消部分工程节水。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1126/science.aat9314"
-    }
+    },
+    "authors": [
+      "R. Q. Grafton",
+      "J. Williams",
+      "C. J. Perry",
+      "F. Molle",
+      "C. Ringler",
+      "P. Steduto",
+      "B. Udall",
+      "S. A. Wheeler",
+      "Y. Wang",
+      "D. Garrick",
+      "R. G. Allen"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1126/science.aat9314",
+    "metadataChecked": "2026-12-22",
+    "citation": "R. Q. Grafton, J. Williams, C. J. Perry, F. Molle, C. Ringler, P. Steduto, B. Udall, S. A. Wheeler, Y. Wang, D. Garrick, R. G. Allen (2018). The paradox of irrigation efficiency. Science. https://doi.org/10.1126/science.aat9314"
   },
   {
     "id": "L010",
@@ -292,7 +405,7 @@
     ],
     "summary": "考察印度并网太阳能灌溉泵与地下水可持续性的关系，连接能源激励和抽水行为。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -305,7 +418,18 @@
       "text": "太阳能水泵降低抽水边际成本，并网售电激励是否能改变取水行为取决于当地水文和经营条件。 利用印度古吉拉特邦农户调查，采用倾向得分匹配比较并网太阳能灌溉农户与传统灌溉农户，并区分含水层条件。 冲积含水层占主导的Anand地区出现较低灌溉施水量，硬岩含水层占主导的Botad地区未发现同样显著差异。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1016/j.nexus.2026.100746"
-    }
+    },
+    "authors": [
+      "Mohammad Faiz Alam",
+      "Deepak Varshney",
+      "Paul Pavelic",
+      "Alok Sikka",
+      "Sunderrajan Krishnan",
+      "Meru Dodiya"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100746",
+    "metadataChecked": "2026-12-22",
+    "citation": "Mohammad Faiz Alam, Deepak Varshney, Paul Pavelic, Alok Sikka, Sunderrajan Krishnan, Meru Dodiya (2026). Do grid-connected solar irrigation pumps help promote groundwater sustainability?: Evidence from India. Energy Nexus. https://doi.org/10.1016/j.nexus.2026.100746"
   },
   {
     "id": "L011",
@@ -322,7 +446,7 @@
     ],
     "summary": "将黄河流域水文网络与各部门经济收益、工程及管理约束结合，比较水资源配置与影子价值。",
     "method": "水文经济优化模型",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -335,7 +459,18 @@
       "text": "水文学约束决定配置是否可行，经济收益与制度规则决定稀缺水资源如何在部门间分配。 构建黄河流域节点—连接线水文经济优化模型，使用月度水文序列，结合PMP农业校准与非线性规划求解，比较不同水文条件。 模型在水量、工程和政策约束下形成部门配置、经济表现及边际水价值等输出，展示水资源短缺的经济含义。",
       "kind": "中文概述",
       "source": "https://doi.org/10.5194/hess-30-2161-2026"
-    }
+    },
+    "authors": [
+      "Yuhan Yan",
+      "Tingju Zhu",
+      "Ximing Cai",
+      "Zhenxing Zhang",
+      "Yunlu Ma",
+      "Jay R. Lund"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.5194/hess-30-2161-2026",
+    "metadataChecked": "2026-12-22",
+    "citation": "Yuhan Yan, Tingju Zhu, Ximing Cai, Zhenxing Zhang, Yunlu Ma, Jay R. Lund (2026). Hydroeconomic optimization of water management in the Yellow River Basin: Dealing with scarcity. Hydrology and Earth System Sciences. https://doi.org/10.5194/hess-30-2161-2026"
   },
   {
     "id": "L012",
@@ -352,7 +487,7 @@
     ],
     "summary": "考察农业水价制度与用水反弹，关注节水激励和实际用水行为之间的关系。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -365,7 +500,16 @@
       "text": "节水技术降低单位用水后，扩大面积或增加种植强度可能引发反弹，需要制度安排把效率收益转化为总量节约。 使用1999—2022年面板数据，以双重差分分析农业水价综合改革与中国西部水资源反弹效应，并讨论节水灌溉和节约水量再利用机制。 现有整理记录的结果表明，改革降低了水资源反弹，作用与节水灌溉推广和限制节水水量无约束再利用有关。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1080/07900627.2026.2676859"
-    }
+    },
+    "authors": [
+      "Ying Chai",
+      "Xinyi Huang",
+      "Haoming Lin",
+      "Yunmin Zeng"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1080/07900627.2026.2676859",
+    "metadataChecked": "2026-12-22",
+    "citation": "Ying Chai, Xinyi Huang, Haoming Lin, Yunmin Zeng (2026). The impact of agricultural water pricing institution on the water rebound effect in western China – based on the policy of comprehensive agricultural water price reform. International Journal of Water Resources Development. https://doi.org/10.1080/07900627.2026.2676859"
   },
   {
     "id": "L013",
@@ -383,7 +527,7 @@
     ],
     "summary": "结合加州农业区域光伏设施、土地利用和现金流核算，比较食品、能源、水与经济安全。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -396,7 +540,19 @@
       "text": "农业土地转向光伏会增加能源供给，但可能牺牲粮食产出，并改变灌溉需求与土地所有者收益。 结合加州中央谷地光伏设施、历史土地利用、农业统计和发电模拟，核算粮食—能源—水影响与长期现金流，并做敏感性分析。 模型中土地转用增加发电并可能提高所有者收益、减少潜在灌溉需求，同时损失原有作物生产；结果取决于价格与未重新使用节水等假设。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1038/s41893-025-01546-4"
-    }
+    },
+    "authors": [
+      "Jacob T. Stid",
+      "Siddharth Shukla",
+      "Anthony D. Kendall",
+      "Annick Anctil",
+      "David W. Hyndman",
+      "Jeremy Rapp",
+      "Robert P. Anex"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41893-025-01546-4",
+    "metadataChecked": "2026-12-22",
+    "citation": "Jacob T. Stid, Siddharth Shukla, Anthony D. Kendall, Annick Anctil, David W. Hyndman, Jeremy Rapp, Robert P. Anex (2025). Impacts of agrisolar co-location on the food–energy–water nexus and economic security. Nature Sustainability. https://doi.org/10.1038/s41893-025-01546-4"
   },
   {
     "id": "L014",
@@ -413,7 +569,7 @@
     ],
     "summary": "以干旱引发的发电结构调整为传导机制，研究水资源冲击如何扩展至空气质量和健康。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -426,7 +582,15 @@
       "text": "干旱的影响可能从水电短缺扩展到替代发电及污染健康损失，单看供电量会遗漏这些成本。 现有材料描述了干旱—发电结构调整—空气质量与健康的传导链；未记录可复述的具体估计式，故此处不指定识别方法。 研究核心结论是干旱可以通过发电结构变化恶化空气质量与健康，体现气候风险的跨部门外部性。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1038/s41467-025-60090-z"
-    }
+    },
+    "authors": [
+      "Mathilda Eriksson",
+      "Alejandro del Valle",
+      "Alejandro de la Fuente"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41467-025-60090-z",
+    "metadataChecked": "2026-12-22",
+    "citation": "Mathilda Eriksson, Alejandro del Valle, Alejandro de la Fuente (2025). Droughts worsen air quality and health by shifting power generation. Nature Communications. https://doi.org/10.1038/s41467-025-60090-z"
   },
   {
     "id": "L015",
@@ -445,7 +609,7 @@
     ],
     "summary": "刻画主要作物最适温度的空间差异，讨论热适应及气候生产力评估。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -458,7 +622,23 @@
       "text": "全球统一的作物最适温度假设忽略当地热驯化，可能扭曲气候风险和生产力评估。 整合多种遥感GPP代理指标与通量观测，拟合温度响应；结合随机森林分析驱动因素，并比较空间显式和统一温度参数下的热风险与生产力。 同一种作物的最适温度具有显著空间差异，受到温度、水分和辐射等因素影响；纳入空间差异可改进生产力模拟。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1038/s41467-026-74564-1"
-    }
+    },
+    "authors": [
+      "Han Wang",
+      "Zhao Zhang",
+      "Xinyu Wu",
+      "Jialu Xu",
+      "Jichong Han",
+      "Huimin Zhuang",
+      "Shaokun Li",
+      "Jie Song",
+      "Fei Cheng",
+      "Shilong Piao",
+      "Fulu Tao"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41467-026-74564-1",
+    "metadataChecked": "2026-12-22",
+    "citation": "Han Wang, Zhao Zhang, Xinyu Wu, Jialu Xu, Jichong Han, Huimin Zhuang, Shaokun Li, Jie Song, Fei Cheng, Shilong Piao, Fulu Tao (2026). Spatially explicit temperature optima improve climate impact assessment of global crop productivity. Nature Communications. https://doi.org/10.1038/s41467-026-74564-1"
   },
   {
     "id": "L016",
@@ -476,7 +656,7 @@
     ],
     "summary": "把全球粮食系统与气候、土地、淡水及氮磷边界联系起来，比较膳食、技术和减损方案。",
     "method": "",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -489,7 +669,35 @@
       "text": "人口与收入变化推升食物需求，生产和消费同时影响气候、土地、淡水及氮磷循环。 建立全球粮食系统环境情景，比较膳食结构调整、农业技术管理改善以及减少食物损失与浪费的单项和组合措施。 模型显示缺乏缓解措施时环境压力将显著增加；单一措施不足以满足所有资源环境边界，需要组合行动。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1038/s41586-018-0594-0"
-    }
+    },
+    "authors": [
+      "Marco Springmann",
+      "Michael Clark",
+      "Daniel Mason-D’Croz",
+      "Keith Wiebe",
+      "Benjamin Leon Bodirsky",
+      "Luis Lassaletta",
+      "Wim de Vries",
+      "Sonja J. Vermeulen",
+      "Mario Herrero",
+      "Kimberly M. Carlson",
+      "Malin Jonell",
+      "Max Troell",
+      "Fabrice DeClerck",
+      "Line J. Gordon",
+      "Rami Zurayk",
+      "Peter Scarborough",
+      "Mike Rayner",
+      "Brent Loken",
+      "Jess Fanzo",
+      "H. Charles J. Godfray",
+      "David Tilman",
+      "Johan Rockström",
+      "Walter Willett"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41586-018-0594-0",
+    "metadataChecked": "2026-12-22",
+    "citation": "Marco Springmann, Michael Clark, Daniel Mason-D’Croz, Keith Wiebe, Benjamin Leon Bodirsky, Luis Lassaletta, Wim de Vries, Sonja J. Vermeulen, Mario Herrero, Kimberly M. Carlson, Malin Jonell, Max Troell, Fabrice DeClerck, Line J. Gordon, Rami Zurayk, Peter Scarborough, Mike Rayner, Brent Loken, Jess Fanzo, H. Charles J. Godfray, David Tilman, Johan Rockström, Walter Willett (2018). Options for keeping the food system within environmental limits. Nature. https://doi.org/10.1038/s41586-018-0594-0"
   },
   {
     "id": "L017",
@@ -506,7 +714,7 @@
     ],
     "summary": "连接气候、土地、能源和水资源的部门模型，在一致的情景和边界下比较跨部门政策。",
     "method": "气候—土地—能源—水资源综合分析",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -519,7 +727,28 @@
       "text": "单部门规划可能将资源压力转移到其他部门，生物燃料、农业扩张和能源转型尤为如此。 CLEWs连接气候、土地、能源和水模型，以共享边界、数据和情景传递需求、资源约束及技术参数，比较综合与分部门分析。 部门联动能够揭示单部门分析遗漏的竞争与协同，使政策成本和可行性评估更完整。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1038/nclimate1789"
-    }
+    },
+    "authors": [
+      "Mark Howells",
+      "Sebastian Hermann",
+      "Manuel Welsch",
+      "Morgan Bazilian",
+      "Rebecka Segerström",
+      "Thomas Alfstad",
+      "Dolf Gielen",
+      "Holger Rogner",
+      "Guenther Fischer",
+      "Harrij van Velthuizen",
+      "David Wiberg",
+      "Charles Young",
+      "R. Alexander Roehrl",
+      "Alexander Mueller",
+      "Pasquale Steduto",
+      "Indoomatee Ramma"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/nclimate1789",
+    "metadataChecked": "2026-12-22",
+    "citation": "Mark Howells, Sebastian Hermann, Manuel Welsch, Morgan Bazilian, Rebecka Segerström, Thomas Alfstad, Dolf Gielen, Holger Rogner, Guenther Fischer, Harrij van Velthuizen, David Wiberg, Charles Young, R. Alexander Roehrl, Alexander Mueller, Pasquale Steduto, Indoomatee Ramma (2013). Integrated analysis of climate change, land-use, energy and water strategies. Nature Climate Change. https://doi.org/10.1038/nclimate1789"
   },
   {
     "id": "L018",
@@ -537,7 +766,7 @@
     ],
     "summary": "利用MRIO追踪最终消费隐含的跨区域资源足迹，再用SPA分解关键供应链。",
     "method": "多区域投入产出与结构路径分析",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -550,7 +779,15 @@
       "text": "消费地的资源使用可能隐藏在异地供应链中，生产端统计难以指出关键产品和干预环节。 以英国最终消费为例，利用环境扩展MRIO核算隐含能源、水和粮食投入，再以结构路径分析识别关键产品与供应链，并结合就业及增加值。 资源压力沿全球生产链分布；最终产品与上游关键路径提供了需求侧和生产侧两类干预位置。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1016/j.apenergy.2017.09.069"
-    }
+    },
+    "authors": [
+      "Anne Owen",
+      "Kate Scott",
+      "John Barrett"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.apenergy.2017.09.069",
+    "metadataChecked": "2026-12-22",
+    "citation": "Anne Owen, Kate Scott, John Barrett (2018). Identifying critical supply chains and final products: An input-output approach to exploring the energy-water-food nexus. Applied Energy. https://doi.org/10.1016/j.apenergy.2017.09.069"
   },
   {
     "id": "L019",
@@ -566,7 +803,7 @@
     ],
     "summary": "利用SDG指标间的秩相关识别统计协同与权衡；相关性本身不构成政策因果证据。",
     "method": "基于相关性的协同与权衡识别",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -579,7 +816,17 @@
       "text": "17项SDGs之间可能相互促进或相互制约，单目标评价不足以描述整体发展。 使用多国SDG指标，以Spearman秩相关识别正负关系，并汇总不同目标之间的统计协同与权衡。 减贫与较多其他目标表现为协同，负责任消费与生产等目标更常表现出权衡，且关联模式具有地区差异。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1002/2017EF000632"
-    }
+    },
+    "authors": [
+      "Prajal Pradhan",
+      "Luís Costa",
+      "Diego Rybski",
+      "Wolfgang Lucht",
+      "Jürgen P. Kropp"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/2017ef000632",
+    "metadataChecked": "2026-12-22",
+    "citation": "Prajal Pradhan, Luís Costa, Diego Rybski, Wolfgang Lucht, Jürgen P. Kropp (2017). A systematic study of Sustainable Development Goal (SDG) interactions. Earth's Future. https://doi.org/10.1002/2017EF000632"
   },
   {
     "id": "L020",
@@ -597,7 +844,7 @@
     ],
     "summary": "使用存量、流量、反馈回路和时滞模拟水资源配置的长期跨系统影响。",
     "method": "系统动力学",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -610,7 +857,19 @@
       "text": "资源短缺、经济扩张和社会环境意识之间存在反馈与时滞，静态指标无法充分描述长期变化。 以汉江中下游为例，构建水—能源—粮食—社会系统动力学模型，加入水库调度及环境意识反馈，比较水资源配置情景。 给定模型结构下，社会反馈可以改变经济扩张与资源短缺路径，合理配置有助缓解跨部门约束。",
       "kind": "中文概述",
       "source": "https://doi.org/10.5194/hess-26-3965-2022"
-    }
+    },
+    "authors": [
+      "Yujie Zeng",
+      "Dedi Liu",
+      "Shenglian Guo",
+      "Lihua Xiong",
+      "Pan Liu",
+      "Jiabo Yin",
+      "Zhenhui Wu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.5194/hess-26-3965-2022",
+    "metadataChecked": "2026-12-22",
+    "citation": "Yujie Zeng, Dedi Liu, Shenglian Guo, Lihua Xiong, Pan Liu, Jiabo Yin, Zhenhui Wu (2022). A system dynamic model to quantify the impacts of water resources allocation on water–energy–food–society (WEFS) nexus. Hydrology and Earth System Sciences. https://doi.org/10.5194/hess-26-3965-2022"
   },
   {
     "id": "L021",
@@ -628,7 +887,7 @@
     ],
     "summary": "在多种资源约束下比较目标冲突，利用帕累托前沿呈现可行的农村系统设计。",
     "method": "多目标优化与帕累托分析",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -641,7 +900,16 @@
       "text": "偏远农村供电、供水和农业生产共享土地、水与资金，分割规划容易遗漏技术和资源竞争。 构建农村WEF技术超结构，联合优化设备规模、作物土地分配与运行，以非线性规划、ε约束法和帕累托筛选比较多目标方案。 能源作物与粮食作物存在土地权衡；经济最优不必然兼顾环境与社会目标，综合设计能给出一组折中方案。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1016/j.compchemeng.2020.107120"
-    }
+    },
+    "authors": [
+      "Alfonso Angel Medina-Santana",
+      "Antonio Flores-Tlacuahuac",
+      "Leopoldo Eduardo Cárdenas-Barrón",
+      "Luis Fabián Fuentes-Cortés"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.compchemeng.2020.107120",
+    "metadataChecked": "2026-12-22",
+    "citation": "Alfonso Angel Medina-Santana, Antonio Flores-Tlacuahuac, Leopoldo Eduardo Cárdenas-Barrón, Luis Fabián Fuentes-Cortés (2020). Optimal design of the water-energy-food nexus for rural communities. Computers &amp; Chemical Engineering. https://doi.org/10.1016/j.compchemeng.2020.107120"
   },
   {
     "id": "L022",
@@ -659,7 +927,7 @@
     ],
     "summary": "模拟作物对水分的产量响应，连接气象、土壤和田间管理。",
     "method": "作物水分—产量过程模型",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -672,7 +940,16 @@
       "text": "农业需要把水分供应与作物产量联系起来，以评估灌溉管理和气候条件变化。 AquaCrop连接冠层、生物量、水分生产率和收获指数，以气象、土壤、作物及管理数据模拟蒸腾与产量响应。 该方法建立了水分可利用性到生物量、再到收获产量的机制框架，支持不同供水与管理方案的比较。",
       "kind": "中文概述",
       "source": "https://doi.org/10.2134/agronj2008.0139s"
-    }
+    },
+    "authors": [
+      "Pasquale Steduto",
+      "Theodore C. Hsiao",
+      "Dirk Raes",
+      "Elias Fereres"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.2134/agronj2008.0139s",
+    "metadataChecked": "2026-12-22",
+    "citation": "Pasquale Steduto, Theodore C. Hsiao, Dirk Raes, Elias Fereres (2009). AquaCrop—The FAO crop model to simulate yield response to water: I. Concepts and underlying principles. Agronomy Journal. https://doi.org/10.2134/agronj2008.0139s"
   },
   {
     "id": "L023",
@@ -690,7 +967,7 @@
     ],
     "summary": "区分绿水、蓝水和灰水，核算作物生产及衍生产品的水足迹。",
     "method": "农业水足迹评价",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -703,7 +980,14 @@
       "text": "不同作物和地区的用水来源及污染压力不同，合并总量会掩盖农业水资源联系。 分别核算降水支撑的绿水、地表与地下水支撑的蓝水，以及按污染负荷和水质标准推算的灰水足迹，并分配到作物及衍生产品。 研究提供了区分水源和污染含义的作物水足迹核算框架，使跨产品、跨地区比较具有更清楚的物理口径。",
       "kind": "中文概述",
       "source": "https://doi.org/10.5194/hess-15-1577-2011"
-    }
+    },
+    "authors": [
+      "M. M. Mekonnen",
+      "A. Y. Hoekstra"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.5194/hess-15-1577-2011",
+    "metadataChecked": "2026-12-22",
+    "citation": "M. M. Mekonnen, A. Y. Hoekstra (2011). The green, blue and grey water footprint of crops and derived crop products. Hydrology and Earth System Sciences. https://doi.org/10.5194/hess-15-1577-2011"
   },
   {
     "id": "L024",
@@ -719,7 +1003,7 @@
     ],
     "summary": "从GRACE陆地总储水异常中扣除其他储水分量，估算区域地下水储量变化。",
     "method": "GRACE卫星地下水储量估算",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -732,7 +1016,15 @@
       "text": "地下水变化难以全面地面监测，但其长期净损失关系到灌溉与供水的可持续性。 结合GRACE重力观测与陆面水文模型，从陆地总储水异常中扣除土壤水等非地下水分量，估算印度西北部地下水储量变化。 研究显示2002—2008年研究区存在明显地下水净损失，揭示农业用水与资源长期可持续性之间的矛盾。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1038/nature08238"
-    }
+    },
+    "authors": [
+      "Matthew Rodell",
+      "Isabella Velicogna",
+      "James S. Famiglietti"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/nature08238",
+    "metadataChecked": "2026-12-22",
+    "citation": "Matthew Rodell, Isabella Velicogna, James S. Famiglietti (2009). Satellite-based estimates of groundwater depletion in India. Nature. https://doi.org/10.1038/nature08238"
   },
   {
     "id": "L025",
@@ -748,7 +1040,7 @@
     ],
     "summary": "将流域供水、部门需求、工程和生态流量纳入按优先级配置的情景框架。",
     "method": "WEAP21流域水资源规划模型",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -761,7 +1053,16 @@
       "text": "流域中供水、需求、工程与制度规则同时约束分配，按支付意愿排序不足以表示现实管理。 WEAP21整合部门需水、供水网络、基础设施和生态流量，通过需求优先级与供水偏好分配水量，并比较不同气候和管理情景。 模型可在同一物理网络中呈现制度规则改变如何重分配供水与短缺，为跨部门管理提供情景工具。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1080/02508060508691893"
-    }
+    },
+    "authors": [
+      "David Yates",
+      "Jack Sieber",
+      "David Purkey",
+      "Annette Huber-Lee"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1080/02508060508691893",
+    "metadataChecked": "2026-12-22",
+    "citation": "David Yates, Jack Sieber, David Purkey, Annette Huber-Lee (2005). WEAP21—A demand-, priority-, and preference-driven water planning model: Part 1: Model characteristics. Water International. https://doi.org/10.1080/02508060508691893"
   },
   {
     "id": "L026",
@@ -777,7 +1078,7 @@
     ],
     "summary": "沿一次能源、转换设备、被动系统和最终服务追踪能源流，使用桑基图识别损失和改进空间。",
     "method": "能源流核算与桑基图分析",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -790,7 +1091,14 @@
       "text": "宏观能源平衡难以指出能源最终满足何种需求，以及效率改善应发生在哪一技术环节。 沿能源来源、转换设备、被动系统和最终服务追踪能源流，利用统一口径与技术参数分配流量，并用桑基图展示。 关键节能空间同时取决于流量规模和效率改进潜力，设备效率与最终服务需求需要联合评价。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1016/j.enpol.2009.08.054"
-    }
+    },
+    "authors": [
+      "Jonathan M. Cullen",
+      "Julian M. Allwood"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.enpol.2009.08.054",
+    "metadataChecked": "2026-12-22",
+    "citation": "Jonathan M. Cullen, Julian M. Allwood (2010). The efficient use of energy: Tracing the global flow of energy from fuel to service. Energy Policy. https://doi.org/10.1016/j.enpol.2009.08.054"
   },
   {
     "id": "L027",
@@ -866,7 +1174,7 @@
     ],
     "summary": "通过模块化作物过程模型连接天气、土壤、遗传参数和农业管理，模拟产量及资源需求。",
     "method": "模块化的作物过程模拟体系",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -879,7 +1187,22 @@
       "text": "天气、土壤、作物品种和农业管理共同影响产量，需要可共享组件的过程模型来比较生产方案。 DSSAT将作物、天气、土壤和管理过程组织到模块化框架，支持不同品种、播期、灌溉和施肥条件下的模拟。 模块化结构允许不同作物模型共享过程组件，并在一致的自然机制下比较管理和环境情景。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1016/S1161-0301(02)00107-7"
-    }
+    },
+    "authors": [
+      "J.W Jones",
+      "G Hoogenboom",
+      "C.H Porter",
+      "K.J Boote",
+      "W.D Batchelor",
+      "L.A Hunt",
+      "P.W Wilkens",
+      "U Singh",
+      "A.J Gijsman",
+      "J.T Ritchie"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/s1161-0301(02)00107-7",
+    "metadataChecked": "2026-12-22",
+    "citation": "J.W Jones, G Hoogenboom, C.H Porter, K.J Boote, W.D Batchelor, L.A Hunt, P.W Wilkens, U Singh, A.J Gijsman, J.T Ritchie (2003). The DSSAT cropping system model. European Journal of Agronomy. https://doi.org/10.1016/S1161-0301(02)00107-7"
   },
   {
     "id": "L030",
@@ -927,7 +1250,7 @@
     ],
     "summary": "以得克萨斯州科罗拉多流域干旱为例，比较跨部门影响及管理响应。",
     "method": "多部门干旱影响分析",
-    "status": "待官网核验",
+    "status": "Crossref 题名、年份与 DOI 已核对，出版商原文待核",
     "source": "研究方法汇总/研究方法文献清单.xlsx",
     "note": "根据整理材料与题名形成的中文导读，非出版商原文摘要。",
     "analysis": {
@@ -940,7 +1263,17 @@
       "text": "长期干旱通过水库、农业和能源基础设施传播，但不同部门受损并不一致。 以得克萨斯州科罗拉多流域2008—2015年干旱为案例，分析水资源、农业、电力与管理响应，联系产业和技术条件解释差异。 农业与水资源系统受到明显冲击，但电力部门未出现同样重大的不利影响，与当地水电占比较低和部分低耗水技术有关。",
       "kind": "中文概述",
       "source": "https://doi.org/10.5194/nhess-24-1871-2024"
-    }
+    },
+    "authors": [
+      "Stephen B. Ferencz",
+      "Ning Sun",
+      "Sean W. D. Turner",
+      "Brian A. Smith",
+      "Jennie S. Rice"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.5194/nhess-24-1871-2024",
+    "metadataChecked": "2026-12-22",
+    "citation": "Stephen B. Ferencz, Ning Sun, Sean W. D. Turner, Brian A. Smith, Jennie S. Rice (2024). Multisectoral analysis of drought impacts and management responses to the 2008–2015 record drought in the Colorado Basin, Texas. Natural Hazards and Earth System Sciences. https://doi.org/10.5194/nhess-24-1871-2024"
   },
   {
     "id": "D000",
@@ -3686,7 +4019,8 @@
       "时间与频率": "年度与月度，历史起点、最新期及缺失情况依报告国和商品分类而异，不能假定为统一平衡面板；在官方Data availability核对。",
       "版本与本次检查": "动态修订数据库，没有单一固定全库版本。2026年12月10日官方Recent releases列示北马其顿2026年10月、中国香港2026年9月等月度新数据；这些发布不等于各国2026年全年度均已齐备。下载时保存提取日期、分类版本及修订状态。",
       "访问与使用条件": "提供免费访问，账户、API及高级服务的额度与功能不同；查询和再分发受UN Comtrade使用协议及公平使用规则约束，不标作CC0。批量程序访问使用官方API并遵守当前配额。",
-      "适用与限制": "可研究农产品贸易来源、进口依赖和网络暴露。协调HS等分类、镜像贸易、转口与估值差异；单位价值不能直接等同同质价格，双边贸易也不直接给出具体海运路线。"
+      "适用与限制": "可研究农产品贸易来源、进口依赖和网络暴露。协调HS等分类、镜像贸易、转口与估值差异；单位价值不能直接等同同质价格，双边贸易也不直接给出具体海运路线。",
+      "贸易口径": "贸易统计本身不含虚拟水或隐含碳系数；需另接足迹系数，并处理镜像差异、转口及HS版本变化。"
     },
     "links": [
       {
@@ -3704,6 +4038,10 @@
       {
         "label": "使用协议",
         "url": "https://comtrade.un.org/en/license-agreement"
+      },
+      {
+        "label": "联合国商品贸易统计说明",
+        "url": "https://comtrade.un.org/en/trade-statistics"
       }
     ],
     "status": "官方数据说明及当日发布目录已核对",
@@ -3935,5 +4273,390 @@
     },
     "status": "官方版本、覆盖与尺度说明已核对",
     "added": "2026-12-17"
+  },
+  {
+    "id": "D024",
+    "title": "联合国全球 SDG 指标数据库（UNSD）",
+    "url": "https://unstats.un.org/sdgs/dataportal",
+    "year": 0,
+    "journal": "联合国统计司 UNSD",
+    "categories": [
+      "数据资源"
+    ],
+    "tags": [
+      "Nexus",
+      "粮食安全",
+      "气候变化"
+    ],
+    "datasetType": "公开数据集",
+    "summary": "覆盖17项可持续发展目标的全球官方指标入口，可按国家、指标与年份检索和下载。适合连接水、能源、粮食与生态目标，开展跨国面板、目标协同与进展评估。",
+    "status": "官方入口与说明已核对",
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "sources": [
+      "https://unstats.un.org/sdgs/news",
+      "https://unstats.un.org/sdgs/metadata/"
+    ],
+    "dataDetails": {
+      "变量与用途": "SDG 2、6、7、12、13、15等指标及分组序列；每个指标可对应多个统计序列。",
+      "空间与时间": "全球国家或地区为主；各序列覆盖范围、起止年份和分组随指标而异。",
+      "获取方式": "表格及批量下载；程序化访问可使用官方SDG API与SDMX服务。",
+      "使用边界": "需核对指标元数据、单位、估计标记和国家/国际协调序列；各指标覆盖年份不同。",
+      "开放与引用": "公开数据入口；具体文件使用、再分发及引用遵循提供机构和所选数据集条款。"
+    },
+    "links": [
+      {
+        "label": "访问官方数据入口",
+        "url": "https://unstats.un.org/sdgs/dataportal"
+      },
+      {
+        "label": "官方来源与使用说明",
+        "url": "https://unstats.un.org/sdgs/news"
+      },
+      {
+        "label": "补充官方说明",
+        "url": "https://unstats.un.org/sdgs/metadata/"
+      }
+    ],
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+  },
+  {
+    "id": "D025",
+    "title": "UN-Water SDG 6：水与卫生数据门户",
+    "url": "https://www.sdg6data.org/",
+    "year": 0,
+    "journal": "UN-Water",
+    "categories": [
+      "数据资源"
+    ],
+    "tags": [
+      "Nexus"
+    ],
+    "datasetType": "公开数据集",
+    "summary": "整合SDG 6全部全球指标与相关社会、经济、环境参数，支持查看国家水与卫生进展。适合水安全、用水效率、水压力及水生态研究。",
+    "status": "官方入口与说明已核对",
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "sources": [
+      "https://www.sdg6data.org/en/about/data-sources",
+      "https://www.sdg6data.org/en/api"
+    ],
+    "dataDetails": {
+      "变量与用途": "饮水、卫生、废水、水质、用水效率、水压力、综合水资源管理、跨界合作及水生态系统。",
+      "空间与时间": "全球国家或地区为主；各序列覆盖范围、起止年份和分组随指标而异。",
+      "获取方式": "门户查询与下载；官方Indicators API提供程序化访问。",
+      "使用边界": "与SDG总库及各托管机构数据库存在重叠；按指标核对原始来源与更新批次。",
+      "开放与引用": "公开数据入口；具体文件使用、再分发及引用遵循提供机构和所选数据集条款。"
+    },
+    "links": [
+      {
+        "label": "访问官方数据入口",
+        "url": "https://www.sdg6data.org/"
+      },
+      {
+        "label": "官方来源与使用说明",
+        "url": "https://www.sdg6data.org/en/about/data-sources"
+      },
+      {
+        "label": "补充官方说明",
+        "url": "https://www.sdg6data.org/en/api"
+      }
+    ],
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+  },
+  {
+    "id": "D026",
+    "title": "FAO SDG 指标数据门户",
+    "url": "https://www.fao.org/sustainable-development-goals-data-portal/en",
+    "year": 0,
+    "journal": "FAO",
+    "categories": [
+      "数据资源"
+    ],
+    "tags": [
+      "Nexus",
+      "粮食安全",
+      "农食系统"
+    ],
+    "datasetType": "公开数据集",
+    "summary": "提供FAO负责的SDG指标与方法说明，覆盖粮食、农业、自然资源及可持续利用，适合把粮食安全与资源约束连接到统一指标框架。",
+    "status": "官方入口与说明已核对",
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "sources": [
+      "https://www.fao.org/sustainable-development-goals-data-portal/data",
+      "https://www.fao.org/statistics/data-dissemination/sustainable-development-goals/en"
+    ],
+    "dataDetails": {
+      "变量与用途": "饥饿与粮食不安全、农业生产与可持续性、水利用、森林和渔业等。",
+      "空间与时间": "全球国家或地区为主；各序列覆盖范围、起止年份和分组随指标而异。",
+      "获取方式": "数据页连接FAOData Explorer；依平台提供的导出与访问功能使用。",
+      "使用边界": "部分指标也见FAOSTAT与联合国SDG总库，应按指标代码和版本去重；数据浏览器部分功能仍为Beta。",
+      "开放与引用": "公开数据入口；具体文件使用、再分发及引用遵循提供机构和所选数据集条款。"
+    },
+    "links": [
+      {
+        "label": "访问官方数据入口",
+        "url": "https://www.fao.org/sustainable-development-goals-data-portal/en"
+      },
+      {
+        "label": "官方来源与使用说明",
+        "url": "https://www.fao.org/sustainable-development-goals-data-portal/data"
+      },
+      {
+        "label": "补充官方说明",
+        "url": "https://www.fao.org/statistics/data-dissemination/sustainable-development-goals/en"
+      }
+    ],
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+  },
+  {
+    "id": "D027",
+    "title": "UNEP SDG：环境指标与国家计分卡",
+    "url": "https://sdgs.unep.org/",
+    "year": 0,
+    "journal": "UNEP",
+    "categories": [
+      "数据资源"
+    ],
+    "tags": [
+      "Nexus",
+      "气候变化"
+    ],
+    "datasetType": "公开数据集",
+    "summary": "提供SDG环境维度、国家计分卡及物质足迹工具入口，覆盖自然资源、水、生态系统和循环经济，适合补充WEFE研究的环境结果指标。",
+    "status": "官方入口与说明已核对",
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "sources": [
+      "https://sdgs.unep.org/"
+    ],
+    "dataDetails": {
+      "变量与用途": "SDG 6、8、12、14、15、17的环境指标；国家计分卡覆盖环境相关指标。",
+      "空间与时间": "全球国家或地区为主；各序列覆盖范围、起止年份和分组随指标而异。",
+      "获取方式": "按目标浏览，进入国家计分卡与Global Footprint Tool；具体数据获取方式随工具而异。",
+      "使用边界": "属于环境指标与工具门户；不能将全部计分卡指标视为UNEP独立采集数据，也不能据计分卡推断政策因果效果。",
+      "开放与引用": "公开数据入口；具体文件使用、再分发及引用遵循提供机构和所选数据集条款。"
+    },
+    "links": [
+      {
+        "label": "访问官方数据入口",
+        "url": "https://sdgs.unep.org/"
+      },
+      {
+        "label": "官方来源与使用说明",
+        "url": "https://sdgs.unep.org/"
+      }
+    ],
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+  },
+  {
+    "id": "D028",
+    "title": "Tracking SDG 7：能源进展数据",
+    "url": "https://trackingsdg7.esmap.org/downloads",
+    "year": 0,
+    "journal": "IEA / IRENA / UNSD / 世界银行 / WHO",
+    "categories": [
+      "数据资源"
+    ],
+    "tags": [
+      "Nexus",
+      "气候变化"
+    ],
+    "datasetType": "公开数据集",
+    "summary": "提供能源可及性、可再生能源与能源效率的官方SDG 7监测数据。下载页分别提供指标数据文件，适合能源转型与资源公平研究。",
+    "status": "官方入口与说明已核对",
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "sources": [
+      "https://trackingsdg7.esmap.org/downloads"
+    ],
+    "dataDetails": {
+      "变量与用途": "电力可及、清洁烹饪、可再生能源占比、能源强度、国际公共资金流和人均可再生能源装机。",
+      "空间与时间": "全球国家或地区为主；各序列覆盖范围、起止年份和分组随指标而异。",
+      "获取方式": "官方Downloads页面提供各指标XLSX下载及配套报告。",
+      "使用边界": "报告发布年份不等于所有数据的观测年份；能源强度变化需结合经济结构解释。",
+      "开放与引用": "公开数据入口；具体文件使用、再分发及引用遵循提供机构和所选数据集条款。"
+    },
+    "links": [
+      {
+        "label": "访问官方数据入口",
+        "url": "https://trackingsdg7.esmap.org/downloads"
+      },
+      {
+        "label": "官方来源与使用说明",
+        "url": "https://trackingsdg7.esmap.org/downloads"
+      }
+    ],
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+  },
+  {
+    "id": "D029",
+    "title": "WHO/UNICEF JMP：饮水、卫生与个人卫生数据",
+    "url": "https://washdata.org/",
+    "year": 0,
+    "journal": "WHO / UNICEF",
+    "categories": [
+      "数据资源"
+    ],
+    "tags": [
+      "Nexus"
+    ],
+    "datasetType": "公开数据集",
+    "summary": "提供家庭、学校及医疗机构的饮水、环境卫生与个人卫生监测数据，适合研究水服务可及性、城乡差异与社会公平。",
+    "status": "官方入口与说明已核对",
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "sources": [
+      "https://washdata.org/data/downloads",
+      "https://washdata.org/data/api"
+    ],
+    "dataDetails": {
+      "变量与用途": "WASH服务水平与分组估计；家庭、学校、医疗机构按不同统计框架发布。",
+      "空间与时间": "全球国家或地区为主；各序列覆盖范围、起止年份和分组随指标而异。",
+      "获取方式": "Downloads提供世界数据文件；WASH API支持免费程序化访问和CSV输出。",
+      "使用边界": "估计序列与原始调查值需区分；不同场所和服务等级不可直接拼接比较。",
+      "开放与引用": "公开数据入口；具体文件使用、再分发及引用遵循提供机构和所选数据集条款。"
+    },
+    "links": [
+      {
+        "label": "访问官方数据入口",
+        "url": "https://washdata.org/"
+      },
+      {
+        "label": "官方来源与使用说明",
+        "url": "https://washdata.org/data/downloads"
+      },
+      {
+        "label": "补充官方说明",
+        "url": "https://washdata.org/data/api"
+      }
+    ],
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+  },
+  {
+    "id": "D030",
+    "title": "UNSD 能源统计数据库",
+    "url": "https://unstats.un.org/unsd/energystats/data/",
+    "year": 0,
+    "journal": "联合国统计司 UNSD",
+    "categories": [
+      "数据资源"
+    ],
+    "tags": [
+      "Nexus",
+      "气候变化"
+    ],
+    "datasetType": "公开数据集",
+    "summary": "提供能源生产、贸易、转化与最终消费的年度统计，覆盖燃料、电力及热力，适合建立国家能源结构及水—能源关联分析的基础变量。",
+    "status": "官方入口与说明已核对",
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "sources": [
+      "https://unstats.un.org/unsd/energystats/data/",
+      "https://data.un.org/Default.aspx"
+    ],
+    "dataDetails": {
+      "变量与用途": "一次和二次能源的生产、进出口、转换及消费；按能源产品与流量分类。",
+      "空间与时间": "全球国家或地区为主；各序列覆盖范围、起止年份和分组随指标而异。",
+      "获取方式": "官方能源统计页指向UNdata查询与Web Service等数据访问入口。",
+      "使用边界": "与UNdata能源模块为同源入口；注意能源单位、平衡表口径与缺失标记。",
+      "开放与引用": "公开数据入口；具体文件使用、再分发及引用遵循提供机构和所选数据集条款。"
+    },
+    "links": [
+      {
+        "label": "访问官方数据入口",
+        "url": "https://unstats.un.org/unsd/energystats/data/"
+      },
+      {
+        "label": "官方来源与使用说明",
+        "url": "https://unstats.un.org/unsd/energystats/data/"
+      },
+      {
+        "label": "补充官方说明",
+        "url": "https://data.un.org/Default.aspx"
+      }
+    ],
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+  },
+  {
+    "id": "D031",
+    "title": "IRENASTAT：可再生能源统计下载",
+    "url": "https://www.irena.org/Data/Downloads/IRENASTAT",
+    "year": 0,
+    "journal": "IRENA",
+    "categories": [
+      "数据资源"
+    ],
+    "tags": [
+      "Nexus",
+      "气候变化"
+    ],
+    "datasetType": "公开数据集",
+    "summary": "可再生能源统计的官方数据下载入口，适合补充各国能源转型与技术结构数据，并与水、土地和农业变量匹配。",
+    "status": "官方入口与说明已核对",
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "sources": [
+      "https://www.irena.org/Data/Downloads/IRENASTAT"
+    ],
+    "dataDetails": {
+      "变量与用途": "可再生能源统计；具体技术分类、装机和发电指标以所选数据表为准。",
+      "空间与时间": "全球国家或地区为主；各序列覆盖范围、起止年份和分组随指标而异。",
+      "获取方式": "通过IRENASTAT下载页选择数据；本轮已确认官方入口，未逐表下载验证。",
+      "使用边界": "装机容量与实际发电量是不同指标；下载时记录单位、版本、观测年份与使用条款。",
+      "开放与引用": "公开数据入口；具体文件使用、再分发及引用遵循提供机构和所选数据集条款。"
+    },
+    "links": [
+      {
+        "label": "访问官方数据入口",
+        "url": "https://www.irena.org/Data/Downloads/IRENASTAT"
+      },
+      {
+        "label": "官方来源与使用说明",
+        "url": "https://www.irena.org/Data/Downloads/IRENASTAT"
+      }
+    ],
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+  },
+  {
+    "id": "D032",
+    "title": "UNdata：联合国综合统计检索",
+    "url": "https://data.un.org/Default.aspx",
+    "year": 0,
+    "journal": "联合国统计司 UNSD / 联合国统计系统",
+    "categories": [
+      "数据资源"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "datasetType": "公开数据集",
+    "summary": "汇集联合国系统多主题统计，覆盖能源、农业、环境、人口、国民账户和贸易，适合寻找WEFE研究所需的背景与控制变量。",
+    "status": "官方入口与说明已核对",
+    "added": "2026-12-10",
+    "verified": "2026-12-10",
+    "sources": [
+      "https://data.un.org/Default.aspx"
+    ],
+    "dataDetails": {
+      "变量与用途": "能源生产贸易消费、农业生产、人口、GDP、土地、供水卫生等；按数据集区分。",
+      "空间与时间": "全球国家或地区为主；各序列覆盖范围、起止年份和分组随指标而异。",
+      "获取方式": "数据库检索、统计表CSV和Web Service入口。",
+      "使用边界": "汇聚库与各专业机构入口可能重复，来源、更新时间与许可应逐数据集核对。",
+      "开放与引用": "公开数据入口；具体文件使用、再分发及引用遵循提供机构和所选数据集条款。"
+    },
+    "links": [
+      {
+        "label": "访问官方数据入口",
+        "url": "https://data.un.org/Default.aspx"
+      },
+      {
+        "label": "官方来源与使用说明",
+        "url": "https://data.un.org/Default.aspx"
+      }
+    ],
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
   }
 ]

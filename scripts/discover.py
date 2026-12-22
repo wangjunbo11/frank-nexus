@@ -15,6 +15,27 @@ def relevant_title(title):
     if any(w in t for w in ['climate','warming','drought']) and any(w in t for w in ['crop','agri','food','water']):return True
     return 'food security' in t or 'agrifood' in t or 'agri-food' in t
 
+def screen(curated, candidates):
+    """Filter exact identifiers, flag possible title collisions for review."""
+    def key(x):
+        return x['url'].casefold().rstrip('/').split('doi.org/')[-1]
+    def title(x):
+        return ''.join(c for c in x['title'].casefold() if c.isalnum())
+    known = {key(x) for x in curated}
+    titles = {title(x) for x in curated}
+    kept = []
+    for x in candidates:
+        if key(x) in known:
+            continue
+        known.add(key(x))
+        label = title(x)
+        x['reviewQueue'] = ('题名重复需复核' if label in titles else
+                            '优先核验' if x.get('journalPriority') or
+                            ('nexus' in label and 'water' in label) else '常规核验')
+        titles.add(label)
+        kept.append(x)
+    return kept
+
 def run():
     curated=json.loads((ROOT/'catalog.json').read_text())
     candidates=json.loads((ROOT/'candidates.json').read_text())
@@ -42,6 +63,7 @@ def run():
             time.sleep(1)
         except Exception as exc: errors.append(query+': '+str(exc))
     candidates.sort(key=lambda x:(x.get('discovered',''),x.get('journalPriority',False)),reverse=True)
+    candidates=screen(curated,candidates)[:300]
     (ROOT/'candidates.json').write_text(json.dumps(candidates[:300],ensure_ascii=False,indent=2)+'\n')
     (ROOT/'discovery-status.json').write_text(json.dumps({'lastAttempt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'errors':errors,'candidateCount':len(candidates)},ensure_ascii=False,indent=2)+'\n')
     if errors: raise SystemExit('\n'.join(errors))

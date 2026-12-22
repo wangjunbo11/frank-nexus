@@ -7,3 +7,11 @@ class DiscoveryTests(unittest.TestCase):
  def test_resource_nexus_is_relevant(self):self.assertTrue(d.relevant_title('The dual impact of trade on the water-energy-food nexus globally'))
  def test_malformed_dates_are_not_guessed(self):self.assertIsNone(d.publication_date({'published':{'date-parts':[[2026,18,50]]}}))
 if __name__=='__main__':unittest.main()
+
+class ScreeningTests(unittest.TestCase):
+ def test_keep_distinct_doi_for_review(self):
+  base={'title':'Water nexus','url':'https://doi.org/10.1/ABC'}
+  other=dict(base,url='https://doi.org/10.1/def')
+  result=d.screen([base],[dict(base,url='http://dx.doi.org/10.1/abc/'),other,other])
+  self.assertEqual(len(result),1)
+  self.assertEqual(result[0]['reviewQueue'],'题名重复需复核')

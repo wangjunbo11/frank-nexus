@@ -77,3 +77,16 @@ for x in datasets:
  else:body+='<a class="primary" href="'+e(x['url'])+'" target="_blank" rel="noopener noreferrer">访问官方数据入口 ↗</a>'
  page(Path('data/'+x['id']+'.html'),x['title'],body,crumb='数据资源',toc='<a href="index.html">数据资源目录</a><a href="../index.html">返回资料库</a>')
 print('Built',len(datasets),'data pages with dataset classifications.')
+
+topics=json.loads((ROOT.parent/'config/research.json').read_text())
+body='<p class="lead">从问题出发选择方法，再核对论文和数据。以下是研究设计建议，尚未完成实证检验。</p>'
+toc=''
+for num,t in enumerate(topics,1):
+ anchor='topic-'+str(num)
+ toc+=f'<a href="#{anchor}">{num} · {e(t["method"])}</a>'
+ body+=f'<section><h2 id="{anchor}">{e(t["question"])}</h2><h3>{e(t["method"])}</h3><p>{e(t["design"])}</p><p><strong>解释边界</strong>　{e(t["limit"])}</p>'
+ for key in t['ids']:
+  folder={'L':'literature','D':'data'}[key[0]]
+  body+=f'<p><a href="../{folder}/{e(key)}.html">{e(key)} · {e(recordmap[key]["title"])} ↗</a></p>'
+ body+='</section>'
+page(Path('research/index.html'),'研究方法与选题',body,crumb='研究设计',toc=toc)

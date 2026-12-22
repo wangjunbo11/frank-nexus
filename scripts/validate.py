@@ -46,3 +46,21 @@ for sid,section in sections.items():
 for r in references:
     for sid in r['usedIn']:assert r['id'] in sections[sid]['referenceIds']
 print('PASS: separated bibliography and bidirectional section citation associations.')
+
+papers={x['id']:x for x in a if x['id'].startswith('L')}
+datasets={x['id']:x for x in a if x['id'].startswith('D')}
+seen={}
+for pid,paper in papers.items():
+    doi=paper['url'].casefold().rstrip('/').split('doi.org/')[-1]
+    assert doi not in seen,('Duplicate paper',pid,seen.get(doi))
+    seen[doi]=pid
+    for did in paper.get('relatedDataIds',[]):
+        assert pid in datasets[did].get('relatedLiteratureIds',[]),(pid,did)
+for did,dataset in datasets.items():
+    for pid in dataset.get('relatedLiteratureIds',[]):
+        assert did in papers[pid].get('relatedDataIds',[]),(did,pid)
+print('Quality:',len(papers),'papers,',sum(bool(x.get('reading')) for x in papers.values()),'close readings,',
+      sum(bool(x.get('authors')) for x in papers.values()),'with authors,',
+      sum(x['status']=='待官网核验' for x in papers.values()),'pending primary checks,',
+      sum('原文待核' in x['status'] for x in papers.values()),'metadata only,',
+      len(datasets),'datasets,',sum(not x['usedIn'] for x in references),'uncited references')

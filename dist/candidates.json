@@ -8,7 +8,8 @@
     "year": 2026,
     "publishedDate": "2026-12-20",
     "discovered": "2026-12-20",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -19,7 +20,8 @@
     "year": 2026,
     "publishedDate": "2026-12-19",
     "discovered": "2026-12-20",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -30,7 +32,8 @@
     "year": 2026,
     "publishedDate": "2026-12-18",
     "discovered": "2026-12-18",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -41,7 +44,8 @@
     "year": 2026,
     "publishedDate": "2026-12-16",
     "discovered": "2026-12-16",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "id": "A7c2500a1ab74",
@@ -51,7 +55,8 @@
     "year": 2026,
     "discovered": "2026-12-14",
     "journalPriority": true,
-    "status": "出版商记录已发现；待核查方法、结果和数据对应关系"
+    "status": "出版商记录已发现；待核查方法、结果和数据对应关系",
+    "reviewQueue": "优先核验"
   },
   {
     "journalPriority": false,
@@ -62,7 +67,8 @@
     "year": 2026,
     "publishedDate": "2026-12-13",
     "discovered": "2026-12-13",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -73,7 +79,8 @@
     "year": 2026,
     "publishedDate": "2026-12-11",
     "discovered": "2026-12-11",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "id": "A2b42671d959b",
@@ -84,7 +91,8 @@
     "publishedDate": "2026-12-04",
     "discovered": "2026-12-10",
     "journalPriority": true,
-    "status": "出版商记录已发现；留待前沿轮值核查方法、结果及数据"
+    "status": "出版商记录已发现；留待前沿轮值核查方法、结果及数据",
+    "reviewQueue": "优先核验"
   },
   {
     "journalPriority": false,
@@ -95,7 +103,8 @@
     "year": 2026,
     "publishedDate": "2026-12-09",
     "discovered": "2026-12-09",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -106,7 +115,8 @@
     "year": 2026,
     "publishedDate": "2026-12-09",
     "discovered": "2026-12-09",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "id": "A830045",
@@ -116,7 +126,8 @@
     "year": 2026,
     "publishedDate": "2026-12-07",
     "discovered": "2026-12-08",
-    "status": "出版商已刊出可引用的接收稿；后续核查模型校准与数据限制，尚未纳入正式核心文献"
+    "status": "出版商已刊出可引用的接收稿；后续核查模型校准与数据限制，尚未纳入正式核心文献",
+    "reviewQueue": "优先核验"
   },
   {
     "journalPriority": false,
@@ -127,7 +138,8 @@
     "year": 2026,
     "publishedDate": "2026-12-08",
     "discovered": "2026-12-08",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -138,7 +150,8 @@
     "year": 2026,
     "publishedDate": "2026-12-08",
     "discovered": "2026-12-08",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -149,7 +162,8 @@
     "year": 2026,
     "publishedDate": "2026-12-07",
     "discovered": "2026-12-07",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -160,7 +174,8 @@
     "year": 2026,
     "publishedDate": "2026-12-05",
     "discovered": "2026-12-06",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -171,7 +186,8 @@
     "year": 2026,
     "publishedDate": "2026-12-04",
     "discovered": "2026-12-05",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "id": "A69c1547a47e5",
@@ -182,7 +198,8 @@
     "publishedDate": "2026-11-10",
     "discovered": "2026-12-03",
     "journalPriority": true,
-    "status": "出版社记录已发现；留待后续核心阅读与方法结果核验，不计入今日正式文献"
+    "status": "出版社记录已发现；留待后续核心阅读与方法结果核验，不计入今日正式文献",
+    "reviewQueue": "优先核验"
   },
   {
     "journalPriority": false,
@@ -193,7 +210,8 @@
     "year": 2026,
     "publishedDate": "2026-12-02",
     "discovered": "2026-12-02",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -204,7 +222,8 @@
     "year": 2026,
     "publishedDate": "2026-11-28",
     "discovered": "2026-11-29",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -215,7 +234,8 @@
     "year": 2026,
     "publishedDate": "2026-11-28",
     "discovered": "2026-11-29",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -226,7 +246,8 @@
     "year": 2026,
     "publishedDate": "2026-11-28",
     "discovered": "2026-11-29",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -237,7 +258,8 @@
     "year": 2026,
     "publishedDate": "2026-11-27",
     "discovered": "2026-11-28",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -248,7 +270,8 @@
     "year": 2026,
     "publishedDate": "2026-11-26",
     "discovered": "2026-11-26",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -259,7 +282,8 @@
     "year": 2026,
     "publishedDate": "2026-11-24",
     "discovered": "2026-11-24",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -270,7 +294,8 @@
     "year": 2026,
     "publishedDate": "2026-11-21",
     "discovered": "2026-11-22",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -281,7 +306,8 @@
     "year": 2026,
     "publishedDate": "2026-11-20",
     "discovered": "2026-11-21",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "id": "A487a3e752489",
@@ -293,7 +319,8 @@
     "discovered": "2026-11-20",
     "journalPriority": true,
     "status": "候选",
-    "reason": "官方检索记录已定位；出版商全文或摘要访问受限，尚不足以核实方法与结论，暂不收入正式库。"
+    "reason": "官方检索记录已定位；出版商全文或摘要访问受限，尚不足以核实方法与结论，暂不收入正式库。",
+    "reviewQueue": "优先核验"
   },
   {
     "id": "A9912a73c59a9",
@@ -305,7 +332,8 @@
     "discovered": "2026-11-20",
     "journalPriority": true,
     "status": "候选",
-    "reason": "官方检索记录已定位；出版商全文或摘要访问受限，尚不足以核实方法与结论，暂不收入正式库。"
+    "reason": "官方检索记录已定位；出版商全文或摘要访问受限，尚不足以核实方法与结论，暂不收入正式库。",
+    "reviewQueue": "优先核验"
   },
   {
     "journalPriority": false,
@@ -316,7 +344,8 @@
     "year": 2026,
     "publishedDate": "2026-11-20",
     "discovered": "2026-11-20",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -327,7 +356,8 @@
     "year": 2026,
     "publishedDate": "2026-11-20",
     "discovered": "2026-11-20",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -338,7 +368,8 @@
     "year": 2026,
     "publishedDate": "2026-11-20",
     "discovered": "2026-11-20",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "journalPriority": false,
@@ -349,7 +380,8 @@
     "year": 2026,
     "publishedDate": "2026-11-20",
     "discovered": "2026-11-20",
-    "status": "Crossref检索候选·待相关性与官网核验"
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   },
   {
     "id": "A8d38ee19f03b",
@@ -360,7 +392,8 @@
     "discovered": "2026-11-18",
     "journalPriority": true,
     "status": "候选",
-    "reason": "已核对Crossref元数据；出版商摘要访问受限，未据题名编写正式结论。"
+    "reason": "已核对Crossref元数据；出版商摘要访问受限，未据题名编写正式结论。",
+    "reviewQueue": "优先核验"
   },
   {
     "id": "Aae90e3f0216a",
@@ -372,6 +405,7 @@
     "discovered": "2026-11-18",
     "journalPriority": true,
     "status": "候选",
-    "reason": "官方搜索记录标为Editorial；全文访问受限，保留候选，不补写实证结论。"
+    "reason": "官方搜索记录标为Editorial；全文访问受限，保留候选，不补写实证结论。",
+    "reviewQueue": "优先核验"
   }
 ]
