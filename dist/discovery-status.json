@@ -1,16 +1,9 @@
 {
-  "lastAttempt": "2026-12-22T06:55:12.398706+00:00",
+  "lastAttempt": "2026-12-22T20:30:28.776613+00:00",
   "errors": [],
-  "candidateCount": 255,
+  "candidateCount": 316,
   "fetched": 540,
-  "added": 276,
-  "historyYear": 2025,
-  "batches": 9,
-  "lastAudit": {
-    "date": "2026-12-22",
-    "checked": 310,
-    "promoted": 55,
-    "metadataOnly": 244,
-    "exceptions": 11
-  }
+  "added": 61,
+  "historyYear": 2024,
+  "batches": 9
 }
