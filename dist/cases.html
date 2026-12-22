@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>案例时间线 · Frank Nexus</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="insights.css"></head><body><div class="wrap">
+<div class="top"><a href="index.html">← Frank Nexus 资料库</a><a href="analysis.html">文献分析 ↗</a></div>
+<p class="eyebrow">FIELD NOTES　 /　02</p><h1>案例时间线</h1>
+<section class="feature"><small>专题 01　 /　中国华北　 /　地下水治理</small>
+<h2>水位回升，农业用水压力也减轻了吗？</h2>
+<p>华北治理区地下水位回升幅度　·　2025 年底相对 2020 年，单位为米</p>
+浅层　+3.76 m <i class="meter" style="width:49.15%"></i>
+深层　+7.65 m <i class="meter" style="width:100%"></i>
+<p>两类观测井的水位均向上变化。深层升幅较大，并不能推出深层补充的水量更多。水位换算成储量还需要含水层面积和储水参数。</p>
+<a href="https://swj.beijing.gov.cn/swdt/ztzl/sstxczl/sstzx/202601/t20260123_4459742.html">北京市水务局转载报道 ↗</a><a href="#C005">来源记录 ↓</a></section>
+<div class="pair"><section class="panel"><h3>把数字放回时间线</h3><p>2020　确定水位比较基期。</p><p>2025 年底　观测治理区浅层、深层水位相对变化。</p><p>2026 年 1 月 9 日　国新办发布会披露治理进展。这里只比较两个时点，不能据此判断各年单调回升。</p></section>
+<section class="panel"><h3>下一步怎样检验？</h3><p>水源置换、节水灌溉和生态补水可以同时发生。要判断农业取水是否减少，应把机井抽水量、灌溉面积、降雨与外调水按县和灌季对齐，再检查作物结构与产量。</p><a href="analysis.html?themes=水资源与灌溉">阅读灌溉证据综合 ↗</a></section></div>
+<h2>事件与研究档案</h2><p>按公告、报道或论文发表年份排列。无明确年份的项目单列。公告中的计划与实际结果分开呈现。</p><div id="filters"><select id="kind" aria-label="案例类型"><option value="">全部类型</option></select></div><div class="timeline" id="stories"></div>
+</div><script>
+fetch('catalog.json').then(r=>r.json()).then(a=>{
+ const stories=document.getElementById('stories'),kind=document.getElementById('kind');
+ const cases=a.filter(x=>x.id.startsWith('C')).sort((a,b)=>b.year-a.year||b.id.localeCompare(a.id));
+ for(const type of new Set(cases.flatMap(x=>x.groups||['其他'])))kind.add(new Option(type,type));
+ function draw(){
+ stories.replaceChildren();
+ for(const c of cases){
+ const types=c.groups||['其他'];if(kind.value&&!types.includes(kind.value))continue;
+ const sec=document.createElement('section');sec.className='panel';sec.id=c.id;stories.append(sec);
+ function add(tag,text){const el=document.createElement(tag);el.textContent=text;sec.append(el);return el}
+ add('div',(c.year||'年份未明')+'　 /　'+types.join(' · ')+'　 /　'+c.id).className='stamp';
+ add('h3',c.title);add('p',c.summary);
+ const paper=a.find(x=>x.id.startsWith('L')&&x.url===c.url);
+ const insight=c.analysis||paper?.analysis;
+ if(insight){add('b','证据与限制');add('p',insight.conclusions);add('p',insight.implications)}
+ if(paper)add('a','文献导读 ↗　').href='literature/'+paper.id+'.html';
+ if(/^https?:/.test(c.url))add('a','查看来源 ↗').href=c.url;
+ }}
+ kind.onchange=draw;draw();
+ if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+});
+</script></body></html>

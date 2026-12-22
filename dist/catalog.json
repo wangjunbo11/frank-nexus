@@ -39,7 +39,20 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1016/j.geosus.2026.100486",
     "metadataChecked": "2026-12-22",
-    "citation": "Qiushi Mai, Deyong Yu, Jiangxiao Qiu, Bo Chen, Eliana Andréa Severo, Jose Antonio Puppim de Oliveira (2026). Managing the food‒energy‒water nexus towards promoting holistic progress of the Sustainable Development Goals in China. Geography and Sustainability. https://doi.org/10.1016/j.geosus.2026.100486"
+    "citation": "Qiushi Mai, Deyong Yu, Jiangxiao Qiu, Bo Chen, Eliana Andréa Severo, Jose Antonio Puppim de Oliveira (2026). Managing the food‒energy‒water nexus towards promoting holistic progress of the Sustainable Development Goals in China. Geography and Sustainability. https://doi.org/10.1016/j.geosus.2026.100486",
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "贸易与供应链"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "families": [
+      "投入产出与资源核算",
+      "遥感与空间分析"
+    ]
   },
   {
     "id": "L002",
@@ -81,7 +94,20 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1016/j.isci.2026.117374",
     "metadataChecked": "2026-12-22",
-    "citation": "Xialin Wang, Xiaoning Wang, Hanyu Jin, Hongrui Liu, Yanbo Li (2026). Multiscale assessment of transboundary water-food-energy nexus under climate change in Irtysh River Basin. iScience. https://doi.org/10.1016/j.isci.2026.117374"
+    "citation": "Xialin Wang, Xiaoning Wang, Hanyu Jin, Hongrui Liu, Yanbo Li (2026). Multiscale assessment of transboundary water-food-energy nexus under climate change in Irtysh River Basin. iScience. https://doi.org/10.1016/j.isci.2026.117374",
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "气候风险与适应"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "水文与作物模拟",
+      "情景与系统模型"
+    ]
   },
   {
     "id": "L003",
@@ -128,7 +154,18 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1038/s43016-026-01446-6",
     "metadataChecked": "2026-12-22",
-    "citation": "Zilong Xia, Simon R. Bush, Nan Jia, Yingjie Li, Encai Bao, Shanchuan Guo, Ruishan Chen, Xiaoquan Pan, Kai Chen, Xiaona Guo, Penghui Jiang, Peijun Du (2026). The global potential of aquavoltaics for power generation and offsetting the carbon footprint of freshwater aquaculture. Nature Food. https://doi.org/10.1038/s43016-026-01446-6"
+    "citation": "Zilong Xia, Simon R. Bush, Nan Jia, Yingjie Li, Encai Bao, Shanchuan Guo, Ruishan Chen, Xiaoquan Pan, Kai Chen, Xiaona Guo, Penghui Jiang, Peijun Du (2026). The global potential of aquavoltaics for power generation and offsetting the carbon footprint of freshwater aquaculture. Nature Food. https://doi.org/10.1038/s43016-026-01446-6",
+    "themes": [
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "遥感与空间分析"
+    ]
   },
   {
     "id": "L004",
@@ -172,7 +209,19 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1016/j.agwat.2026.110748",
     "metadataChecked": "2026-12-22",
-    "citation": "Hanbing Li, Rongqin Zhao, Liangang Xiao, Zhixiang Xie, Weiyi Xu, Wei Shan, Xinyuan Liang, Xiaobin Jin (2026). Dynamic Bayesian modeling and optimization of agricultural water–energy–food–carbon systems under resource constraints: Evidence from the North China Plain. Agricultural Water Management. https://doi.org/10.1016/j.agwat.2026.110748"
+    "citation": "Hanbing Li, Rongqin Zhao, Liangang Xiao, Zhixiang Xie, Weiyi Xu, Wei Shan, Xinyuan Liang, Xiaobin Jin (2026). Dynamic Bayesian modeling and optimization of agricultural water–energy–food–carbon systems under resource constraints: Evidence from the North China Plain. Agricultural Water Management. https://doi.org/10.1016/j.agwat.2026.110748",
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "families": [
+      "机器学习与文本分析"
+    ]
   },
   {
     "id": "L005",
@@ -214,7 +263,19 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1016/j.agwat.2026.110511",
     "metadataChecked": "2026-12-22",
-    "citation": "Abolfazl Deylami, Seyed-Ali Hosseini-Yekani, Peter Zander, Leili Abolhassani, Elnaz Nejatiyanpour, Mahmood Sabouhi Sabouni (2026). SSP-based multi-objective crop and irrigation allocation for sustainable water management in the Gorganroud watershed, Iran. Agricultural Water Management. https://doi.org/10.1016/j.agwat.2026.110511"
+    "citation": "Abolfazl Deylami, Seyed-Ali Hosseini-Yekani, Peter Zander, Leili Abolhassani, Elnaz Nejatiyanpour, Mahmood Sabouhi Sabouni (2026). SSP-based multi-objective crop and irrigation allocation for sustainable water management in the Gorganroud watershed, Iran. Agricultural Water Management. https://doi.org/10.1016/j.agwat.2026.110511",
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ],
+    "regions": [
+      "伊朗"
+    ],
+    "families": [
+      "优化与决策",
+      "情景与系统模型"
+    ]
   },
   {
     "id": "L006",
@@ -261,7 +322,15 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1038/s43016-026-01455-5",
     "metadataChecked": "2026-12-22",
-    "citation": "Tianyi Zhang, Jinxia Wang, Huang Chen, Yuting Liu, Wei Chao, Feng Zhou, Shaozhong Kang, Zhenong Jin, Weston Anderson, Robert O. Mendelsohn (2026). Coupling irrigation technology upgrades with targeted expansion enables water-efficient and climate-resilient cereal production in China. Nature Food. https://doi.org/10.1038/s43016-026-01455-5"
+    "citation": "Tianyi Zhang, Jinxia Wang, Huang Chen, Yuting Liu, Wei Chao, Feng Zhou, Shaozhong Kang, Zhenong Jin, Weston Anderson, Robert O. Mendelsohn (2026). Coupling irrigation technology upgrades with targeted expansion enables water-efficient and climate-resilient cereal production in China. Nature Food. https://doi.org/10.1038/s43016-026-01455-5",
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ],
+    "families": [
+      "情景与系统模型"
+    ]
   },
   {
     "id": "L007",
@@ -298,7 +367,15 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1038/s41467-026-78688-2",
     "metadataChecked": "2026-12-22",
-    "citation": "Joey Blumberg, Travis Warziniack (2026). Climate-driven water stress in the United States is seasonal, regional, and shaped by adaptation. Nature Communications. https://doi.org/10.1038/s41467-026-78688-2"
+    "citation": "Joey Blumberg, Travis Warziniack (2026). Climate-driven water stress in the United States is seasonal, regional, and shaped by adaptation. Nature Communications. https://doi.org/10.1038/s41467-026-78688-2",
+    "themes": [
+      "水资源与灌溉",
+      "气候风险与适应",
+      "政策与分配效应"
+    ],
+    "regions": [
+      "美国"
+    ]
   },
   {
     "id": "L008",
@@ -342,7 +419,18 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1007/s13201-026-02992-x",
     "metadataChecked": "2026-12-22",
-    "citation": "Xinyuan Lin, Yan Chen, Zheng He, Minghua Li, Baoxia Ci, Xin Zhang, Fuyu Ma, Yang Liu (2026). Spatial-temporal evolution of blue water footprint of crop production and analysis of water-saving potential in the Tarim River Basin. Applied Water Science. https://doi.org/10.1007/s13201-026-02992-x"
+    "citation": "Xinyuan Lin, Yan Chen, Zheng He, Minghua Li, Baoxia Ci, Xin Zhang, Fuyu Ma, Yang Liu (2026). Spatial-temporal evolution of blue water footprint of crop production and analysis of water-saving potential in the Tarim River Basin. Applied Water Science. https://doi.org/10.1007/s13201-026-02992-x",
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "families": [
+      "投入产出与资源核算"
+    ]
   },
   {
     "id": "L009",
@@ -388,7 +476,12 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1126/science.aat9314",
     "metadataChecked": "2026-12-22",
-    "citation": "R. Q. Grafton, J. Williams, C. J. Perry, F. Molle, C. Ringler, P. Steduto, B. Udall, S. A. Wheeler, Y. Wang, D. Garrick, R. G. Allen (2018). The paradox of irrigation efficiency. Science. https://doi.org/10.1126/science.aat9314"
+    "citation": "R. Q. Grafton, J. Williams, C. J. Perry, F. Molle, C. Ringler, P. Steduto, B. Udall, S. A. Wheeler, Y. Wang, D. Garrick, R. G. Allen (2018). The paradox of irrigation efficiency. Science. https://doi.org/10.1126/science.aat9314",
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "政策与分配效应"
+    ]
   },
   {
     "id": "L010",
@@ -429,7 +522,16 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100746",
     "metadataChecked": "2026-12-22",
-    "citation": "Mohammad Faiz Alam, Deepak Varshney, Paul Pavelic, Alok Sikka, Sunderrajan Krishnan, Meru Dodiya (2026). Do grid-connected solar irrigation pumps help promote groundwater sustainability?: Evidence from India. Energy Nexus. https://doi.org/10.1016/j.nexus.2026.100746"
+    "citation": "Mohammad Faiz Alam, Deepak Varshney, Paul Pavelic, Alok Sikka, Sunderrajan Krishnan, Meru Dodiya (2026). Do grid-connected solar irrigation pumps help promote groundwater sustainability?: Evidence from India. Energy Nexus. https://doi.org/10.1016/j.nexus.2026.100746",
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应"
+    ],
+    "regions": [
+      "印度"
+    ]
   },
   {
     "id": "L011",
@@ -470,7 +572,18 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.5194/hess-30-2161-2026",
     "metadataChecked": "2026-12-22",
-    "citation": "Yuhan Yan, Tingju Zhu, Ximing Cai, Zhenxing Zhang, Yunlu Ma, Jay R. Lund (2026). Hydroeconomic optimization of water management in the Yellow River Basin: Dealing with scarcity. Hydrology and Earth System Sciences. https://doi.org/10.5194/hess-30-2161-2026"
+    "citation": "Yuhan Yan, Tingju Zhu, Ximing Cai, Zhenxing Zhang, Yunlu Ma, Jay R. Lund (2026). Hydroeconomic optimization of water management in the Yellow River Basin: Dealing with scarcity. Hydrology and Earth System Sciences. https://doi.org/10.5194/hess-30-2161-2026",
+    "themes": [
+      "水资源与灌溉",
+      "政策与分配效应"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "families": [
+      "水文与作物模拟",
+      "优化与决策"
+    ]
   },
   {
     "id": "L012",
@@ -509,7 +622,18 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1080/07900627.2026.2676859",
     "metadataChecked": "2026-12-22",
-    "citation": "Ying Chai, Xinyi Huang, Haoming Lin, Yunmin Zeng (2026). The impact of agricultural water pricing institution on the water rebound effect in western China – based on the policy of comprehensive agricultural water price reform. International Journal of Water Resources Development. https://doi.org/10.1080/07900627.2026.2676859"
+    "citation": "Ying Chai, Xinyi Huang, Haoming Lin, Yunmin Zeng (2026). The impact of agricultural water pricing institution on the water rebound effect in western China – based on the policy of comprehensive agricultural water price reform. International Journal of Water Resources Development. https://doi.org/10.1080/07900627.2026.2676859",
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "政策与分配效应"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "families": [
+      "计量与因果推断"
+    ]
   },
   {
     "id": "L013",
@@ -552,7 +676,18 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1038/s41893-025-01546-4",
     "metadataChecked": "2026-12-22",
-    "citation": "Jacob T. Stid, Siddharth Shukla, Anthony D. Kendall, Annick Anctil, David W. Hyndman, Jeremy Rapp, Robert P. Anex (2025). Impacts of agrisolar co-location on the food–energy–water nexus and economic security. Nature Sustainability. https://doi.org/10.1038/s41893-025-01546-4"
+    "citation": "Jacob T. Stid, Siddharth Shukla, Anthony D. Kendall, Annick Anctil, David W. Hyndman, Jeremy Rapp, Robert P. Anex (2025). Impacts of agrisolar co-location on the food–energy–water nexus and economic security. Nature Sustainability. https://doi.org/10.1038/s41893-025-01546-4",
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ],
+    "regions": [
+      "美国"
+    ],
+    "families": [
+      "情景与系统模型"
+    ]
   },
   {
     "id": "L014",
@@ -590,7 +725,13 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1038/s41467-025-60090-z",
     "metadataChecked": "2026-12-22",
-    "citation": "Mathilda Eriksson, Alejandro del Valle, Alejandro de la Fuente (2025). Droughts worsen air quality and health by shifting power generation. Nature Communications. https://doi.org/10.1038/s41467-025-60090-z"
+    "citation": "Mathilda Eriksson, Alejandro del Valle, Alejandro de la Fuente (2025). Droughts worsen air quality and health by shifting power generation. Nature Communications. https://doi.org/10.1038/s41467-025-60090-z",
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "气候风险与适应",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "id": "L015",
@@ -638,7 +779,11 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1038/s41467-026-74564-1",
     "metadataChecked": "2026-12-22",
-    "citation": "Han Wang, Zhao Zhang, Xinyu Wu, Jialu Xu, Jichong Han, Huimin Zhuang, Shaokun Li, Jie Song, Fei Cheng, Shilong Piao, Fulu Tao (2026). Spatially explicit temperature optima improve climate impact assessment of global crop productivity. Nature Communications. https://doi.org/10.1038/s41467-026-74564-1"
+    "citation": "Han Wang, Zhao Zhang, Xinyu Wu, Jialu Xu, Jichong Han, Huimin Zhuang, Shaokun Li, Jie Song, Fei Cheng, Shilong Piao, Fulu Tao (2026). Spatially explicit temperature optima improve climate impact assessment of global crop productivity. Nature Communications. https://doi.org/10.1038/s41467-026-74564-1",
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "id": "L016",
@@ -697,7 +842,16 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1038/s41586-018-0594-0",
     "metadataChecked": "2026-12-22",
-    "citation": "Marco Springmann, Michael Clark, Daniel Mason-D’Croz, Keith Wiebe, Benjamin Leon Bodirsky, Luis Lassaletta, Wim de Vries, Sonja J. Vermeulen, Mario Herrero, Kimberly M. Carlson, Malin Jonell, Max Troell, Fabrice DeClerck, Line J. Gordon, Rami Zurayk, Peter Scarborough, Mike Rayner, Brent Loken, Jess Fanzo, H. Charles J. Godfray, David Tilman, Johan Rockström, Walter Willett (2018). Options for keeping the food system within environmental limits. Nature. https://doi.org/10.1038/s41586-018-0594-0"
+    "citation": "Marco Springmann, Michael Clark, Daniel Mason-D’Croz, Keith Wiebe, Benjamin Leon Bodirsky, Luis Lassaletta, Wim de Vries, Sonja J. Vermeulen, Mario Herrero, Kimberly M. Carlson, Malin Jonell, Max Troell, Fabrice DeClerck, Line J. Gordon, Rami Zurayk, Peter Scarborough, Mike Rayner, Brent Loken, Jess Fanzo, H. Charles J. Godfray, David Tilman, Johan Rockström, Walter Willett (2018). Options for keeping the food system within environmental limits. Nature. https://doi.org/10.1038/s41586-018-0594-0",
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应",
+      "碳排放与环境足迹"
+    ],
+    "regions": [
+      "全球或跨国"
+    ]
   },
   {
     "id": "L017",
@@ -748,7 +902,15 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1038/nclimate1789",
     "metadataChecked": "2026-12-22",
-    "citation": "Mark Howells, Sebastian Hermann, Manuel Welsch, Morgan Bazilian, Rebecka Segerström, Thomas Alfstad, Dolf Gielen, Holger Rogner, Guenther Fischer, Harrij van Velthuizen, David Wiberg, Charles Young, R. Alexander Roehrl, Alexander Mueller, Pasquale Steduto, Indoomatee Ramma (2013). Integrated analysis of climate change, land-use, energy and water strategies. Nature Climate Change. https://doi.org/10.1038/nclimate1789"
+    "citation": "Mark Howells, Sebastian Hermann, Manuel Welsch, Morgan Bazilian, Rebecka Segerström, Thomas Alfstad, Dolf Gielen, Holger Rogner, Guenther Fischer, Harrij van Velthuizen, David Wiberg, Charles Young, R. Alexander Roehrl, Alexander Mueller, Pasquale Steduto, Indoomatee Ramma (2013). Integrated analysis of climate change, land-use, energy and water strategies. Nature Climate Change. https://doi.org/10.1038/nclimate1789",
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "气候风险与适应"
+    ],
+    "families": [
+      "情景与系统模型"
+    ]
   },
   {
     "id": "L018",
@@ -787,7 +949,17 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1016/j.apenergy.2017.09.069",
     "metadataChecked": "2026-12-22",
-    "citation": "Anne Owen, Kate Scott, John Barrett (2018). Identifying critical supply chains and final products: An input-output approach to exploring the energy-water-food nexus. Applied Energy. https://doi.org/10.1016/j.apenergy.2017.09.069"
+    "citation": "Anne Owen, Kate Scott, John Barrett (2018). Identifying critical supply chains and final products: An input-output approach to exploring the energy-water-food nexus. Applied Energy. https://doi.org/10.1016/j.apenergy.2017.09.069",
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹",
+      "贸易与供应链"
+    ],
+    "families": [
+      "投入产出与资源核算"
+    ]
   },
   {
     "id": "L019",
@@ -826,7 +998,17 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1002/2017ef000632",
     "metadataChecked": "2026-12-22",
-    "citation": "Prajal Pradhan, Luís Costa, Diego Rybski, Wolfgang Lucht, Jürgen P. Kropp (2017). A systematic study of Sustainable Development Goal (SDG) interactions. Earth's Future. https://doi.org/10.1002/2017EF000632"
+    "citation": "Prajal Pradhan, Luís Costa, Diego Rybski, Wolfgang Lucht, Jürgen P. Kropp (2017). A systematic study of Sustainable Development Goal (SDG) interactions. Earth's Future. https://doi.org/10.1002/2017EF000632",
+    "themes": [
+      "政策与分配效应",
+      "方法与基础数据"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "统计与关联分析"
+    ]
   },
   {
     "id": "L020",
@@ -869,7 +1051,15 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.5194/hess-26-3965-2022",
     "metadataChecked": "2026-12-22",
-    "citation": "Yujie Zeng, Dedi Liu, Shenglian Guo, Lihua Xiong, Pan Liu, Jiabo Yin, Zhenhui Wu (2022). A system dynamic model to quantify the impacts of water resources allocation on water–energy–food–society (WEFS) nexus. Hydrology and Earth System Sciences. https://doi.org/10.5194/hess-26-3965-2022"
+    "citation": "Yujie Zeng, Dedi Liu, Shenglian Guo, Lihua Xiong, Pan Liu, Jiabo Yin, Zhenhui Wu (2022). A system dynamic model to quantify the impacts of water resources allocation on water–energy–food–society (WEFS) nexus. Hydrology and Earth System Sciences. https://doi.org/10.5194/hess-26-3965-2022",
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ],
+    "families": [
+      "情景与系统模型"
+    ]
   },
   {
     "id": "L021",
@@ -909,7 +1099,15 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1016/j.compchemeng.2020.107120",
     "metadataChecked": "2026-12-22",
-    "citation": "Alfonso Angel Medina-Santana, Antonio Flores-Tlacuahuac, Leopoldo Eduardo Cárdenas-Barrón, Luis Fabián Fuentes-Cortés (2020). Optimal design of the water-energy-food nexus for rural communities. Computers &amp; Chemical Engineering. https://doi.org/10.1016/j.compchemeng.2020.107120"
+    "citation": "Alfonso Angel Medina-Santana, Antonio Flores-Tlacuahuac, Leopoldo Eduardo Cárdenas-Barrón, Luis Fabián Fuentes-Cortés (2020). Optimal design of the water-energy-food nexus for rural communities. Computers &amp; Chemical Engineering. https://doi.org/10.1016/j.compchemeng.2020.107120",
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ],
+    "families": [
+      "优化与决策"
+    ]
   },
   {
     "id": "L022",
@@ -949,7 +1147,15 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.2134/agronj2008.0139s",
     "metadataChecked": "2026-12-22",
-    "citation": "Pasquale Steduto, Theodore C. Hsiao, Dirk Raes, Elias Fereres (2009). AquaCrop—The FAO crop model to simulate yield response to water: I. Concepts and underlying principles. Agronomy Journal. https://doi.org/10.2134/agronj2008.0139s"
+    "citation": "Pasquale Steduto, Theodore C. Hsiao, Dirk Raes, Elias Fereres (2009). AquaCrop—The FAO crop model to simulate yield response to water: I. Concepts and underlying principles. Agronomy Journal. https://doi.org/10.2134/agronj2008.0139s",
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "水文与作物模拟"
+    ]
   },
   {
     "id": "L023",
@@ -987,7 +1193,18 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.5194/hess-15-1577-2011",
     "metadataChecked": "2026-12-22",
-    "citation": "M. M. Mekonnen, A. Y. Hoekstra (2011). The green, blue and grey water footprint of crops and derived crop products. Hydrology and Earth System Sciences. https://doi.org/10.5194/hess-15-1577-2011"
+    "citation": "M. M. Mekonnen, A. Y. Hoekstra (2011). The green, blue and grey water footprint of crops and derived crop products. Hydrology and Earth System Sciences. https://doi.org/10.5194/hess-15-1577-2011",
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "投入产出与资源核算"
+    ]
   },
   {
     "id": "L024",
@@ -1024,7 +1241,17 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1038/nature08238",
     "metadataChecked": "2026-12-22",
-    "citation": "Matthew Rodell, Isabella Velicogna, James S. Famiglietti (2009). Satellite-based estimates of groundwater depletion in India. Nature. https://doi.org/10.1038/nature08238"
+    "citation": "Matthew Rodell, Isabella Velicogna, James S. Famiglietti (2009). Satellite-based estimates of groundwater depletion in India. Nature. https://doi.org/10.1038/nature08238",
+    "themes": [
+      "水资源与灌溉",
+      "方法与基础数据"
+    ],
+    "regions": [
+      "印度"
+    ],
+    "families": [
+      "遥感与空间分析"
+    ]
   },
   {
     "id": "L025",
@@ -1062,7 +1289,15 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1080/02508060508691893",
     "metadataChecked": "2026-12-22",
-    "citation": "David Yates, Jack Sieber, David Purkey, Annette Huber-Lee (2005). WEAP21—A demand-, priority-, and preference-driven water planning model: Part 1: Model characteristics. Water International. https://doi.org/10.1080/02508060508691893"
+    "citation": "David Yates, Jack Sieber, David Purkey, Annette Huber-Lee (2005). WEAP21—A demand-, priority-, and preference-driven water planning model: Part 1: Model characteristics. Water International. https://doi.org/10.1080/02508060508691893",
+    "themes": [
+      "水资源与灌溉",
+      "方法与基础数据"
+    ],
+    "families": [
+      "水文与作物模拟",
+      "优化与决策"
+    ]
   },
   {
     "id": "L026",
@@ -1098,7 +1333,13 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1016/j.enpol.2009.08.054",
     "metadataChecked": "2026-12-22",
-    "citation": "Jonathan M. Cullen, Julian M. Allwood (2010). The efficient use of energy: Tracing the global flow of energy from fuel to service. Energy Policy. https://doi.org/10.1016/j.enpol.2009.08.054"
+    "citation": "Jonathan M. Cullen, Julian M. Allwood (2010). The efficient use of energy: Tracing the global flow of energy from fuel to service. Energy Policy. https://doi.org/10.1016/j.enpol.2009.08.054",
+    "themes": [
+      "能源转型"
+    ],
+    "families": [
+      "投入产出与资源核算"
+    ]
   },
   {
     "id": "L027",
@@ -1127,7 +1368,15 @@
       "text": "能源规划要在供需、技术和排放约束下比较长期投资，开放模型有助降低复现与扩展门槛。 OSeMOSYS以开放、模块化的数学规划表示需求、容量、技术、储能、排放和可再生能源约束，求解给定情景的系统配置。 文章贡献在于提出可复用和透明的能源系统建模结构，支持成本与技术路径的系统比较。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1016/j.enpol.2011.06.033"
-    }
+    },
+    "themes": [
+      "能源转型",
+      "方法与基础数据"
+    ],
+    "families": [
+      "优化与决策",
+      "情景与系统模型"
+    ]
   },
   {
     "id": "L028",
@@ -1156,7 +1405,13 @@
       "text": "风光度电成本不能充分描述发电时间、预测偏差和网络位置所决定的电力价值。 计算发电加权电价相对基准电价的价值因子，结合文献、历史市场回归与电力调度—投资优化，分解时间、平衡和网络因素。 同类电源集中出力及电价下降可能随渗透率提高削弱其市场价值，影响大小取决于系统灵活性等条件。",
       "kind": "中文概述",
       "source": "https://doi.org/10.1016/j.eneco.2013.02.004"
-    }
+    },
+    "themes": [
+      "能源转型"
+    ],
+    "families": [
+      "市场与一般均衡"
+    ]
   },
   {
     "id": "L029",
@@ -1202,7 +1457,14 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.1016/s1161-0301(02)00107-7",
     "metadataChecked": "2026-12-22",
-    "citation": "J.W Jones, G Hoogenboom, C.H Porter, K.J Boote, W.D Batchelor, L.A Hunt, P.W Wilkens, U Singh, A.J Gijsman, J.T Ritchie (2003). The DSSAT cropping system model. European Journal of Agronomy. https://doi.org/10.1016/S1161-0301(02)00107-7"
+    "citation": "J.W Jones, G Hoogenboom, C.H Porter, K.J Boote, W.D Batchelor, L.A Hunt, P.W Wilkens, U Singh, A.J Gijsman, J.T Ritchie (2003). The DSSAT cropping system model. European Journal of Agronomy. https://doi.org/10.1016/S1161-0301(02)00107-7",
+    "themes": [
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "水文与作物模拟"
+    ]
   },
   {
     "id": "L030",
@@ -1233,7 +1495,17 @@
       "text": "固定管理的产量模拟可能忽略长期作物转换与投入适应，经济损失还需考虑经营者调整。 利用美国县域农地价值或净地租与气候、土壤等条件的横截面关系，以土地收益资本化刻画长期适应的综合结果。 温度和降水的影响具有季节性与非线性，经营调整使气候经济影响不同于固定作物与管理下的产量变化。",
       "kind": "中文概述",
       "source": "https://www.jstor.org/stable/2118029"
-    }
+    },
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应"
+    ],
+    "regions": [
+      "美国"
+    ],
+    "families": [
+      "计量与因果推断"
+    ]
   },
   {
     "id": "L031",
@@ -1273,7 +1545,17 @@
     ],
     "metadataSource": "https://api.crossref.org/works/10.5194/nhess-24-1871-2024",
     "metadataChecked": "2026-12-22",
-    "citation": "Stephen B. Ferencz, Ning Sun, Sean W. D. Turner, Brian A. Smith, Jennie S. Rice (2024). Multisectoral analysis of drought impacts and management responses to the 2008–2015 record drought in the Colorado Basin, Texas. Natural Hazards and Earth System Sciences. https://doi.org/10.5194/nhess-24-1871-2024"
+    "citation": "Stephen B. Ferencz, Ning Sun, Sean W. D. Turner, Brian A. Smith, Jennie S. Rice (2024). Multisectoral analysis of drought impacts and management responses to the 2008–2015 record drought in the Colorado Basin, Texas. Natural Hazards and Earth System Sciences. https://doi.org/10.5194/nhess-24-1871-2024",
+    "themes": [
+      "水资源与灌溉",
+      "气候风险与适应"
+    ],
+    "regions": [
+      "美国"
+    ],
+    "families": [
+      "情景与系统模型"
+    ]
   },
   {
     "id": "D000",
@@ -1317,6 +1599,9 @@
         "label": "官方数据发布日历",
         "url": "https://www.fao.org/statistics/data-releases"
       }
+    ],
+    "groups": [
+      "农业与粮食"
     ]
   },
   {
@@ -1334,7 +1619,10 @@
     "status": "官方入口·内容待复核",
     "journal": "数据目录",
     "note": "此处提供数据入口，不托管数据文件；覆盖范围与使用许可请查阅官网。",
-    "datasetType": "公开数据集"
+    "datasetType": "公开数据集",
+    "groups": [
+      "水文与气候"
+    ]
   },
   {
     "id": "D002",
@@ -1351,7 +1639,11 @@
     "status": "官方入口·内容待复核",
     "journal": "数据目录",
     "note": "此处提供数据入口，不托管数据文件；覆盖范围与使用许可请查阅官网。",
-    "datasetType": "公开数据集"
+    "datasetType": "公开数据集",
+    "groups": [
+      "贸易与经济模型",
+      "综合统计与 SDG"
+    ]
   },
   {
     "id": "D003",
@@ -1388,6 +1680,9 @@
         "label": "2026年11月水文公报",
         "url": "https://climate.copernicus.eu/precipitation-relative-humidity-soil-moisture-and-river-flow-november-2026"
       }
+    ],
+    "groups": [
+      "水文与气候"
     ]
   },
   {
@@ -1405,7 +1700,10 @@
     "status": "官方入口·内容待复核",
     "journal": "数据目录",
     "note": "此处提供数据入口，不托管数据文件；覆盖范围与使用许可请查阅官网。",
-    "datasetType": "公开数据集"
+    "datasetType": "公开数据集",
+    "groups": [
+      "水文与气候"
+    ]
   },
   {
     "id": "D005",
@@ -1422,7 +1720,10 @@
     "status": "官方入口·内容待复核",
     "journal": "数据目录",
     "note": "此处提供数据入口，不托管数据文件；覆盖范围与使用许可请查阅官网。",
-    "datasetType": "公开数据集"
+    "datasetType": "公开数据集",
+    "groups": [
+      "贸易与经济模型"
+    ]
   },
   {
     "id": "P000",
@@ -1439,7 +1740,10 @@
     "status": "官方入口·内容待复核",
     "journal": "机构报告",
     "note": "报告入口，具体版本与政策适用范围需以官网为准。",
-    "scope": "全球政策"
+    "scope": "全球政策",
+    "groups": [
+      "评估与监测报告"
+    ]
   },
   {
     "id": "P001",
@@ -1456,7 +1760,10 @@
     "status": "官方入口·内容待复核",
     "journal": "机构报告",
     "note": "报告入口，具体版本与政策适用范围需以官网为准。",
-    "scope": "全球政策"
+    "scope": "全球政策",
+    "groups": [
+      "国际框架与协定"
+    ]
   },
   {
     "id": "P002",
@@ -1473,7 +1780,10 @@
     "status": "官方入口·内容待复核",
     "journal": "机构报告",
     "note": "报告入口，具体版本与政策适用范围需以官网为准。",
-    "scope": "全球政策"
+    "scope": "全球政策",
+    "groups": [
+      "评估与监测报告"
+    ]
   },
   {
     "id": "C000",
@@ -1494,7 +1804,10 @@
     "method": "",
     "status": "待官网核验",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
-    "note": "来源于已收录文献；属于论文案例，不代表自主实地项目。"
+    "note": "来源于已收录文献；属于论文案例，不代表自主实地项目。",
+    "groups": [
+      "文献案例"
+    ]
   },
   {
     "id": "C001",
@@ -1513,7 +1826,10 @@
     "method": "",
     "status": "待官网核验",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
-    "note": "来源于已收录文献；属于论文案例，不代表自主实地项目。"
+    "note": "来源于已收录文献；属于论文案例，不代表自主实地项目。",
+    "groups": [
+      "文献案例"
+    ]
   },
   {
     "id": "C002",
@@ -1533,7 +1849,10 @@
     "method": "",
     "status": "待官网核验",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
-    "note": "来源于已收录文献；属于论文案例，不代表自主实地项目。"
+    "note": "来源于已收录文献；属于论文案例，不代表自主实地项目。",
+    "groups": [
+      "文献案例"
+    ]
   },
   {
     "id": "C003",
@@ -1552,7 +1871,10 @@
     "method": "",
     "status": "待官网核验",
     "source": "前沿文献汇总/前沿文献文献清单.xlsx",
-    "note": "来源于已收录文献；属于论文案例，不代表自主实地项目。"
+    "note": "来源于已收录文献；属于论文案例，不代表自主实地项目。",
+    "groups": [
+      "文献案例"
+    ]
   },
   {
     "title": "巴黎协定",
@@ -1570,7 +1892,10 @@
       "气候变化"
     ],
     "status": "官方来源",
-    "note": "政策官方文本与机构入口。"
+    "note": "政策官方文本与机构入口。",
+    "groups": [
+      "国际框架与协定"
+    ]
   },
   {
     "title": "变革我们的世界：2030年可持续发展议程",
@@ -1588,7 +1913,10 @@
       "粮食安全"
     ],
     "status": "官方来源",
-    "note": "政策官方文本与机构入口。"
+    "note": "政策官方文本与机构入口。",
+    "groups": [
+      "国际框架与协定"
+    ]
   },
   {
     "title": "粮食系统与营养自愿准则",
@@ -1606,7 +1934,10 @@
       "粮食安全"
     ],
     "status": "官方来源",
-    "note": "政策官方文本与机构入口。"
+    "note": "政策官方文本与机构入口。",
+    "groups": [
+      "政策规划与指南"
+    ]
   },
   {
     "title": "昆明—蒙特利尔全球生物多样性框架",
@@ -1624,7 +1955,10 @@
       "粮食安全"
     ],
     "status": "官方来源",
-    "note": "政策官方文本与机构入口。"
+    "note": "政策官方文本与机构入口。",
+    "groups": [
+      "国际框架与协定"
+    ]
   },
   {
     "title": "国家适应气候变化战略2035",
@@ -1642,7 +1976,10 @@
       "气候变化"
     ],
     "status": "官方来源",
-    "note": "政策官方文本与机构入口。"
+    "note": "政策官方文本与机构入口。",
+    "groups": [
+      "政策规划与指南"
+    ]
   },
   {
     "title": "中华人民共和国粮食安全保障法",
@@ -1660,7 +1997,10 @@
       "粮食安全"
     ],
     "status": "官方来源",
-    "note": "政策官方文本与机构入口。"
+    "note": "政策官方文本与机构入口。",
+    "groups": [
+      "法律法规"
+    ]
   },
   {
     "title": "节约用水条例",
@@ -1678,7 +2018,10 @@
       "粮食安全"
     ],
     "status": "官方来源",
-    "note": "政策官方文本与机构入口。"
+    "note": "政策官方文本与机构入口。",
+    "groups": [
+      "法律法规"
+    ]
   },
   {
     "title": "2030年前碳达峰行动方案",
@@ -1696,7 +2039,10 @@
       "气候变化"
     ],
     "status": "官方来源",
-    "note": "政策官方文本与机构入口。"
+    "note": "政策官方文本与机构入口。",
+    "groups": [
+      "政策规划与指南"
+    ]
   },
   {
     "id": "L032",
@@ -1893,7 +2239,11 @@
         "sourcePages": "PDF第13页；Zenodo与作者仓库说明"
       }
     ],
-    "note": "依据用户提供的论文PDF精读；在线发表日期经Crossref核对。"
+    "note": "依据用户提供的论文PDF精读；在线发表日期经Crossref核对。",
+    "themes": [
+      "能源转型",
+      "政策与分配效应"
+    ]
   },
   {
     "id": "D006",
@@ -1933,7 +2283,10 @@
       }
     ],
     "note": "论文关联复现包；来源内容仅作研究资料，不执行外部代码。",
-    "added": "2026-11-18"
+    "added": "2026-11-18",
+    "groups": [
+      "能源与排放"
+    ]
   },
   {
     "id": "L033",
@@ -1967,6 +2320,17 @@
     "sources": [
       "https://api.crossref.org/works/10.1111/jiec.12715",
       "https://blog.indecol.no/exiobase3/"
+    ],
+    "themes": [
+      "碳排放与环境足迹",
+      "贸易与供应链",
+      "方法与基础数据"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "投入产出与资源核算"
     ]
   },
   {
@@ -2001,6 +2365,17 @@
     "method": "温度暴露分布与非线性县域面板",
     "sources": [
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC2747166/"
+    ],
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应"
+    ],
+    "regions": [
+      "美国"
+    ],
+    "families": [
+      "计量与因果推断",
+      "统计与关联分析"
     ]
   },
   {
@@ -2026,7 +2401,11 @@
       "开放与许可": "FAO提供开放访问；使用与再分发前核对具体产品的许可、版本和引用要求。"
     },
     "note": "数据入口，不托管文件；不能把遥感水生产率直接等同于农户经济效益。",
-    "added": "2026-11-18"
+    "added": "2026-11-18",
+    "groups": [
+      "农业与粮食",
+      "水文与气候"
+    ]
   },
   {
     "id": "P108",
@@ -2046,7 +2425,10 @@
     "summary": "简报审视116份国家粮食系统转型路径中的水议题，指出提及水并不等于充分纳入战略，建议加强系统思维、跨部门协调与包容性治理。属于政策建议，非统一约束性法规。",
     "status": "官方来源已核对",
     "note": "官方发布说明日期2026-08-04；报告DOI 10.4060/cd9736en。",
-    "added": "2026-11-18"
+    "added": "2026-11-18",
+    "groups": [
+      "政策规划与指南"
+    ]
   },
   {
     "id": "C004",
@@ -2064,7 +2446,10 @@
     "summary": "达拉特旗以多层集体投资平台连接光伏、饲草、奶业和有机肥循环，回应荒漠化及村级投资不足。FAO案例报告示范区植被覆盖78%、风蚀下降超过60%；这些是来源报告的项目成果，不能直接视为独立因果识别。",
     "status": "官方来源已核对",
     "note": "公开案例资料，不是本网站开展的实地研究。",
-    "added": "2026-11-18"
+    "added": "2026-11-18",
+    "groups": [
+      "项目实践"
+    ]
   },
   {
     "id": "L035",
@@ -2100,7 +2485,10 @@
     "source": "出版社原文",
     "status": "官方来源已核对",
     "added": "2026-11-18",
-    "note": "文献类型为社论，观点论证不同于独立实证证据。"
+    "note": "文献类型为社论，观点论证不同于独立实证证据。",
+    "themes": [
+      "粮食与农业"
+    ]
   },
   {
     "id": "P109",
@@ -2126,7 +2514,10 @@
         "url": "https://www.fao.org/ecosystem-restoration-monitoring/news/news-detail/new-fao-paper-highlights-opportunities-to-track-progress-on-ecosystem-based-climate-adaptation/en"
       }
     ],
-    "added": "2026-11-21"
+    "added": "2026-11-21",
+    "groups": [
+      "评估与监测报告"
+    ]
   },
   {
     "id": "L036",
@@ -2167,7 +2558,18 @@
     ],
     "status": "论文原文已核对",
     "source": "用户提供的论文原文",
-    "added": "2026-11-22"
+    "added": "2026-11-22",
+    "themes": [
+      "能源转型",
+      "碳排放与环境足迹",
+      "方法与基础数据"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "families": [
+      "机器学习与文本分析"
+    ]
   },
   {
     "id": "D008",
@@ -2212,7 +2614,10 @@
     ],
     "status": "论文数据声明已核对",
     "note": "依据论文第5—7页整理；提供来源链接，不转存原始论文或数据。",
-    "added": "2026-11-22"
+    "added": "2026-11-22",
+    "groups": [
+      "能源与排放"
+    ]
   },
   {
     "id": "L037",
@@ -2257,7 +2662,16 @@
     },
     "status": "官方摘要与正文已核对",
     "source": "出版商开放页面",
-    "added": "2026-11-25"
+    "added": "2026-11-25",
+    "themes": [
+      "水资源与灌溉",
+      "气候风险与适应",
+      "政策与分配效应"
+    ],
+    "families": [
+      "优化与决策",
+      "情景与系统模型"
+    ]
   },
   {
     "id": "L038",
@@ -2306,7 +2720,19 @@
     "status": "原文与作者数据已核对",
     "source": "开放原文、Crossref及Zenodo记录",
     "note": "在线发表2026-11-02；卷期60(45)，32575–32588。未执行优化复现。",
-    "added": "2026-11-26"
+    "added": "2026-11-26",
+    "themes": [
+      "碳排放与环境足迹",
+      "贸易与供应链",
+      "方法与基础数据"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "投入产出与资源核算",
+      "优化与决策"
+    ]
   },
   {
     "id": "D009",
@@ -2352,7 +2778,10 @@
       }
     ],
     "status": "作者数据记录已核对",
-    "added": "2026-11-26"
+    "added": "2026-11-26",
+    "groups": [
+      "贸易与经济模型"
+    ]
   },
   {
     "id": "L039",
@@ -2441,6 +2870,16 @@
         ],
         "sourcePages": "Discussion；Data availability；Code availability"
       }
+    ],
+    "themes": [
+      "粮食与农业",
+      "政策与分配效应"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "情景与系统模型"
     ]
   },
   {
@@ -2490,7 +2929,10 @@
       }
     ],
     "status": "论文数据声明与作者仓库已核对",
-    "added": "2026-11-26"
+    "added": "2026-11-26",
+    "groups": [
+      "农业与粮食"
+    ]
   },
   {
     "id": "L040",
@@ -2530,7 +2972,11 @@
     },
     "status": "出版商摘要与正文已核对",
     "source": "Nature Communications开放原文",
-    "added": "2026-11-27"
+    "added": "2026-11-27",
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "id": "D011",
@@ -2571,7 +3017,10 @@
       }
     ],
     "status": "官方技术说明与下载入口已核对",
-    "added": "2026-11-27"
+    "added": "2026-11-27",
+    "groups": [
+      "水文与气候"
+    ]
   },
   {
     "id": "L041",
@@ -2707,7 +3156,14 @@
     "status": "作者开放摘要与软件文档已核对",
     "source": "云端课程Day41推荐；原始来源独立核验",
     "note": "正式期刊论文为2019年；所链arXiv作者版本最后修订于2018年，不混淆版本状态。",
-    "added": "2026-11-28"
+    "added": "2026-11-28",
+    "themes": [
+      "方法与基础数据"
+    ],
+    "families": [
+      "计量与因果推断",
+      "机器学习与文本分析"
+    ]
   },
   {
     "id": "L042",
@@ -2748,7 +3204,20 @@
         "url": "https://doi.org/10.7910/DVN/OZMN66"
       }
     ],
-    "status": "正式发表"
+    "status": "正式发表",
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ],
+    "regions": [
+      "美国",
+      "全球或跨国"
+    ],
+    "families": [
+      "计量与因果推断",
+      "遥感与空间分析"
+    ]
   },
   {
     "id": "L043",
@@ -2847,6 +3316,18 @@
           "原论文采用的生产函数法不能自动解决灌溉投入的内生性，也没有完整估计地下水的跨期机会成本。因此，其估计值应被理解为当前生产条件下的模型边际价值，而非完整的社会资源成本。"
         ]
       }
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "政策与分配效应"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "计量与因果推断",
+      "市场与一般均衡"
     ]
   },
   {
@@ -2873,7 +3354,10 @@
         "url": "https://doi.org/10.1086/741141"
       }
     ],
-    "status": "论文官方关联数据入口"
+    "status": "论文官方关联数据入口",
+    "groups": [
+      "水文与气候"
+    ]
   },
   {
     "id": "D013",
@@ -2899,7 +3383,10 @@
         "url": "https://doi.org/10.1029/2018WR023086"
       }
     ],
-    "status": "论文官方关联数据入口"
+    "status": "论文官方关联数据入口",
+    "groups": [
+      "水文与气候"
+    ]
   },
   {
     "id": "L044",
@@ -2975,7 +3462,20 @@
       }
     ],
     "status": "正式发表",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应",
+      "政策与分配效应"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "水文与作物模拟",
+      "情景与系统模型"
+    ]
   },
   {
     "id": "P110",
@@ -2993,7 +3493,10 @@
     "summary": "国务院令第748号，自2021年12月1日起施行。规定地下水取水总量与水位控制、禁止和限制开采区、超采综合治理及监测管理。",
     "status": "官方发布说明已核对",
     "added": "2026-12-03",
-    "note": "链接为国务院发布说明；具体适用以法规正式文本及有效配套规则为准。"
+    "note": "链接为国务院发布说明；具体适用以法规正式文本及有效配套规则为准。",
+    "groups": [
+      "法律法规"
+    ]
   },
   {
     "id": "C005",
@@ -3017,6 +3520,9 @@
         "label": "地下水管理制度",
         "url": "https://app.www.gov.cn/govdata/gov/202111/09/477980/article.html"
       }
+    ],
+    "groups": [
+      "区域治理"
     ]
   },
   {
@@ -3050,7 +3556,10 @@
       }
     ],
     "status": "官方平台说明已核对",
-    "added": "2026-12-03"
+    "added": "2026-12-03",
+    "groups": [
+      "水文与气候"
+    ]
   },
   {
     "id": "D015",
@@ -3086,7 +3595,10 @@
       }
     ],
     "status": "官方发布页与下载入口已核对",
-    "added": "2026-12-05"
+    "added": "2026-12-05",
+    "groups": [
+      "农业与粮食"
+    ]
   },
   {
     "id": "L045",
@@ -3199,6 +3711,17 @@
     ],
     "relatedDataIds": [
       "D016"
+    ],
+    "themes": [
+      "气候风险与适应",
+      "碳排放与环境足迹",
+      "政策与分配效应"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "情景与系统模型"
     ]
   },
   {
@@ -3232,6 +3755,17 @@
     "reading": [],
     "relatedDataIds": [
       "D017"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ],
+    "regions": [
+      "美国"
+    ],
+    "families": [
+      "情景与系统模型"
     ]
   },
   {
@@ -3312,6 +3846,14 @@
           "Nexus迁移可同时设置粮食供给、农户收益、地下水状态及生态目标，比较不同投资顺序和调整窗口。模型只覆盖列入分析的情景和行动，不能保证未考虑未来下也有效。"
         ]
       }
+    ],
+    "themes": [
+      "气候风险与适应",
+      "政策与分配效应"
+    ],
+    "families": [
+      "优化与决策",
+      "情景与系统模型"
     ]
   },
   {
@@ -3345,6 +3887,9 @@
         "label": "对应论文",
         "url": "https://doi.org/10.1038/s41586-022-05224-9"
       }
+    ],
+    "groups": [
+      "能源与排放"
     ]
   },
   {
@@ -3378,6 +3923,9 @@
         "label": "对应论文",
         "url": "https://doi.org/10.1038/s41893-025-01681-y"
       }
+    ],
+    "groups": [
+      "能源与排放"
     ]
   },
   {
@@ -3447,6 +3995,13 @@
           "Nexus迁移价值： 该方法特别适合历史行政区划协调、农业活动空间分配、流域与行政区数据转换及长期区域面板构建。它回答的是数据如何合理转换，而不是某项政策是否有效。"
         ]
       }
+    ],
+    "themes": [
+      "方法与基础数据"
+    ],
+    "families": [
+      "遥感与空间分析",
+      "统计与关联分析"
     ]
   },
   {
@@ -3543,6 +4098,13 @@
           "事件研究中的处理前估计可辅助评价设计，但未拒绝预趋势不等于证明平行趋势。流域上下游或邻县政策可能存在干扰，需要额外定义直接效应、溢出效应及可用对照。"
         ]
       }
+    ],
+    "themes": [
+      "政策与分配效应",
+      "方法与基础数据"
+    ],
+    "families": [
+      "计量与因果推断"
     ]
   },
   {
@@ -3634,6 +4196,16 @@
           "Nexus迁移价值： CGE尤其适合研究农食系统绿色转型、农业资源政策、气候冲击传播、贸易结构变化及跨产业资源竞争。"
         ]
       }
+    ],
+    "themes": [
+      "贸易与供应链",
+      "方法与基础数据"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "市场与一般均衡"
     ]
   },
   {
@@ -3670,7 +4242,10 @@
       }
     ],
     "status": "官方覆盖与指标口径已核对",
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "groups": [
+      "农业与粮食"
+    ]
   },
   {
     "id": "D019",
@@ -3730,7 +4305,10 @@
       }
     ],
     "status": "论文与作者Figshare记录已对应核对",
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "groups": [
+      "水文与气候"
+    ]
   },
   {
     "id": "L051",
@@ -3805,7 +4383,19 @@
       }
     ],
     "status": "正式发表｜数据描述论文",
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "themes": [
+      "气候风险与适应",
+      "政策与分配效应",
+      "方法与基础数据"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "families": [
+      "机器学习与文本分析",
+      "统计与关联分析"
+    ]
   },
   {
     "id": "L052",
@@ -3893,6 +4483,14 @@
         ],
         "sourcePages": "论文第6节；补充材料说明"
       }
+    ],
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应",
+      "政策与分配效应"
+    ],
+    "families": [
+      "综述与证据综合"
     ]
   },
   {
@@ -3996,6 +4594,17 @@
         ],
         "sourcePages": "作者工作论文，第7节；GAMS模型库"
       }
+    ],
+    "themes": [
+      "贸易与供应链",
+      "方法与基础数据"
+    ],
+    "regions": [
+      "莫桑比克"
+    ],
+    "families": [
+      "优化与决策",
+      "市场与一般均衡"
     ]
   },
   {
@@ -4045,7 +4654,10 @@
       }
     ],
     "status": "官方数据说明及当日发布目录已核对",
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "groups": [
+      "贸易与经济模型"
+    ]
   },
   {
     "id": "D021",
@@ -4088,7 +4700,10 @@
       }
     ],
     "status": "GAMS官方对应关系与示例范围已核对",
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "groups": [
+      "贸易与经济模型"
+    ]
   },
   {
     "id": "C006",
@@ -4111,7 +4726,10 @@
       "implications": "可用于研究水文风险经运输容量、贸易成本影响农食供应的机制，需另配航运与价格数据并识别共同冲击。"
     },
     "status": "官方公告已核对｜计划2026-12-27实施",
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "groups": [
+      "运营公告"
+    ]
   },
   {
     "id": "L054",
@@ -4152,6 +4770,18 @@
     "citation": "Wang, R., He, W., Xue, Y., Yu, Y., & Liu, B. (2026c). Optimizing agricultural irrigation as virtual energy storage to match renewable power profiles unlocks climate benefits during the energy transition. Nature Food, 7, 27–37. https://doi.org/10.1038/s43016-025-01285-x",
     "relatedDataIds": [
       "D022"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "families": [
+      "优化与决策"
     ]
   },
   {
@@ -4180,7 +4810,10 @@
       "复现范围及限制": "已读取官方文件目录及许可，未下载大文件、运行代码或验证完整复现。实际运行需适用MATLAB、Stata环境；外部输入是否齐备及依赖版本仍需按Readme确认。"
     },
     "status": "出版商与作者存储库对应已核对",
-    "added": "2026-12-16"
+    "added": "2026-12-16",
+    "groups": [
+      "能源与排放"
+    ]
   },
   {
     "id": "L055",
@@ -4247,6 +4880,17 @@
           "Nexus迁移可引入灌溉供给、抽水能耗与地下水动态，但每增加一个机制，都需要相应物理单位、成本资料和行为证据。当前GAEZ v5是新的公共数据资源，不应声称用新版即可精确重现2016年使用的旧资料。"
         ]
       }
+    ],
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应",
+      "贸易与供应链"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "families": [
+      "市场与一般均衡"
     ]
   },
   {
@@ -4272,7 +4916,10 @@
       "方法边界": "反映设定管理、气候和土壤条件下的农业潜力，不是实际单产、农户采用率或政策效果；与2016年论文使用的早期GAEZ版本应分别记录。"
     },
     "status": "官方版本、覆盖与尺度说明已核对",
-    "added": "2026-12-17"
+    "added": "2026-12-17",
+    "groups": [
+      "农业与粮食"
+    ]
   },
   {
     "id": "D024",
@@ -4318,7 +4965,10 @@
         "url": "https://unstats.un.org/sdgs/metadata/"
       }
     ],
-    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。",
+    "groups": [
+      "综合统计与 SDG"
+    ]
   },
   {
     "id": "D025",
@@ -4362,7 +5012,11 @@
         "url": "https://www.sdg6data.org/en/api"
       }
     ],
-    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。",
+    "groups": [
+      "水文与气候",
+      "综合统计与 SDG"
+    ]
   },
   {
     "id": "D026",
@@ -4408,7 +5062,11 @@
         "url": "https://www.fao.org/statistics/data-dissemination/sustainable-development-goals/en"
       }
     ],
-    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。",
+    "groups": [
+      "农业与粮食",
+      "综合统计与 SDG"
+    ]
   },
   {
     "id": "D027",
@@ -4448,7 +5106,10 @@
         "url": "https://sdgs.unep.org/"
       }
     ],
-    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。",
+    "groups": [
+      "综合统计与 SDG"
+    ]
   },
   {
     "id": "D028",
@@ -4488,7 +5149,11 @@
         "url": "https://trackingsdg7.esmap.org/downloads"
       }
     ],
-    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。",
+    "groups": [
+      "能源与排放",
+      "综合统计与 SDG"
+    ]
   },
   {
     "id": "D029",
@@ -4532,7 +5197,11 @@
         "url": "https://washdata.org/data/api"
       }
     ],
-    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。",
+    "groups": [
+      "水文与气候",
+      "综合统计与 SDG"
+    ]
   },
   {
     "id": "D030",
@@ -4577,7 +5246,10 @@
         "url": "https://data.un.org/Default.aspx"
       }
     ],
-    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。",
+    "groups": [
+      "能源与排放"
+    ]
   },
   {
     "id": "D031",
@@ -4617,7 +5289,10 @@
         "url": "https://www.irena.org/Data/Downloads/IRENASTAT"
       }
     ],
-    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。",
+    "groups": [
+      "能源与排放"
+    ]
   },
   {
     "id": "D032",
@@ -4657,6 +5332,9 @@
         "url": "https://data.un.org/Default.aspx"
       }
     ],
-    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。"
+    "note": "2026-12-10补充核实；门户收录不代表已下载全量数据或运行API。",
+    "groups": [
+      "综合统计与 SDG"
+    ]
   }
 ]

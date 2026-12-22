@@ -15,3 +15,13 @@ class ScreeningTests(unittest.TestCase):
   result=d.screen([base],[dict(base,url='http://dx.doi.org/10.1/abc/'),other,other])
   self.assertEqual(len(result),1)
   self.assertEqual(result[0]['reviewQueue'],'题名重复需复核')
+
+class BatchTests(unittest.TestCase):
+ def test_batch_size_and_water_topics(self):
+  self.assertEqual((len(d.QUERIES)+1)*d.ROWS,540)
+  self.assertTrue(d.relevant_title('Virtual water trade under water scarcity'))
+  self.assertTrue(d.relevant_title('Agricultural groundwater management'))
+  self.assertFalse(d.relevant_title('The economics of football'))
+ def test_preserve_backlog(self):
+  records=[dict(title=str(i),url='https://doi.org/10.1/'+str(i)) for i in range(330)]
+  self.assertEqual(len(d.screen([],records)),330)
