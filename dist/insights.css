@@ -11,7 +11,7 @@
 #matrix{overflow:auto}#matrix table{font-size:12px;border-spacing:4px;min-width:100%;white-space:nowrap}#matrix th{text-align:left;position:sticky;left:0;background:white;padding:0 5px;z-index:1}
 #matrix button{padding:8px;min-width:42px;width:100%}#matrix td{text-align:center}
 .wrap button:hover,.facets button:hover{outline:2px solid #83a885}
-.wrap .bar{display:grid;width:100%;grid-template-columns:minmax(0,1.15fr) 1fr auto;align-items:center;text-align:left;gap:10px;background:none;padding:6px 0}
+.wrap .bar,#mapping .bar{display:grid;width:100%;grid-template-columns:minmax(0,1.15fr) 1fr auto;align-items:center;text-align:left;gap:10px;background:none;padding:6px 0}
 .bar i,.meter{display:block;height:10px;border-radius:6px;background:#368273}.bar span{overflow-wrap:anywhere}
 .wrap .bar b{white-space:nowrap;font-variant-numeric:tabular-nums}
 .wrap .paper{padding:20px 0;border-bottom:1px solid var(--line);scroll-margin:12px}.paper:target{background:#e7efd9;padding:15px}.paper a{font-weight:600}.paper p{margin:6px 0}
@@ -25,3 +25,5 @@
 #annual i{width:74%;background:#29785e;border-radius:4px 4px 0 0}
 #annual button:hover i{background:#bd632f}#annual small{writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px}
 #annual button:disabled{opacity:.53;cursor:default;outline:0}
+
+#mapping .bar{border:none;color:var(--ink);font-size:13px}#mapping .bar:hover{background:#edf3e6}

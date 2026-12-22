@@ -5336,5 +5336,3019 @@
     "groups": [
       "综合统计与 SDG"
     ]
+  },
+  {
+    "authors": [
+      "Tafadzwanashe Mabhaudhi",
+      "Tendai P Chibarabada",
+      "Tinashe L Dirwai",
+      "Cuthbert Taguta",
+      "Nafiisa Sobratee-Fajurally",
+      "Graham Jewitt",
+      "Rob Slotow"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1088/1748-9326/aece22",
+    "metadataChecked": "2026-12-22",
+    "title": "An inclusive water–energy–food plus (WEF+) nexus framework for integrated planetary health outcomes that leaves no one behind",
+    "journal": "Environmental Research Letters",
+    "id": "L056",
+    "year": 2026,
+    "url": "https://doi.org/10.1088/1748-9326/aece22",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "既有框架较多关注资源关系和经济增长，作者提出将公平获取、健康与生态状况作为结果指标。",
+    "analysis": {
+      "background": "资源安全改善后，谁真正受益？",
+      "methods": "用文献计量和框架评述比较25种纽带框架。",
+      "conclusions": "既有框架较多关注资源关系和经济增长，作者提出将公平获取、健康与生态状况作为结果指标。",
+      "implications": "应把资源投入与最终福祉分列，框架本身尚不能说明干预成效。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1088/1748-9326/aece22",
+      "text": "用文献计量和框架评述比较25种纽带框架。既有框架较多关注资源关系和经济增长，作者提出将公平获取、健康与生态状况作为结果指标。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1088/1748-9326/aece22",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Tafadzwanashe Mabhaudhi, Tendai P Chibarabada, Tinashe L Dirwai, Cuthbert Taguta, Nafiisa Sobratee-Fajurally, Graham Jewitt, Rob Slotow (2026). An inclusive water–energy–food plus (WEF+) nexus framework for integrated planetary health outcomes that leaves no one behind. Environmental Research Letters. https://doi.org/10.1088/1748-9326/aece22",
+    "publishedDate": "2026-12-21"
+  },
+  {
+    "authors": [
+      "Camille J Mora",
+      "Kilian Kuhla",
+      "Paula Romanovska",
+      "Miranda Svanidze",
+      "Elisabeth Vogel",
+      "Lisa V Alexander",
+      "Arunima Malik",
+      "Matthew O Grant",
+      "Christoph Gornott",
+      "Christian Otto",
+      "Sabine Undorf"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1088/1748-9326/aec17c",
+    "metadataChecked": "2026-12-22",
+    "title": "Attributing global food security impacts to anthropogenic climate change and trade policy: the 2010 Russian wheat failure",
+    "journal": "Environmental Research Letters",
+    "id": "L057",
+    "year": 2026,
+    "url": "https://doi.org/10.1088/1748-9326/aec17c",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应",
+      "贸易与供应链",
+      "政策与分配效应"
+    ],
+    "families": [
+      "情景与系统模型",
+      "计量与因果推断"
+    ],
+    "regions": [
+      "俄罗斯",
+      "全球或跨国"
+    ],
+    "method": "情景与系统模型、计量与因果推断",
+    "summary": "模型估计人为气候变化使俄小麦减产约87万吨，主要来自春小麦。实际政策情景下，次年国际价格飙升风险比的区间包含1。",
+    "analysis": {
+      "background": "俄罗斯减产怎样通过出口政策影响其他国家？",
+      "methods": "联结统计作物模型、气候归因和主体贸易模拟，重建2010年小麦减产与出口限制。",
+      "conclusions": "模型估计人为气候变化使俄小麦减产约87万吨，主要来自春小麦。实际政策情景下，次年国际价格飙升风险比的区间包含1。",
+      "implications": "分开报告作物损失与贸易传导的不确定性，不能把取消禁令和移除气候变化的联合情景归为单项政策效果。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1088/1748-9326/aec17c",
+      "text": "联结统计作物模型、气候归因和主体贸易模拟，重建2010年小麦减产与出口限制。模型估计人为气候变化使俄小麦减产约87万吨，主要来自春小麦。实际政策情景下，次年国际价格飙升风险比的区间包含1。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1088/1748-9326/aec17c",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Camille J Mora, Kilian Kuhla, Paula Romanovska, Miranda Svanidze, Elisabeth Vogel, Lisa V Alexander, Arunima Malik, Matthew O Grant, Christoph Gornott, Christian Otto, Sabine Undorf (2026). Attributing global food security impacts to anthropogenic climate change and trade policy: the 2010 Russian wheat failure. Environmental Research Letters. https://doi.org/10.1088/1748-9326/aec17c",
+    "publishedDate": "2026-12-04"
+  },
+  {
+    "authors": [
+      "Vartika Singh",
+      "Ankit Saha",
+      "Sowmiyaa Subramaniam",
+      "Udit Rana",
+      "Ranjan Kumar Ghosh"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1088/1748-9326/aeceb1",
+    "metadataChecked": "2026-12-22",
+    "title": "National goals, sub-national trade-offs: Food security, land use and climate mitigation in India",
+    "journal": "Environmental Research Letters",
+    "id": "L058",
+    "year": 2026,
+    "url": "https://doi.org/10.1088/1748-9326/aeceb1",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应",
+      "碳排放与环境足迹",
+      "政策与分配效应"
+    ],
+    "families": [
+      "情景与系统模型"
+    ],
+    "regions": [
+      "印度"
+    ],
+    "method": "情景与系统模型",
+    "summary": "增产可减少耕地需求，却未消除膳食失衡。保护用地会挤压农业用地，组合方案也未使三邦同时达标。",
+    "analysis": {
+      "background": "全国粮食与减排目标在地方能否同时实现？",
+      "methods": "用FABLE比较印度三个邦到2050年的五种饮食、增产和保护路径。",
+      "conclusions": "增产可减少耕地需求，却未消除膳食失衡。保护用地会挤压农业用地，组合方案也未使三邦同时达标。",
+      "implications": "把土地约束和膳食结构下放到邦级，避免用全国平均替代地区结果。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1088/1748-9326/aeceb1",
+      "text": "用FABLE比较印度三个邦到2050年的五种饮食、增产和保护路径。增产可减少耕地需求，却未消除膳食失衡。保护用地会挤压农业用地，组合方案也未使三邦同时达标。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1088/1748-9326/aeceb1",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Vartika Singh, Ankit Saha, Sowmiyaa Subramaniam, Udit Rana, Ranjan Kumar Ghosh (2026). National goals, sub-national trade-offs: Food security, land use and climate mitigation in India. Environmental Research Letters. https://doi.org/10.1088/1748-9326/aeceb1",
+    "publishedDate": "2026-12-15"
+  },
+  {
+    "authors": [
+      "Yichan Li",
+      "Linyin Cheng",
+      "Yaqian He",
+      "Brad G. Peter",
+      "Di Yang",
+      "Song Feng"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41467-026-79786-x",
+    "metadataChecked": "2026-12-22",
+    "title": "Crop yield response to drought-pluvial volatility over the contiguous United States",
+    "journal": "Nature Communications",
+    "id": "L059",
+    "year": 2026,
+    "url": "https://doi.org/10.1038/s41467-026-79786-x",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应",
+      "水资源与灌溉"
+    ],
+    "families": [
+      "统计与关联分析"
+    ],
+    "regions": [
+      "美国"
+    ],
+    "method": "统计与关联分析",
+    "summary": "先湿后旱的减产通常大于先旱后湿的恢复收益，中西部等地对事件顺序尤为敏感。",
+    "analysis": {
+      "background": "先旱后湿与先湿后旱是否产生对称损失？",
+      "methods": "以叠加纪元分析对齐美国本土干湿转换事件，比较玉米和大豆产量异常。",
+      "conclusions": "先湿后旱的减产通常大于先旱后湿的恢复收益，中西部等地对事件顺序尤为敏感。",
+      "implications": "将天气事件顺序纳入风险模型，区域结果不宜直接套用到其他作物。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://www.nature.com/articles/s41467-026-79786-x",
+      "text": "以叠加纪元分析对齐美国本土干湿转换事件，比较玉米和大豆产量异常。先湿后旱的减产通常大于先旱后湿的恢复收益，中西部等地对事件顺序尤为敏感。"
+    },
+    "status": "书目与出版商页面摘要已核对",
+    "source": "https://www.nature.com/articles/s41467-026-79786-x",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Yichan Li, Linyin Cheng, Yaqian He, Brad G. Peter, Di Yang, Song Feng (2026). Crop yield response to drought-pluvial volatility over the contiguous United States. Nature Communications. https://doi.org/10.1038/s41467-026-79786-x",
+    "publishedDate": "2026-12-05"
+  },
+  {
+    "authors": [
+      "Binhui Chen",
+      "Xiuming Zhang",
+      "Baojing Gu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41467-025-60098-5",
+    "metadataChecked": "2026-12-22",
+    "title": "Managing nitrogen to achieve sustainable food-energy-water nexus in China",
+    "journal": "Nature Communications",
+    "id": "L060",
+    "year": 2025,
+    "url": "https://doi.org/10.1038/s41467-025-60098-5",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "粮食与农业",
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ],
+    "families": [
+      "情景与系统模型"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "情景与系统模型",
+    "summary": "作者估算在满足粮食需求的方案下，氮肥用量和氮致水污染可分别减少31%和46%。",
+    "analysis": {
+      "background": "如何同时控制氮污染并维持食物和能源供给？",
+      "methods": "将综合氮管理方案与2020年基准比较，跟踪秸秆利用、施肥、农业用水及污染。",
+      "conclusions": "作者估算在满足粮食需求的方案下，氮肥用量和氮致水污染可分别减少31%和46%。",
+      "implications": "这是组合管理潜力，实际收益还取决于投入成本、采用率和地区差异。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://www.nature.com/articles/s41467-025-60098-5",
+      "text": "将综合氮管理方案与2020年基准比较，跟踪秸秆利用、施肥、农业用水及污染。作者估算在满足粮食需求的方案下，氮肥用量和氮致水污染可分别减少31%和46%。"
+    },
+    "status": "书目与出版商页面摘要已核对",
+    "source": "https://www.nature.com/articles/s41467-025-60098-5",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Binhui Chen, Xiuming Zhang, Baojing Gu (2025). Managing nitrogen to achieve sustainable food-energy-water nexus in China. Nature Communications. https://doi.org/10.1038/s41467-025-60098-5",
+    "publishedDate": "2025-05-23"
+  },
+  {
+    "authors": [
+      "Maria Vrachioli",
+      "Nikos Mellios",
+      "Emre Alp",
+      "Nils Borchard",
+      "Cristina Sousa Coutinho Calheiros",
+      "Giulio Castelli",
+      "Virginia Rosa Coletta",
+      "Pedro N Carvalho",
+      "Julieta Domínguez-Soberanes",
+      "Marianela Fader",
+      "Raffaele Giordano",
+      "Cristina Madrid-López",
+      "Hasan Volkan Oral",
+      "Chrysaida-Aliki Papadopoulou",
+      "Maria Papadopoulou",
+      "Sofia I A Pereira",
+      "Rocío Pineda-Martos",
+      "Tadej StepisnikPerdih",
+      "Lydia Vamvakeridou-Lyroudia",
+      "Konstantinos Ziliaskopoulos",
+      "Giannis Adamos",
+      "Floor Brouwer",
+      "Chrysi Laspidou"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1088/1748-9326/ae0da3",
+    "metadataChecked": "2026-12-22",
+    "title": "WEFE nexus unveiled: a comprehensive review of monitoring and modelling methods in the water-energy-food-ecosystems nexus",
+    "journal": "Environmental Research Letters",
+    "id": "L061",
+    "year": 2025,
+    "url": "https://doi.org/10.1088/1748-9326/ae0da3",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "作者主张把生态系统作为与水、能源、粮食同等的维度，并用监测和制度分析补充模型。",
+    "analysis": {
+      "background": "生态系统怎样进入资源纽带模型？",
+      "methods": "梳理监测、系统集成、社会经济建模和利益相关者参与方法。",
+      "conclusions": "作者主张把生态系统作为与水、能源、粮食同等的维度，并用监测和制度分析补充模型。",
+      "implications": "先确定生态指标和利益相关者，再选择模型，避免只加一个生态标签。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1088/1748-9326/ae0da3",
+      "text": "梳理监测、系统集成、社会经济建模和利益相关者参与方法。作者主张把生态系统作为与水、能源、粮食同等的维度，并用监测和制度分析补充模型。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1088/1748-9326/ae0da3",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Maria Vrachioli, Nikos Mellios, Emre Alp, Nils Borchard, Cristina Sousa Coutinho Calheiros, Giulio Castelli, Virginia Rosa Coletta, Pedro N Carvalho, Julieta Domínguez-Soberanes, Marianela Fader, Raffaele Giordano, Cristina Madrid-López, Hasan Volkan Oral, Chrysaida-Aliki Papadopoulou, Maria Papadopoulou, Sofia I A Pereira, Rocío Pineda-Martos, Tadej StepisnikPerdih, Lydia Vamvakeridou-Lyroudia, Konstantinos Ziliaskopoulos, Giannis Adamos, Floor Brouwer, Chrysi Laspidou (2025). WEFE nexus unveiled: a comprehensive review of monitoring and modelling methods in the water-energy-food-ecosystems nexus. Environmental Research Letters. https://doi.org/10.1088/1748-9326/ae0da3",
+    "publishedDate": "2025-10-28"
+  },
+  {
+    "authors": [
+      "Selma Benyovszky"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1111/geoj.70157",
+    "metadataChecked": "2026-12-22",
+    "title": "Disconnected Currents: Water–Energy Nexus or De‐Nexus in Algeria?",
+    "journal": "The Geographical Journal",
+    "id": "L062",
+    "year": 2026,
+    "url": "https://doi.org/10.1111/geoj.70157",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "政策与分配效应"
+    ],
+    "families": [
+      "制度与治理分析"
+    ],
+    "regions": [
+      "阿尔及利亚"
+    ],
+    "method": "制度与治理分析",
+    "summary": "作者认为资源系统虽紧密相连，政策权重却不对等，油气部门的地位可能限制污染源治理。",
+    "analysis": {
+      "background": "油气经济中的水保护投入为何可能收效有限？",
+      "methods": "从制度优先级分析油气依赖、水务服务和污染治理的关系。",
+      "conclusions": "作者认为资源系统虽紧密相连，政策权重却不对等，油气部门的地位可能限制污染源治理。",
+      "implications": "解释协调失败时需检查监管权力和财政依赖，单一国别论证不能外推普遍效应。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1111/geoj.70157",
+      "text": "从制度优先级分析油气依赖、水务服务和污染治理的关系。作者认为资源系统虽紧密相连，政策权重却不对等，油气部门的地位可能限制污染源治理。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1111/geoj.70157",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Selma Benyovszky (2026). Disconnected Currents: Water–Energy Nexus or De‐Nexus in Algeria?. The Geographical Journal. https://doi.org/10.1111/geoj.70157",
+    "publishedDate": "2026-12-21"
+  },
+  {
+    "authors": [
+      "Di Wu",
+      "Dong Liu",
+      "Feng Ding",
+      "Xu Leng",
+      "Chunqing Wang",
+      "Liangliang Zhang",
+      "Muhammad Abrar Faiz",
+      "Xiangwen Xie",
+      "Hui Wang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/agriculture16232670",
+    "metadataChecked": "2026-12-22",
+    "title": "Spatiotemporal Shifts in Agricultural Water–Energy–Food–Carbon Nexus Risks: Changing Constraints and Coordinated Mitigation",
+    "journal": "Agriculture",
+    "id": "L063",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/agriculture16232670",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹",
+      "方法与基础数据"
+    ],
+    "families": [
+      "机器学习与文本分析",
+      "情景与系统模型"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "机器学习与文本分析、情景与系统模型",
+    "summary": "相对基准，种植结构调整情景的省级风险指数低12.24%，各地交互作用存在差异。",
+    "analysis": {
+      "background": "哪些因素限制黑龙江农业综合风险下降？",
+      "methods": "用优化后的Transformer与双向LSTM估计复合风险指数，结合障碍度分析和种植调整情景。",
+      "conclusions": "相对基准，种植结构调整情景的省级风险指数低12.24%，各地交互作用存在差异。",
+      "implications": "指数降幅不等同于农业损失降幅，需检查风险权重和基准情景。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/agriculture16232670",
+      "text": "用优化后的Transformer与双向LSTM估计复合风险指数，结合障碍度分析和种植调整情景。相对基准，种植结构调整情景的省级风险指数低12.24%，各地交互作用存在差异。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/agriculture16232670",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Di Wu, Dong Liu, Feng Ding, Xu Leng, Chunqing Wang, Liangliang Zhang, Muhammad Abrar Faiz, Xiangwen Xie, Hui Wang (2026). Spatiotemporal Shifts in Agricultural Water–Energy–Food–Carbon Nexus Risks: Changing Constraints and Coordinated Mitigation. Agriculture. https://doi.org/10.3390/agriculture16232670",
+    "publishedDate": "2026-12-03"
+  },
+  {
+    "authors": [
+      "Gema Báez-Barrón",
+      "Diana Zavala-Vega",
+      "Heriberto Alcocer-García",
+      "Francisco López-Flores",
+      "César Ramírez-Márquez",
+      "José Ponce-Ortega"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/resources15110149",
+    "metadataChecked": "2026-12-22",
+    "title": "Integrated Assessment and Optimization of the Water–Food Nexus in Avocado Production",
+    "journal": "Resources",
+    "id": "L064",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/resources15110149",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ],
+    "families": [
+      "优化与决策"
+    ],
+    "regions": [
+      "墨西哥"
+    ],
+    "method": "优化与决策",
+    "summary": "提高效率降低了估算的生产损失，结果受供水和配送条件影响。",
+    "analysis": {
+      "background": "供水约束下如何安排牛油果灌溉？",
+      "methods": "比较米却肯州六个市镇三种灌溉效率，以四阶段字典序优化优先降低缺水。",
+      "conclusions": "提高效率降低了估算的生产损失，结果受供水和配送条件影响。",
+      "implications": "未量化耗水及回归水，不能据毛灌溉需求下降推断流域净节水。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/resources15110149",
+      "text": "比较米却肯州六个市镇三种灌溉效率，以四阶段字典序优化优先降低缺水。提高效率降低了估算的生产损失，结果受供水和配送条件影响。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/resources15110149",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Gema Báez-Barrón, Diana Zavala-Vega, Heriberto Alcocer-García, Francisco López-Flores, César Ramírez-Márquez, José Ponce-Ortega (2026). Integrated Assessment and Optimization of the Water–Food Nexus in Avocado Production. Resources. https://doi.org/10.3390/resources15110149",
+    "publishedDate": "2026-11-09"
+  },
+  {
+    "authors": [
+      "Amir Karimdoost Yasuri"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s43621-026-05287-y",
+    "metadataChecked": "2026-12-22",
+    "title": "Integrating technologies, governance and decision support in the energy–water–pollution nexus",
+    "journal": "Discover Sustainability",
+    "id": "L065",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/s43621-026-05287-y",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "综述指出单一技术难以同时优化用水、能耗和污染，评价口径也缺乏统一标准。",
+    "analysis": {
+      "background": "降低用水与能源消耗是否存在统一技术方案？",
+      "methods": "比较冷却方式、电厂水回用、膜处理及能源替代，并考察区域约束。",
+      "conclusions": "综述指出单一技术难以同时优化用水、能耗和污染，评价口径也缺乏统一标准。",
+      "implications": "技术组合需按当地水源和电力结构评价，不能直接横比不同边界下的结果。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1007/s43621-026-05287-y",
+      "text": "比较冷却方式、电厂水回用、膜处理及能源替代，并考察区域约束。综述指出单一技术难以同时优化用水、能耗和污染，评价口径也缺乏统一标准。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1007/s43621-026-05287-y",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Amir Karimdoost Yasuri (2026). Integrating technologies, governance and decision support in the energy–water–pollution nexus. Discover Sustainability. https://doi.org/10.1007/s43621-026-05287-y",
+    "publishedDate": "2026-11-16"
+  },
+  {
+    "authors": [
+      "Ning Ji",
+      "Min Cao",
+      "Kamal Labbassi",
+      "Junjie Yu",
+      "Zhaoyang Chen",
+      "Ying Chen"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/su182311948",
+    "metadataChecked": "2026-12-22",
+    "title": "Causal Interaction Analysis of the Water–Food–Ecosystem Nexus in Representative Irrigation Districts of Morocco",
+    "journal": "Sustainability",
+    "id": "L066",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/su182311948",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "遥感与空间分析",
+      "统计与关联分析"
+    ],
+    "regions": [
+      "摩洛哥"
+    ],
+    "method": "遥感与空间分析、统计与关联分析",
+    "summary": "湿润区以降水和水分条件为重点，更干旱地区则突出蒸散与用水效率。",
+    "analysis": {
+      "background": "灌区的管理重点如何随干湿程度变化？",
+      "methods": "对五个灌区2015—2022年遥感和再分析数据应用加性噪声与地理模式因果分析。",
+      "conclusions": "湿润区以降水和水分条件为重点，更干旱地区则突出蒸散与用水效率。",
+      "implications": "模型识别的方向依赖假设，政策试点仍需独立对照。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/su182311948",
+      "text": "对五个灌区2015—2022年遥感和再分析数据应用加性噪声与地理模式因果分析。湿润区以降水和水分条件为重点，更干旱地区则突出蒸散与用水效率。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/su182311948",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Ning Ji, Min Cao, Kamal Labbassi, Junjie Yu, Zhaoyang Chen, Ying Chen (2026). Causal Interaction Analysis of the Water–Food–Ecosystem Nexus in Representative Irrigation Districts of Morocco. Sustainability. https://doi.org/10.3390/su182311948",
+    "publishedDate": "2026-11-24"
+  },
+  {
+    "authors": [
+      "Oksana Liashenko",
+      "Ihor Turskyy",
+      "Olena Pavlova",
+      "Kostiantyn Pavlov",
+      "Ewa Golec",
+      "Robert Gmaj",
+      "Serhii Litkovets",
+      "Ivan Mykliusevych"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/su182211807",
+    "metadataChecked": "2026-12-22",
+    "title": "The Food–Energy Nexus and the Sustainability of Global Food Security: A Hierarchical Frequency-Domain and Panel Analysis, 1990–2025",
+    "journal": "Sustainability",
+    "id": "L067",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/su182211807",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "粮食与农业",
+      "能源转型",
+      "贸易与供应链",
+      "政策与分配效应"
+    ],
+    "families": [
+      "计量与因果推断"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "method": "计量与因果推断",
+    "summary": "油价与食品价格联系在2006—2007年前后增强。谷物进口依赖国的营养不足差异在2014年后不再明显。",
+    "analysis": {
+      "background": "能源价格何时更容易传导到粮价和饥饿风险？",
+      "methods": "结合月度价格结构突变、小波相干和国家年度固定效应分析。",
+      "conclusions": "油价与食品价格联系在2006—2007年前后增强。谷物进口依赖国的营养不足差异在2014年后不再明显。",
+      "implications": "跨期估计应允许参数变化，进口依赖和收入分组不宜互换。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/su182211807",
+      "text": "结合月度价格结构突变、小波相干和国家年度固定效应分析。油价与食品价格联系在2006—2007年前后增强。谷物进口依赖国的营养不足差异在2014年后不再明显。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/su182211807",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Oksana Liashenko, Ihor Turskyy, Olena Pavlova, Kostiantyn Pavlov, Ewa Golec, Robert Gmaj, Serhii Litkovets, Ivan Mykliusevych (2026). The Food–Energy Nexus and the Sustainability of Global Food Security: A Hierarchical Frequency-Domain and Panel Analysis, 1990–2025. Sustainability. https://doi.org/10.3390/su182211807",
+    "publishedDate": "2026-11-19"
+  },
+  {
+    "authors": [
+      "Rong Song",
+      "Yecui Hu",
+      "Yu Liu",
+      "Hui Liu",
+      "Lan Yao"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s10668-026-08185-5",
+    "metadataChecked": "2026-12-22",
+    "title": "Water-energy-carbon nexus analysis under whole-process water system management scenarios: a case study of Jinan City",
+    "journal": "Environment, Development and Sustainability",
+    "id": "L068",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/s10668-026-08185-5",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ],
+    "families": [
+      "投入产出与资源核算",
+      "情景与系统模型"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "投入产出与资源核算、情景与系统模型",
+    "summary": "2011—2023年水系统估算碳排放增长25.37%，不同管理措施经由供用水环节产生不同减排路径。",
+    "analysis": {
+      "background": "节水措施会怎样影响城市水系统的碳排放？",
+      "methods": "以济南水流为线索，做全生命周期评价和情景模拟。",
+      "conclusions": "2011—2023年水系统估算碳排放增长25.37%，不同管理措施经由供用水环节产生不同减排路径。",
+      "implications": "节水与能效应按全流程核算，历史增幅不能解释为某一措施的影响。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://link.springer.com/article/10.1007/s10668-026-08185-5",
+      "text": "以济南水流为线索，做全生命周期评价和情景模拟。2011—2023年水系统估算碳排放增长25.37%，不同管理措施经由供用水环节产生不同减排路径。"
+    },
+    "status": "书目与出版商页面摘要已核对",
+    "source": "https://link.springer.com/article/10.1007/s10668-026-08185-5",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Rong Song, Yecui Hu, Yu Liu, Hui Liu, Lan Yao (2026). Water-energy-carbon nexus analysis under whole-process water system management scenarios: a case study of Jinan City. Environment, Development and Sustainability. https://doi.org/10.1007/s10668-026-08185-5",
+    "publishedDate": "2026-11-09"
+  },
+  {
+    "authors": [
+      "Yushan Han",
+      "Fang Su"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/land15122504",
+    "metadataChecked": "2026-12-22",
+    "title": "From Resource Efficiency to Livelihood Resilience: The Role of the “Water–Energy–Food” Nexus Efficiency in the Middle and Lower Yellow River Basin, China",
+    "journal": "Land",
+    "id": "L069",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/land15122504",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应"
+    ],
+    "families": [
+      "统计与关联分析"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "统计与关联分析",
+    "summary": "资源效率较高的县，家庭生计韧性也往往较高，关联强度呈区域差异。",
+    "analysis": {
+      "background": "县域资源配置与家庭抗风险能力有何联系？",
+      "methods": "匹配黄河中下游县域纽带效率和2015—2021年中国家庭金融调查。",
+      "conclusions": "资源效率较高的县，家庭生计韧性也往往较高，关联强度呈区域差异。",
+      "implications": "补充家庭收入结构和区位选择检验后，才能进一步讨论因果机制。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/land15122504",
+      "text": "匹配黄河中下游县域纽带效率和2015—2021年中国家庭金融调查。资源效率较高的县，家庭生计韧性也往往较高，关联强度呈区域差异。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/land15122504",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Yushan Han, Fang Su (2026). From Resource Efficiency to Livelihood Resilience: The Role of the “Water–Energy–Food” Nexus Efficiency in the Middle and Lower Yellow River Basin, China. Land. https://doi.org/10.3390/land15122504",
+    "publishedDate": "2026-12-19"
+  },
+  {
+    "authors": [
+      "Baldwin Anesu Jenya",
+      "Fathima Ahmed"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1177/09750878261509568",
+    "metadataChecked": "2026-12-22",
+    "title": "Climate Change Adaptation and Food Security: Effectiveness of Western Science-based Agrarian Strategies in Borolong Sub-district, Botswana",
+    "journal": "Insight on Africa",
+    "id": "L070",
+    "year": 2026,
+    "url": "https://doi.org/10.1177/09750878261509568",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应",
+      "政策与分配效应"
+    ],
+    "families": [
+      "混合方法"
+    ],
+    "regions": [
+      "博茨瓦纳"
+    ],
+    "method": "混合方法",
+    "summary": "资金与资源限制、知识获取和制度条件都影响适应措施的落实。",
+    "analysis": {
+      "background": "半干旱农业区为何难以采用适应措施？",
+      "methods": "调查Borolong地区30户注册商业农户，在四个村庄开展焦点小组讨论。",
+      "conclusions": "资金与资源限制、知识获取和制度条件都影响适应措施的落实。",
+      "implications": "区分商业农户与其他家庭的约束，不能将局地调查当作全国采用率。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1177/09750878261509568",
+      "text": "调查Borolong地区30户注册商业农户，在四个村庄开展焦点小组讨论。资金与资源限制、知识获取和制度条件都影响适应措施的落实。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1177/09750878261509568",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Baldwin Anesu Jenya, Fathima Ahmed (2026). Climate Change Adaptation and Food Security: Effectiveness of Western Science-based Agrarian Strategies in Borolong Sub-district, Botswana. Insight on Africa. https://doi.org/10.1177/09750878261509568",
+    "publishedDate": "2026-12-08"
+  },
+  {
+    "authors": [
+      "Iman Hajirad",
+      "Paria Pourmohammad"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1186/s40066-026-00653-5",
+    "metadataChecked": "2026-12-22",
+    "title": "Interconnections of climate change, water scarcity, and conflict in shaping food security in the twenty-first century: a systematic review",
+    "journal": "Agriculture & Food Security",
+    "id": "L071",
+    "year": 2026,
+    "url": "https://doi.org/10.1186/s40066-026-00653-5",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应",
+      "政策与分配效应"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "水资源紧张与气候压力可能同时削弱生产，冲突及社会经济不平等会加重粮食系统脆弱性。",
+    "analysis": {
+      "background": "冲突与缺水怎样共同损害食品系统韧性？",
+      "methods": "按PRISMA流程检索四个数据库，筛选392条去重记录，对70项研究作定性综合。",
+      "conclusions": "水资源紧张与气候压力可能同时削弱生产，冲突及社会经济不平等会加重粮食系统脆弱性。",
+      "implications": "需分别观察生产、储运和家庭获取环节，综述没有给出统一效应量。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://link.springer.com/article/10.1186/s40066-026-00653-5",
+      "text": "按PRISMA流程检索四个数据库，筛选392条去重记录，对70项研究作定性综合。水资源紧张与气候压力可能同时削弱生产，冲突及社会经济不平等会加重粮食系统脆弱性。"
+    },
+    "status": "书目与出版商页面摘要已核对",
+    "source": "https://link.springer.com/article/10.1186/s40066-026-00653-5",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Iman Hajirad, Paria Pourmohammad (2026). Interconnections of climate change, water scarcity, and conflict in shaping food security in the twenty-first century: a systematic review. Agriculture & Food Security. https://doi.org/10.1186/s40066-026-00653-5",
+    "publishedDate": "2026-11-14"
+  },
+  {
+    "authors": [
+      "Helen Walls",
+      "Deborah Johnston",
+      "Mirriam Matita",
+      "Andrew Jamali",
+      "Penelope Milsom",
+      "Martin McKee"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1371/journal.pgph.0007528",
+    "metadataChecked": "2026-12-22",
+    "title": "Trade, food security and climate risk: Connecting global policy to local realities",
+    "journal": "PLOS Global Public Health",
+    "id": "L072",
+    "year": 2026,
+    "url": "https://doi.org/10.1371/journal.pgph.0007528",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "贸易与供应链",
+      "粮食与农业",
+      "气候风险与适应",
+      "政策与分配效应"
+    ],
+    "families": [
+      "制度与治理分析"
+    ],
+    "regions": [
+      "马拉维"
+    ],
+    "method": "制度与治理分析",
+    "summary": "总量供应改善仍可能伴随家庭购买困难，作者强调贸易安排与家庭营养需求之间的落差。",
+    "analysis": {
+      "background": "国家供给充足能否保障家庭买得起食物？",
+      "methods": "以马拉维为例，从系统视角联系国际贸易规则、气候冲击和贫困。",
+      "conclusions": "总量供应改善仍可能伴随家庭购买困难，作者强调贸易安排与家庭营养需求之间的落差。",
+      "implications": "贸易政策评价宜加入家庭购买力和食品可及性，案例论证无法识别平均处理效应。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1371/journal.pgph.0007528",
+      "text": "以马拉维为例，从系统视角联系国际贸易规则、气候冲击和贫困。总量供应改善仍可能伴随家庭购买困难，作者强调贸易安排与家庭营养需求之间的落差。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1371/journal.pgph.0007528",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Helen Walls, Deborah Johnston, Mirriam Matita, Andrew Jamali, Penelope Milsom, Martin McKee (2026). Trade, food security and climate risk: Connecting global policy to local realities. PLOS Global Public Health. https://doi.org/10.1371/journal.pgph.0007528",
+    "publishedDate": "2026-11-11"
+  },
+  {
+    "authors": [
+      "FORBE Hodu Ngangnchi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.83817/rfreg.v7i12.3209",
+    "metadataChecked": "2026-12-22",
+    "title": "Climate Change and Food Self-Sufficiency in Africa: Does Institutional Quality Matter ?",
+    "journal": "Revue Française d'Economie et de Gestion",
+    "id": "L073",
+    "year": 2026,
+    "url": "https://doi.org/10.83817/rfreg.v7i12.3209",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应",
+      "政策与分配效应"
+    ],
+    "families": [
+      "计量与因果推断"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "method": "计量与因果推断",
+    "summary": "降水与自给水平呈正向关系，温度结果较混合，部分制度指标与较高自给水平相关。",
+    "analysis": {
+      "background": "气候影响是否随制度条件改变？",
+      "methods": "用非洲47国2005—2022年面板构造食物自给指数，以系统GMM分析气候和制度交互。",
+      "conclusions": "降水与自给水平呈正向关系，温度结果较混合，部分制度指标与较高自给水平相关。",
+      "implications": "核查工具变量和区域异质性，食物自给也不代表家庭营养充足。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.83817/rfreg.v7i12.3209",
+      "text": "用非洲47国2005—2022年面板构造食物自给指数，以系统GMM分析气候和制度交互。降水与自给水平呈正向关系，温度结果较混合，部分制度指标与较高自给水平相关。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.83817/rfreg.v7i12.3209",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "FORBE Hodu Ngangnchi (2026). Climate Change and Food Self-Sufficiency in Africa: Does Institutional Quality Matter ?. Revue Française d'Economie et de Gestion. https://doi.org/10.83817/rfreg.v7i12.3209",
+    "publishedDate": "2026-12-15"
+  },
+  {
+    "authors": [
+      "Abigail Bennett",
+      "Ben Belton",
+      "Roshani Shrestha",
+      "Caden Wade",
+      "Allison Saunders",
+      "Meghana Karumuri",
+      "Jack O’brien",
+      "Michelle Van Deuren",
+      "Emma Rice",
+      "Mark Axelrod",
+      "Maria Del Mar Mancha-Cisneros",
+      "Lenis Saweda O. Liverpool-Tasie"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s10584-026-04349-4",
+    "metadataChecked": "2026-12-22",
+    "title": "Inland aquatic food systems under climate change: a systematic review and synthesis",
+    "journal": "Climatic Change",
+    "id": "L074",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/s10584-026-04349-4",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "method": "综述与证据综合",
+    "summary": "已有研究偏重生物影响，产量、生计与营养方面的实证较少，地区和水体类型覆盖不均。",
+    "analysis": {
+      "background": "内陆渔业的气候风险证据集中在哪里？",
+      "methods": "以社会生态系统框架综合388篇英文同行评议论文。",
+      "conclusions": "已有研究偏重生物影响，产量、生计与营养方面的实证较少，地区和水体类型覆盖不均。",
+      "implications": "可优先串联水文、渔获与家庭膳食数据，同时注意英文检索偏差。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1007/s10584-026-04349-4",
+      "text": "以社会生态系统框架综合388篇英文同行评议论文。已有研究偏重生物影响，产量、生计与营养方面的实证较少，地区和水体类型覆盖不均。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1007/s10584-026-04349-4",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Abigail Bennett, Ben Belton, Roshani Shrestha, Caden Wade, Allison Saunders, Meghana Karumuri, Jack O’brien, Michelle Van Deuren, Emma Rice, Mark Axelrod, Maria Del Mar Mancha-Cisneros, Lenis Saweda O. Liverpool-Tasie (2026). Inland aquatic food systems under climate change: a systematic review and synthesis. Climatic Change. https://doi.org/10.1007/s10584-026-04349-4",
+    "publishedDate": "2026-12-08"
+  },
+  {
+    "authors": [
+      "Xuekai Jing",
+      "Qingwen Zhang",
+      "Xueya Dang",
+      "Li Zheng",
+      "Huaqi Wang",
+      "Hao Ding",
+      "Chang Shi",
+      "Hu Wang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/su182312520",
+    "metadataChecked": "2026-12-22",
+    "title": "Research Hotspots and Evolving Trends in Agricultural Irrigation–Groundwater Interactions in Arid and Semi-Arid Regions: A Bibliometric Analysis (1995–June 2025)",
+    "journal": "Sustainability",
+    "id": "L075",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/su182312520",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "研究经历起步、积累和2015年后的快速增长阶段。",
+    "analysis": {
+      "background": "干旱区灌溉与地下水研究如何演变？",
+      "methods": "利用Web of Science核心合集、R和CiteSpace分析1995年至2025年6月的648篇论文。",
+      "conclusions": "研究经历起步、积累和2015年后的快速增长阶段。",
+      "implications": "末年覆盖不完整，比较年度增速应统一检索范围，不能直接与本站数量相加。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/su182312520",
+      "text": "利用Web of Science核心合集、R和CiteSpace分析1995年至2025年6月的648篇论文。研究经历起步、积累和2015年后的快速增长阶段。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/su182312520",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Xuekai Jing, Qingwen Zhang, Xueya Dang, Li Zheng, Huaqi Wang, Hao Ding, Chang Shi, Hu Wang (2026). Research Hotspots and Evolving Trends in Agricultural Irrigation–Groundwater Interactions in Arid and Semi-Arid Regions: A Bibliometric Analysis (1995–June 2025). Sustainability. https://doi.org/10.3390/su182312520",
+    "publishedDate": "2026-12-07"
+  },
+  {
+    "authors": [
+      "Marco Antonio Arroyo Santos",
+      "Bruna Angela Branchi",
+      "Walef Pena Guedes"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.24023/futurejournal/2175-5825/2026.v18i2.2031",
+    "metadataChecked": "2026-12-22",
+    "title": "Virtual Water and Water Footprint: Limits of Volumetric Metrics in International Trade Água virtual e pegada hídrica: Limites das métricas volumétricas no comércio internacional",
+    "journal": "Future Studies Research Journal: Trends and Strategies",
+    "id": "L076",
+    "year": 2026,
+    "url": "https://doi.org/10.24023/futurejournal/2175-5825/2026.v18i2.2031",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "贸易与供应链",
+      "政策与分配效应"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "单纯体积核算难以刻画供应链权力差异和出口地弱势群体承受的成本。",
+    "analysis": {
+      "background": "虚拟水体积能否反映出口地承担的社会代价？",
+      "methods": "依据既有系统综述，从环境正义角度评述水足迹、虚拟水和七种衍生指标。",
+      "conclusions": "单纯体积核算难以刻画供应链权力差异和出口地弱势群体承受的成本。",
+      "implications": "可将水量与当地资源获取权、分配指标结合，不宜把流量直接解释为不公平程度。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.24023/futurejournal/2175-5825/2026.v18i2.2031",
+      "text": "依据既有系统综述，从环境正义角度评述水足迹、虚拟水和七种衍生指标。单纯体积核算难以刻画供应链权力差异和出口地弱势群体承受的成本。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.24023/futurejournal/2175-5825/2026.v18i2.2031",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Marco Antonio Arroyo Santos, Bruna Angela Branchi, Walef Pena Guedes (2026). Virtual Water and Water Footprint: Limits of Volumetric Metrics in International Trade Água virtual e pegada hídrica: Limites das métricas volumétricas no comércio internacional. Future Studies Research Journal: Trends and Strategies. https://doi.org/10.24023/futurejournal/2175-5825/2026.v18i2.2031",
+    "publishedDate": "2026-12-05"
+  },
+  {
+    "authors": [
+      "Fatma Nihan Doğan",
+      "Goksen Capar"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.35208/ertjournal.355",
+    "metadataChecked": "2026-12-22",
+    "title": "Grey water footprint in agriculture: A review of concepts, methods and applications",
+    "journal": "Environmental Research and Technology",
+    "id": "L077",
+    "year": 2026,
+    "url": "https://doi.org/10.35208/ertjournal.355",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ],
+    "families": [
+      "综述与证据综合",
+      "投入产出与资源核算"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合、投入产出与资源核算",
+    "summary": "负荷估计与基准浓度选择差异削弱了结果的可比性。",
+    "analysis": {
+      "background": "不同农业灰水足迹结果为何难以比较？",
+      "methods": "综述污染物负荷、背景浓度及水质标准在农业灰水核算中的处理。",
+      "conclusions": "负荷估计与基准浓度选择差异削弱了结果的可比性。",
+      "implications": "统一污染物和水质阈值后再比较，灰水足迹也不能当作实际取水量。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.35208/ertjournal.355",
+      "text": "综述污染物负荷、背景浓度及水质标准在农业灰水核算中的处理。负荷估计与基准浓度选择差异削弱了结果的可比性。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.35208/ertjournal.355",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Fatma Nihan Doğan, Goksen Capar (2026). Grey water footprint in agriculture: A review of concepts, methods and applications. Environmental Research and Technology. https://doi.org/10.35208/ertjournal.355",
+    "publishedDate": "2026-12-09"
+  },
+  {
+    "authors": [
+      "Diwei Zheng",
+      "Daxin Dong"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/su182312090",
+    "metadataChecked": "2026-12-22",
+    "title": "The Impacts of Climate Policy Uncertainty on China’s Agricultural Sector",
+    "journal": "Sustainability",
+    "id": "L078",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/su182312090",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应",
+      "政策与分配效应"
+    ],
+    "families": [
+      "计量与因果推断"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "计量与因果推断",
+    "summary": "论文报告粮食产出承压，农户更倾向削减可逆投入而保留长期资本。",
+    "analysis": {
+      "background": "气候政策不确定性如何关联农户的投入选择？",
+      "methods": "用双向固定效应分析农业增加值、总产出和农村居民收入，并区分不同投入类型。",
+      "conclusions": "论文报告粮食产出承压，农户更倾向削减可逆投入而保留长期资本。",
+      "implications": "需检查政策不确定性指标及同期冲击，不能直接视作特定法规的效果。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/su182312090",
+      "text": "用双向固定效应分析农业增加值、总产出和农村居民收入，并区分不同投入类型。论文报告粮食产出承压，农户更倾向削减可逆投入而保留长期资本。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/su182312090",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Diwei Zheng, Daxin Dong (2026). The Impacts of Climate Policy Uncertainty on China’s Agricultural Sector. Sustainability. https://doi.org/10.3390/su182312090",
+    "publishedDate": "2026-11-27"
+  },
+  {
+    "authors": [
+      "Akeem Oladele Ademati",
+      "Jackline Bonabana-Wabbi",
+      "Asha Nalunga",
+      "Bruno Lule Yawe"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3389/fsufs.2026.1947606",
+    "metadataChecked": "2026-12-22",
+    "title": "Agricultural water dependence, agricultural transformation, and climate-resilient food systems: econometric and machine learning evidence from Sub-Saharan Africa",
+    "journal": "Frontiers in Sustainable Food Systems",
+    "id": "L079",
+    "year": 2026,
+    "url": "https://doi.org/10.3389/fsufs.2026.1947606",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "气候风险与适应",
+      "方法与基础数据"
+    ],
+    "families": [
+      "计量与因果推断",
+      "机器学习与文本分析"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "method": "计量与因果推断、机器学习与文本分析",
+    "summary": "移除重复投入后，农业取水占比与指数的关联方向发生逆转。",
+    "analysis": {
+      "background": "复合韧性指标会不会机械地重复解释变量？",
+      "methods": "用撒哈拉以南非洲面板构建食物系统指数，结合计量与机器学习，剔除共享指标重估。",
+      "conclusions": "移除重复投入后，农业取水占比与指数的关联方向发生逆转。",
+      "implications": "避免用指数构成项验证指数本身，灌溉代理量也不能替代技术采用数据。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3389/fsufs.2026.1947606",
+      "text": "用撒哈拉以南非洲面板构建食物系统指数，结合计量与机器学习，剔除共享指标重估。移除重复投入后，农业取水占比与指数的关联方向发生逆转。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3389/fsufs.2026.1947606",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Akeem Oladele Ademati, Jackline Bonabana-Wabbi, Asha Nalunga, Bruno Lule Yawe (2026). Agricultural water dependence, agricultural transformation, and climate-resilient food systems: econometric and machine learning evidence from Sub-Saharan Africa. Frontiers in Sustainable Food Systems. https://doi.org/10.3389/fsufs.2026.1947606",
+    "publishedDate": "2026-12-15"
+  },
+  {
+    "authors": [
+      "Chunxia Zhang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/atmos17111110",
+    "metadataChecked": "2026-12-22",
+    "title": "Crop-Season-Matched Climate Risks to Wheat and Maize Production in Henan Province, China: Evidence from a 29-Year Two-Way Fixed-Effects Panel",
+    "journal": "Atmosphere",
+    "id": "L080",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/atmos17111110",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化",
+      "研究方法"
+    ],
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应",
+      "方法与基础数据"
+    ],
+    "families": [
+      "计量与因果推断"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "计量与因果推断",
+    "summary": "春季降水与小麦产量呈负向关系，聚类识别出三个农业气候区。",
+    "analysis": {
+      "background": "作物季节错配会怎样影响气候风险估计？",
+      "methods": "对河南18市1996—2024年522个市年观测作双向固定效应估计，分别匹配小麦春季和玉米夏季暴露。",
+      "conclusions": "春季降水与小麦产量呈负向关系，聚类识别出三个农业气候区。",
+      "implications": "以生育期和积温替代全年均值做敏感性检验，河南结果不能套用到不同种植制度。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/atmos17111110",
+      "text": "对河南18市1996—2024年522个市年观测作双向固定效应估计，分别匹配小麦春季和玉米夏季暴露。春季降水与小麦产量呈负向关系，聚类识别出三个农业气候区。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/atmos17111110",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Chunxia Zhang (2026). Crop-Season-Matched Climate Risks to Wheat and Maize Production in Henan Province, China: Evidence from a 29-Year Two-Way Fixed-Effects Panel. Atmosphere. https://doi.org/10.3390/atmos17111110",
+    "publishedDate": "2026-11-11"
+  },
+  {
+    "authors": [
+      "Jannat Bahanni",
+      "Katia Sakihama Ventura",
+      "Emine Fidan",
+      "Ashlyn Anderson",
+      "Sara Mulville",
+      "Jie Zhuang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/uar2.70031",
+    "metadataChecked": "2026-12-22",
+    "title": "A food‐energy‐water nexus lens on urban food ecosystem: Benefits, barriers, and solutions",
+    "journal": "Urban Agriculture & Regional Food Systems",
+    "id": "L081",
+    "year": 2025,
+    "url": "https://doi.org/10.1002/uar2.70031",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "粮食与农业",
+      "水资源与灌溉",
+      "能源转型",
+      "政策与分配效应"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "采后损失、冷链薄弱、管理分割和监管复杂性会共同阻碍资源循环。",
+    "analysis": {
+      "background": "城市食品损失为什么需要跨部门治理？",
+      "methods": "从食物、能源与水的联系梳理城市案例和既有研究。",
+      "conclusions": "采后损失、冷链薄弱、管理分割和监管复杂性会共同阻碍资源循环。",
+      "implications": "应同时核算减少的食品损失、制冷用电和回收成本，不能仅凭减损量判断净收益。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1002/uar2.70031",
+      "text": "从食物、能源与水的联系梳理城市案例和既有研究。采后损失、冷链薄弱、管理分割和监管复杂性会共同阻碍资源循环。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1002/uar2.70031",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Jannat Bahanni, Katia Sakihama Ventura, Emine Fidan, Ashlyn Anderson, Sara Mulville, Jie Zhuang (2025). A food‐energy‐water nexus lens on urban food ecosystem: Benefits, barriers, and solutions. Urban Agriculture & Regional Food Systems. https://doi.org/10.1002/uar2.70031",
+    "publishedDate": "2025-11-26"
+  },
+  {
+    "authors": [
+      "Caro Eline Mooren",
+      "Stefania Munaretto",
+      "Isabelle La Jeunesse",
+      "Eva Sievers",
+      "Dries Leonardus Theodora Hegger",
+      "Petrus Paulus Joseph Driessen",
+      "Frank Hüesker",
+      "Claudia Cirelli",
+      "Ingrid Canovas",
+      "Kaoutar Mounir",
+      "Jonatan Godinez Madrigal"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s11625-025-01691-x",
+    "metadataChecked": "2026-12-22",
+    "title": "Water–energy–food–ecosystem nexus: how to frame and how to govern",
+    "journal": "Sustainability Science",
+    "id": "L082",
+    "year": 2025,
+    "url": "https://doi.org/10.1007/s11625-025-01691-x",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应",
+      "方法与基础数据"
+    ],
+    "families": [
+      "制度与治理分析"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "制度与治理分析",
+    "summary": "作者提出以政策一致性和共同设计为核心，让生态服务进入问题识别与方案比较。",
+    "analysis": {
+      "background": "如何把生态系统纳入跨部门治理流程？",
+      "methods": "从治理难题与实践经验归纳四步框架，将利益相关者协作与定量模型结合。",
+      "conclusions": "作者提出以政策一致性和共同设计为核心，让生态服务进入问题识别与方案比较。",
+      "implications": "适用性需在具体制度和空间尺度下检验，属于治理设计建议。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1007/s11625-025-01691-x",
+      "text": "从治理难题与实践经验归纳四步框架，将利益相关者协作与定量模型结合。作者提出以政策一致性和共同设计为核心，让生态服务进入问题识别与方案比较。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1007/s11625-025-01691-x",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Caro Eline Mooren, Stefania Munaretto, Isabelle La Jeunesse, Eva Sievers, Dries Leonardus Theodora Hegger, Petrus Paulus Joseph Driessen, Frank Hüesker, Claudia Cirelli, Ingrid Canovas, Kaoutar Mounir, Jonatan Godinez Madrigal (2025). Water–energy–food–ecosystem nexus: how to frame and how to govern. Sustainability Science. https://doi.org/10.1007/s11625-025-01691-x",
+    "publishedDate": "2025-05-28"
+  },
+  {
+    "authors": [
+      "Sanaz Pourfallah Asadabadi",
+      "Seyed Hamidreza Sadeghi",
+      "Mehdi Vafakhah",
+      "Majid Delavar"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s11269-024-04064-8",
+    "metadataChecked": "2026-12-22",
+    "title": "Significance of the Water-Energy-Food Nexus on the Watershed Health Status",
+    "journal": "Water Resources Management",
+    "id": "L083",
+    "year": 2025,
+    "url": "https://doi.org/10.1007/s11269-024-04064-8",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ],
+    "families": [
+      "优化与决策"
+    ],
+    "regions": [
+      "伊朗"
+    ],
+    "method": "优化与决策",
+    "summary": "优化情景下流域健康指标仅小幅改善，资源配置改变未带来同幅度的综合收益。",
+    "analysis": {
+      "background": "作物配置调整能改善流域健康吗？",
+      "methods": "在Pishkuh流域将压力、状态和响应指标与耕地、水能消耗、产量及经济效率约束结合。",
+      "conclusions": "优化情景下流域健康指标仅小幅改善，资源配置改变未带来同幅度的综合收益。",
+      "implications": "需报告指标权重以及灌区约束，模型改进不等于已观测的生态恢复。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://link.springer.com/10.1007/s11269-024-04064-8",
+      "text": "在Pishkuh流域将压力、状态和响应指标与耕地、水能消耗、产量及经济效率约束结合。优化情景下流域健康指标仅小幅改善，资源配置改变未带来同幅度的综合收益。"
+    },
+    "status": "书目与出版商页面摘要已核对",
+    "source": "https://link.springer.com/10.1007/s11269-024-04064-8",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Sanaz Pourfallah Asadabadi, Seyed Hamidreza Sadeghi, Mehdi Vafakhah, Majid Delavar (2025). Significance of the Water-Energy-Food Nexus on the Watershed Health Status. Water Resources Management. https://doi.org/10.1007/s11269-024-04064-8",
+    "publishedDate": "2025-01-07"
+  },
+  {
+    "authors": [
+      "Luxon Nhamo",
+      "Cuthbert Taguta",
+      "Sylvester Mpandeli",
+      "Tinashe Dirwai",
+      "Stanley Liphadzi",
+      "Tafadzwanashe Mabhaudhi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/ird.70032",
+    "metadataChecked": "2026-12-22",
+    "title": "Transforming Agricultural Water Management Through the Water–Energy–Food Nexus: Trends, Opportunities, Barriers and Solutions",
+    "journal": "Irrigation and Drainage",
+    "id": "L084",
+    "year": 2025,
+    "url": "https://doi.org/10.1002/ird.70032",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "能源转型",
+      "政策与分配效应"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "作者主张从单一产出目标转向兼顾资源效率、公平和韧性的管理。",
+    "analysis": {
+      "background": "农业水管理应怎样同时回应粮食生产和资源退化？",
+      "methods": "围绕水、能、粮相互依赖，梳理智慧农业水管理的趋势、机会和障碍。",
+      "conclusions": "作者主张从单一产出目标转向兼顾资源效率、公平和韧性的管理。",
+      "implications": "比较技术方案时应补充采用成本和受益分布，倡议不代表实测增益。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1002/ird.70032",
+      "text": "围绕水、能、粮相互依赖，梳理智慧农业水管理的趋势、机会和障碍。作者主张从单一产出目标转向兼顾资源效率、公平和韧性的管理。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1002/ird.70032",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Luxon Nhamo, Cuthbert Taguta, Sylvester Mpandeli, Tinashe Dirwai, Stanley Liphadzi, Tafadzwanashe Mabhaudhi (2025). Transforming Agricultural Water Management Through the Water–Energy–Food Nexus: Trends, Opportunities, Barriers and Solutions. Irrigation and Drainage. https://doi.org/10.1002/ird.70032",
+    "publishedDate": "2025-09-19"
+  },
+  {
+    "authors": [
+      "Salim Yaykiran",
+      "Alpaslan Ekdal"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/w17091280",
+    "metadataChecked": "2026-12-22",
+    "title": "Sustainable Water Optimization Tool (SUWO): An Optimization Framework for the Water–Energy–Food–Ecosystem Nexus",
+    "journal": "Water",
+    "id": "L085",
+    "year": 2025,
+    "url": "https://doi.org/10.3390/w17091280",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "优化与决策",
+      "情景与系统模型"
+    ],
+    "regions": [
+      "土耳其"
+    ],
+    "method": "优化与决策、情景与系统模型",
+    "summary": "提高发电目标会挤压其他用途，偏旱条件还会同时压缩灌溉和水电空间。",
+    "analysis": {
+      "background": "怎样比较水库发电、灌溉和生态流量的取舍？",
+      "methods": "以Sakarya流域为例，SUWO将多目标遗传算法、水库模拟和多准则决策结合。",
+      "conclusions": "提高发电目标会挤压其他用途，偏旱条件还会同时压缩灌溉和水电空间。",
+      "implications": "应展示可行方案集合及环境流量约束，不能把某个权重下的解当成唯一最优。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/w17091280",
+      "text": "以Sakarya流域为例，SUWO将多目标遗传算法、水库模拟和多准则决策结合。提高发电目标会挤压其他用途，偏旱条件还会同时压缩灌溉和水电空间。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/w17091280",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Salim Yaykiran, Alpaslan Ekdal (2025). Sustainable Water Optimization Tool (SUWO): An Optimization Framework for the Water–Energy–Food–Ecosystem Nexus. Water. https://doi.org/10.3390/w17091280",
+    "publishedDate": "2025-04-25"
+  },
+  {
+    "authors": [
+      "Inas EL‐Gafy",
+      "Sherif Mohamady",
+      "Neil Grigg",
+      "Islam Sabry Al Zayed"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/wwp2.12251",
+    "metadataChecked": "2026-12-22",
+    "title": "A Policy Framework to Mainstream the Water–Food–Energy–Environment Nexus Into Water Resources Management",
+    "journal": "World Water Policy",
+    "id": "L086",
+    "year": 2025,
+    "url": "https://doi.org/10.1002/wwp2.12251",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "能源转型",
+      "政策与分配效应"
+    ],
+    "families": [
+      "制度与治理分析"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "制度与治理分析",
+    "summary": "作者建议在不同治理层级联合评估四部门利益。",
+    "analysis": {
+      "background": "多层级政策如何协调用水、食物、能源和环境？",
+      "methods": "构建跨部门政策框架，按资源利用、环保、社区发展及气候行动组织原则。",
+      "conclusions": "作者建议在不同治理层级联合评估四部门利益。",
+      "implications": "落地前需要明确决策权限、财政来源和冲突解决规则，现有框架尚非政策效果检验。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1002/wwp2.12251",
+      "text": "构建跨部门政策框架，按资源利用、环保、社区发展及气候行动组织原则。作者建议在不同治理层级联合评估四部门利益。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1002/wwp2.12251",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Inas EL‐Gafy, Sherif Mohamady, Neil Grigg, Islam Sabry Al Zayed (2025). A Policy Framework to Mainstream the Water–Food–Energy–Environment Nexus Into Water Resources Management. World Water Policy. https://doi.org/10.1002/wwp2.12251",
+    "publishedDate": "2025-01-16"
+  },
+  {
+    "authors": [
+      "Reginaldo Geremias",
+      "Naoki Masuhara"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/land14071360",
+    "metadataChecked": "2026-12-22",
+    "title": "Water–Energy–Land–Food Nexus to Assess the Environmental Impacts from Coal Mining",
+    "journal": "Land",
+    "id": "L087",
+    "year": 2025,
+    "url": "https://doi.org/10.3390/land14071360",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "能源转型",
+      "碳排放与环境足迹"
+    ],
+    "families": [
+      "统计与关联分析"
+    ],
+    "regions": [
+      "巴西"
+    ],
+    "method": "统计与关联分析",
+    "summary": "煤矿流域用水部门和农产品的多样性指数较低，分别为0.81和1.58，对照流域为1.00和1.69。",
+    "analysis": {
+      "background": "煤矿流域的资源多样性是否较低？",
+      "methods": "比较Urussanga与Canoas/Pelotas流域的可靠性、均衡和香农多样性等指标。",
+      "conclusions": "煤矿流域用水部门和农产品的多样性指数较低，分别为0.81和1.58，对照流域为1.00和1.69。",
+      "implications": "两个流域还可能有气候和产业差异，描述性比较不能单独归因为采煤。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/land14071360",
+      "text": "比较Urussanga与Canoas/Pelotas流域的可靠性、均衡和香农多样性等指标。煤矿流域用水部门和农产品的多样性指数较低，分别为0.81和1.58，对照流域为1.00和1.69。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/land14071360",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Reginaldo Geremias, Naoki Masuhara (2025). Water–Energy–Land–Food Nexus to Assess the Environmental Impacts from Coal Mining. Land. https://doi.org/10.3390/land14071360",
+    "publishedDate": "2025-06-26"
+  },
+  {
+    "authors": [
+      "Lei Cao",
+      "Haonan Zhang",
+      "Xueliang Yang",
+      "Chaoyu Zhang",
+      "Chengbin Xi",
+      "Yunlu Zhang",
+      "Zhaowu Yu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/land14091920",
+    "metadataChecked": "2026-12-22",
+    "title": "Explainable AI-Driven Integration of Water–Energy–Food Nexus into Supply–Demand Networks",
+    "journal": "Land",
+    "id": "L088",
+    "year": 2025,
+    "url": "https://doi.org/10.3390/land14091920",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "机器学习与文本分析"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "机器学习与文本分析",
+    "summary": "研究报告不同分区存在不同阈值，统一调节规则可能遗漏区域差别。",
+    "analysis": {
+      "background": "城市群资源供需关系是否存在非线性阈值？",
+      "methods": "用XGBoost与SHAP分析环渤海城市群的水能粮供需网络及变量交互。",
+      "conclusions": "研究报告不同分区存在不同阈值，统一调节规则可能遗漏区域差别。",
+      "implications": "模型解释值描述预测贡献，不能当作改变某项政策的因果收益。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/land14091920",
+      "text": "用XGBoost与SHAP分析环渤海城市群的水能粮供需网络及变量交互。研究报告不同分区存在不同阈值，统一调节规则可能遗漏区域差别。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/land14091920",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Lei Cao, Haonan Zhang, Xueliang Yang, Chaoyu Zhang, Chengbin Xi, Yunlu Zhang, Zhaowu Yu (2025). Explainable AI-Driven Integration of Water–Energy–Food Nexus into Supply–Demand Networks. Land. https://doi.org/10.3390/land14091920",
+    "publishedDate": "2025-09-20"
+  },
+  {
+    "authors": [
+      "Mahmoud A. Abdelhamid",
+      "Sobhy M. Mahmoud",
+      "Mohamed K. Abou El-Nasr",
+      "Zhao Zhang",
+      "Zeinab M. Hendy"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41598-025-16030-4",
+    "metadataChecked": "2026-12-22",
+    "title": "Sustainable hydroponic production using solar energy and treated greywater within the water-energy-food-environment nexus",
+    "journal": "Scientific Reports",
+    "id": "L089",
+    "year": 2025,
+    "url": "https://doi.org/10.1038/s41598-025-16030-4",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ],
+    "families": [
+      "实验研究"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "实验研究",
+    "summary": "两系统的单位产量能耗分别为6.14与14.89兆焦每千克，前者在该试验中更低。",
+    "analysis": {
+      "background": "光伏与处理后灰水组合如何改变水培能耗？",
+      "methods": "比较光伏与处理后灰水系统和电网供电系统的生菜生产表现。",
+      "conclusions": "两系统的单位产量能耗分别为6.14与14.89兆焦每千克，前者在该试验中更低。",
+      "implications": "供电和用水条件一起改变，无法从组合对比中拆出单项技术贡献。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1038/s41598-025-16030-4",
+      "text": "比较光伏与处理后灰水系统和电网供电系统的生菜生产表现。两系统的单位产量能耗分别为6.14与14.89兆焦每千克，前者在该试验中更低。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1038/s41598-025-16030-4",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Mahmoud A. Abdelhamid, Sobhy M. Mahmoud, Mohamed K. Abou El-Nasr, Zhao Zhang, Zeinab M. Hendy (2025). Sustainable hydroponic production using solar energy and treated greywater within the water-energy-food-environment nexus. Scientific Reports. https://doi.org/10.1038/s41598-025-16030-4",
+    "publishedDate": "2025-08-25"
+  },
+  {
+    "authors": [
+      "Huanyu Chang",
+      "Yong Zhao",
+      "Yongqiang Cao",
+      "Guohua He",
+      "Qingming Wang",
+      "Rong Liu",
+      "He Ren",
+      "Jiaqi Yao",
+      "Wei Li"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/agriculture15121271",
+    "metadataChecked": "2026-12-22",
+    "title": "Evaluating Sustainability of Water–Energy–Food–Ecosystems Nexus in Water-Scarce Regions via Coupled Simulation Model",
+    "journal": "Agriculture",
+    "id": "L090",
+    "year": 2025,
+    "url": "https://doi.org/10.3390/agriculture15121271",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应"
+    ],
+    "families": [
+      "情景与系统模型"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "情景与系统模型",
+    "summary": "模型表明现状依赖地下水超采和生态用水挤占，单独强化粮食目标会进一步增加压力。",
+    "analysis": {
+      "background": "京津冀的表面供需平衡是否依赖生态水挤占？",
+      "methods": "耦合粮食、生态补水和供用水能耗，综合可靠性、协调度与均衡度比较不同情景。",
+      "conclusions": "模型表明现状依赖地下水超采和生态用水挤占，单独强化粮食目标会进一步增加压力。",
+      "implications": "水资源平衡表应分列不可持续供水和生态缺口，避免以总供给充足判定安全。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/agriculture15121271",
+      "text": "耦合粮食、生态补水和供用水能耗，综合可靠性、协调度与均衡度比较不同情景。模型表明现状依赖地下水超采和生态用水挤占，单独强化粮食目标会进一步增加压力。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/agriculture15121271",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Huanyu Chang, Yong Zhao, Yongqiang Cao, Guohua He, Qingming Wang, Rong Liu, He Ren, Jiaqi Yao, Wei Li (2025). Evaluating Sustainability of Water–Energy–Food–Ecosystems Nexus in Water-Scarce Regions via Coupled Simulation Model. Agriculture. https://doi.org/10.3390/agriculture15121271",
+    "publishedDate": "2025-06-12"
+  },
+  {
+    "authors": [
+      "Louis Kimbi Sei",
+      "Johannes Belle",
+      "Zacharia Mshelia",
+      "Tinashe Dirwai",
+      "Paul J. Oberholster"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s43832-025-00310-1",
+    "metadataChecked": "2026-12-22",
+    "title": "A bibliometric analysis of water-energy-food nexus approach to wastewater treatment and reuse",
+    "journal": "Discover Water",
+    "id": "L091",
+    "year": 2025,
+    "url": "https://doi.org/10.1007/s43832-025-00310-1",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "南非"
+    ],
+    "method": "综述与证据综合",
+    "summary": "作者发现南非废水处理与水能粮系统整合的研究相对不足。",
+    "analysis": {
+      "background": "南非纽带研究中哪些议题仍缺少关注？",
+      "methods": "对2000—2024年的Scopus文献进行计量与主题演化分析。",
+      "conclusions": "作者发现南非废水处理与水能粮系统整合的研究相对不足。",
+      "implications": "可把废水回用、处理能耗与农业用途放入同一设计，研究空白受检索库和关键词影响。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1007/s43832-025-00310-1",
+      "text": "对2000—2024年的Scopus文献进行计量与主题演化分析。作者发现南非废水处理与水能粮系统整合的研究相对不足。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1007/s43832-025-00310-1",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Louis Kimbi Sei, Johannes Belle, Zacharia Mshelia, Tinashe Dirwai, Paul J. Oberholster (2025). A bibliometric analysis of water-energy-food nexus approach to wastewater treatment and reuse. Discover Water. https://doi.org/10.1007/s43832-025-00310-1",
+    "publishedDate": "2025-11-23"
+  },
+  {
+    "authors": [
+      "Zhenxiong Wan",
+      "Haiyan Li",
+      "Xiao Liu",
+      "Lijuan Huo",
+      "Yingshan Chen",
+      "Luchen Wang",
+      "Mo Li"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/agronomy15122776",
+    "metadataChecked": "2026-12-22",
+    "title": "Synergistic Regulation of Water–Land–Energy–Food–Carbon Nexus in Large Agricultural Irrigation Areas",
+    "journal": "Agronomy",
+    "id": "L092",
+    "year": 2025,
+    "url": "https://doi.org/10.3390/agronomy15122776",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "能源转型",
+      "碳排放与环境足迹",
+      "方法与基础数据"
+    ],
+    "families": [
+      "优化与决策"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "优化与决策",
+    "summary": "当前情景优化后，模拟产量提高2.13%，碳排放降低1.23%，灌溉能源生产率提高9.33%。",
+    "analysis": {
+      "background": "大灌区能否兼顾增产、减排和灌溉能效？",
+      "methods": "以黑龙江191个代表性灌区构造情景，用NSGA-III优化水土配置。",
+      "conclusions": "当前情景优化后，模拟产量提高2.13%，碳排放降低1.23%，灌溉能源生产率提高9.33%。",
+      "implications": "三个指标分母不同，需分别验证供水制度、实施成本与农户响应。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/agronomy15122776",
+      "text": "以黑龙江191个代表性灌区构造情景，用NSGA-III优化水土配置。当前情景优化后，模拟产量提高2.13%，碳排放降低1.23%，灌溉能源生产率提高9.33%。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/agronomy15122776",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Zhenxiong Wan, Haiyan Li, Xiao Liu, Lijuan Huo, Yingshan Chen, Luchen Wang, Mo Li (2025). Synergistic Regulation of Water–Land–Energy–Food–Carbon Nexus in Large Agricultural Irrigation Areas. Agronomy. https://doi.org/10.3390/agronomy15122776",
+    "publishedDate": "2025-11-30"
+  },
+  {
+    "authors": [
+      "Kenneth John E. Duhaylungsod",
+      "Munir Ahmad Nayak",
+      "Kuk‐Hyun Ahn"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1029/2026ef009015",
+    "metadataChecked": "2026-12-22",
+    "title": "Global Drought Synchronization Intensifies With Severity and Expands Over Time",
+    "journal": "Earth’s Future",
+    "id": "L093",
+    "year": 2026,
+    "url": "https://doi.org/10.1029/2026EF009015",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "气候变化"
+    ],
+    "themes": [
+      "气候风险与适应",
+      "贸易与供应链",
+      "水资源与灌溉"
+    ],
+    "families": [
+      "统计与关联分析",
+      "遥感与空间分析"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "method": "统计与关联分析、遥感与空间分析",
+    "summary": "极端等级中同步事件占比可达六成，南美、非洲与澳大利亚较突出。",
+    "analysis": {
+      "background": "不同地区的严重干旱会同时发生吗？",
+      "methods": "利用1981—2023年全球观测，区分跨地区同步干旱与局地事件。",
+      "conclusions": "极端等级中同步事件占比可达六成，南美、非洲与澳大利亚较突出。",
+      "implications": "评估粮食进口来源组合时需考虑相关风险，干旱同步并不直接给出贸易损失。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1029/2026ef009015",
+      "text": "利用1981—2023年全球观测，区分跨地区同步干旱与局地事件。极端等级中同步事件占比可达六成，南美、非洲与澳大利亚较突出。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1029/2026ef009015",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Kenneth John E. Duhaylungsod, Munir Ahmad Nayak, Kuk‐Hyun Ahn (2026). Global Drought Synchronization Intensifies With Severity and Expands Over Time. Earth’s Future. https://doi.org/10.1029/2026EF009015",
+    "publishedDate": "2026-12-04"
+  },
+  {
+    "authors": [
+      "Saber Fallahpour",
+      "Banafsheh Zahraie",
+      "Zeinab Ravar"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41598-026-83004-5",
+    "metadataChecked": "2026-12-22",
+    "title": "A data-driven system dynamics water-food nexus model for assessing the coherence of water scarcity adaptation policies in Iran",
+    "journal": "Scientific Reports",
+    "id": "L094",
+    "year": 2026,
+    "url": "https://doi.org/10.1038/s41598-026-83004-5",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "情景与系统模型"
+    ],
+    "regions": [
+      "伊朗"
+    ],
+    "method": "情景与系统模型",
+    "summary": "单独升级灌溉或调整种植结构的模拟节水率不到1%，扩种和补足作物需水抵消节余。结合严格限采后取水降幅扩大。",
+    "analysis": {
+      "background": "灌溉升级为什么未必降低总取水？",
+      "methods": "汇集437县超过134万个取水点，构建全国系统动力学模型，模拟技术、种植结构和限采组合。",
+      "conclusions": "单独升级灌溉或调整种植结构的模拟节水率不到1%，扩种和补足作物需水抵消节余。结合严格限采后取水降幅扩大。",
+      "implications": "核对土地和抽水上限，区分全国模拟取水变化与田间用水效率。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://www.nature.com/articles/s41598-026-83004-5",
+      "text": "汇集437县超过134万个取水点，构建全国系统动力学模型，模拟技术、种植结构和限采组合。单独升级灌溉或调整种植结构的模拟节水率不到1%，扩种和补足作物需水抵消节余。结合严格限采后取水降幅扩大。"
+    },
+    "status": "书目与出版商页面摘要已核对",
+    "source": "https://www.nature.com/articles/s41598-026-83004-5",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Saber Fallahpour, Banafsheh Zahraie, Zeinab Ravar (2026). A data-driven system dynamics water-food nexus model for assessing the coherence of water scarcity adaptation policies in Iran. Scientific Reports. https://doi.org/10.1038/s41598-026-83004-5",
+    "publishedDate": "2026-12-07"
+  },
+  {
+    "authors": [
+      "Stacia West",
+      "Amy Castro",
+      "Nidhi Tandon",
+      "Loraine Ho",
+      "Bo-Kyung Elizabeth Kim"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1071/pu26001",
+    "metadataChecked": "2026-12-22",
+    "title": "The impact of guaranteed income on food security: findings from a randomised controlled trial in Los Angeles, California, USA",
+    "journal": "Public Health Research & Practice",
+    "id": "L095",
+    "year": 2026,
+    "url": "https://doi.org/10.1071/pu26001",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "粮食与农业",
+      "政策与分配效应",
+      "方法与基础数据"
+    ],
+    "families": [
+      "计量与因果推断",
+      "实验研究"
+    ],
+    "regions": [
+      "美国"
+    ],
+    "method": "计量与因果推断、实验研究",
+    "summary": "领取组因经济困难而减少进食、无法选择偏好食品的报告概率更低。",
+    "analysis": {
+      "background": "定期现金支持能改善家庭食品获取吗？",
+      "methods": "洛杉矶两组随机试验中，3202人每月获得1000美元，持续12个月，4992人未接受该干预，研究共四轮调查。",
+      "conclusions": "领取组因经济困难而减少进食、无法选择偏好食品的报告概率更低。",
+      "implications": "结局为自报食品获取困难，不直接代表营养摄入，转用到其他城市需考虑价格和保障制度。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1071/pu26001",
+      "text": "洛杉矶两组随机试验中，3202人每月获得1000美元，持续12个月，4992人未接受该干预，研究共四轮调查。领取组因经济困难而减少进食、无法选择偏好食品的报告概率更低。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1071/pu26001",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Stacia West, Amy Castro, Nidhi Tandon, Loraine Ho, Bo-Kyung Elizabeth Kim (2026). The impact of guaranteed income on food security: findings from a randomised controlled trial in Los Angeles, California, USA. Public Health Research & Practice. https://doi.org/10.1071/pu26001",
+    "publishedDate": "2026-12-04"
+  },
+  {
+    "authors": [
+      "Baibaswata Bhaduri",
+      "Giorgos Kourakos",
+      "Kenneth Miller",
+      "Thomas Harter"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41893-026-01992-8",
+    "metadataChecked": "2026-12-22",
+    "title": "Agricultural data source choice as a dominant control on nitrogen surplus uncertainty",
+    "journal": "Nature Sustainability",
+    "id": "L096",
+    "year": 2026,
+    "url": "https://doi.org/10.1038/s41893-026-01992-8",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "碳排放与环境足迹",
+      "方法与基础数据"
+    ],
+    "families": [
+      "投入产出与资源核算",
+      "情景与系统模型"
+    ],
+    "regions": [
+      "美国"
+    ],
+    "method": "投入产出与资源核算、情景与系统模型",
+    "summary": "数据来源足以改变部分热点排序和治理优先级，施用粪肥的田间作物尤其敏感。",
+    "analysis": {
+      "background": "同一地区的氮污染热点会因数据选择而改变吗？",
+      "methods": "固定加州中央谷地的作物氮平衡框架与土地利用，组合肥料、收获和粪肥数据构造24种情况。",
+      "conclusions": "数据来源足以改变部分热点排序和治理优先级，施用粪肥的田间作物尤其敏感。",
+      "implications": "风险地图应传播输入数据的不确定性，不能只给单一排序。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1038/s41893-026-01992-8",
+      "text": "固定加州中央谷地的作物氮平衡框架与土地利用，组合肥料、收获和粪肥数据构造24种情况。数据来源足以改变部分热点排序和治理优先级，施用粪肥的田间作物尤其敏感。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1038/s41893-026-01992-8",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Baibaswata Bhaduri, Giorgos Kourakos, Kenneth Miller, Thomas Harter (2026). Agricultural data source choice as a dominant control on nitrogen surplus uncertainty. Nature Sustainability. https://doi.org/10.1038/s41893-026-01992-8",
+    "publishedDate": "2026-11-10"
+  },
+  {
+    "authors": [
+      "Caichun Yin",
+      "Wenwu Zhao",
+      "Bojie Fu",
+      "Paulo Pereira",
+      "Michael E. Meadows",
+      "Jingyi Ding",
+      "Jianguo Liu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41893-026-01796-w",
+    "metadataChecked": "2026-12-22",
+    "title": "The dual impact of trade on the water–energy–food nexus globally",
+    "journal": "Nature Sustainability",
+    "id": "L097",
+    "year": 2026,
+    "url": "https://doi.org/10.1038/s41893-026-01796-w",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "贸易与供应链",
+      "政策与分配效应"
+    ],
+    "families": [
+      "情景与系统模型",
+      "网络分析"
+    ],
+    "regions": [
+      "全球或跨国"
+    ],
+    "method": "情景与系统模型、网络分析",
+    "summary": "高收入国家协同较强，低收入和中低收入国家面临更多资源竞争，区域收益分布不均。",
+    "analysis": {
+      "background": "贸易如何改变跨国资源协同与分配？",
+      "methods": "用跨境水能粮流构建网络，比较现实贸易和无贸易反事实情景。",
+      "conclusions": "高收入国家协同较强，低收入和中低收入国家面临更多资源竞争，区域收益分布不均。",
+      "implications": "报告总体收益时还需拆分各收入组资源代价，反事实差异不等于单项关税的因果效应。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://www.nature.com/articles/s41893-026-01796-w",
+      "text": "用跨境水能粮流构建网络，比较现实贸易和无贸易反事实情景。高收入国家协同较强，低收入和中低收入国家面临更多资源竞争，区域收益分布不均。"
+    },
+    "status": "书目与出版商页面摘要已核对",
+    "source": "https://www.nature.com/articles/s41893-026-01796-w",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Caichun Yin, Wenwu Zhao, Bojie Fu, Paulo Pereira, Michael E. Meadows, Jingyi Ding, Jianguo Liu (2026). The dual impact of trade on the water–energy–food nexus globally. Nature Sustainability. https://doi.org/10.1038/s41893-026-01796-w",
+    "publishedDate": "2026-04-02"
+  },
+  {
+    "authors": [
+      "Xiao Ma",
+      "Fei Xie",
+      "Kashif Ullah"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/w18243082",
+    "metadataChecked": "2026-12-22",
+    "title": "Nitrous Oxide as a Dynamic Coupling Node in the Water–Energy–Carbon Nexus of Wastewater Treatment: A Review",
+    "journal": "Water",
+    "id": "L098",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/w18243082",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "短期扰动可能引起固定排放因子遗漏的峰值，节能措施需一并考虑直接排放。",
+    "analysis": {
+      "background": "污水处理厂为何不能只用电耗评价减排？",
+      "methods": "综合供氧、碳源和电子分配变化对氧化亚氮排放的影响。",
+      "conclusions": "短期扰动可能引起固定排放因子遗漏的峰值，节能措施需一并考虑直接排放。",
+      "implications": "优先做高频监测和全厂验证，避免以平均排放因子替代动态过程。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/w18243082",
+      "text": "综合供氧、碳源和电子分配变化对氧化亚氮排放的影响。短期扰动可能引起固定排放因子遗漏的峰值，节能措施需一并考虑直接排放。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/w18243082",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Xiao Ma, Fei Xie, Kashif Ullah (2026). Nitrous Oxide as a Dynamic Coupling Node in the Water–Energy–Carbon Nexus of Wastewater Treatment: A Review. Water. https://doi.org/10.3390/w18243082",
+    "publishedDate": "2026-12-08"
+  },
+  {
+    "authors": [
+      "Xibei Deng",
+      "Luyan Jin",
+      "Wei Li",
+      "Li Chen",
+      "Yang Yang",
+      "Qian Liu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/land15122450",
+    "metadataChecked": "2026-12-22",
+    "title": "Coordinating the Water–Land–Food–Ecosystem Nexus to Advance the SDGs Achievement: A Case Study of the Fenhe River Basin",
+    "journal": "Land",
+    "id": "L099",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/land15122450",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "机器学习与文本分析",
+      "统计与关联分析"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "机器学习与文本分析、统计与关联分析",
+    "summary": "大部分县的协调度仍处于勉强协调层级，空间分布存在梯度差异。",
+    "analysis": {
+      "background": "流域内部的协调状况如何随地区变化？",
+      "methods": "对汾河流域40县构建水土粮生态协调度，并以XGBoost和SHAP分析预测贡献。",
+      "conclusions": "大部分县的协调度仍处于勉强协调层级，空间分布存在梯度差异。",
+      "implications": "把子系统变化与综合得分并列，机器学习贡献不能直接解释为治理措施效果。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/land15122450",
+      "text": "对汾河流域40县构建水土粮生态协调度，并以XGBoost和SHAP分析预测贡献。大部分县的协调度仍处于勉强协调层级，空间分布存在梯度差异。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/land15122450",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Xibei Deng, Luyan Jin, Wei Li, Li Chen, Yang Yang, Qian Liu (2026). Coordinating the Water–Land–Food–Ecosystem Nexus to Advance the SDGs Achievement: A Case Study of the Fenhe River Basin. Land. https://doi.org/10.3390/land15122450",
+    "publishedDate": "2026-12-14"
+  },
+  {
+    "authors": [
+      "Yichen Chen",
+      "Siqi Wang",
+      "Qiancheng Chen",
+      "Gaohang Cao",
+      "Kaifeng Duan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/land15112199",
+    "metadataChecked": "2026-12-22",
+    "title": "Divergent Effects of High-Standard Farmland Construction on Irrigation Efficiency and Agricultural Water Use in China",
+    "journal": "Land",
+    "id": "L100",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/land15112199",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "政策与分配效应",
+      "方法与基础数据"
+    ],
+    "families": [
+      "计量与因果推断"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "计量与因果推断",
+    "summary": "高标准农田建设对应亩均灌溉用水减少和效率提高，但灌溉总量与农业用水总量上升，呈现反弹特征。",
+    "analysis": {
+      "background": "农田设施改善能否减少农业总用水？",
+      "methods": "对中国31个省级地区2000—2023年面板采用连续型双重差分，区分单位面积、效率与总量指标。",
+      "conclusions": "高标准农田建设对应亩均灌溉用水减少和效率提高，但灌溉总量与农业用水总量上升，呈现反弹特征。",
+      "implications": "应分别检验种植规模和用水强度，因果解释仍取决于建设强度与趋势假设。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/land15112199",
+      "text": "对中国31个省级地区2000—2023年面板采用连续型双重差分，区分单位面积、效率与总量指标。高标准农田建设对应亩均灌溉用水减少和效率提高，但灌溉总量与农业用水总量上升，呈现反弹特征。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/land15112199",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Yichen Chen, Siqi Wang, Qiancheng Chen, Gaohang Cao, Kaifeng Duan (2026). Divergent Effects of High-Standard Farmland Construction on Irrigation Efficiency and Agricultural Water Use in China. Land. https://doi.org/10.3390/land15112199",
+    "publishedDate": "2026-11-17"
+  },
+  {
+    "authors": [
+      "Md. Sakib Zubayer",
+      "Lamia Ferdous"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/ird.70267",
+    "metadataChecked": "2026-12-22",
+    "title": "Groundwater Dependence and Irrigation‐Source Transitions: Service Access, Farm Economics and Seasonal Groundwater Drawdown in a Seasonal Wetland System",
+    "journal": "Irrigation and Drainage",
+    "id": "L101",
+    "year": 2026,
+    "url": "https://doi.org/10.1002/ird.70267",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "计量与因果推断"
+    ],
+    "regions": [
+      "孟加拉国"
+    ],
+    "method": "计量与因果推断",
+    "summary": "距地表水每远一公里，转入地下水主导状态的平均边际概率高8.9个百分点。抽水量与季节水位下降的估计区间包含零。",
+    "analysis": {
+      "background": "灌溉地块何时转向地下水？",
+      "methods": "对Chalan Beel地区24村360户的三轮调查估计水源转换模型和固定效应模型。",
+      "conclusions": "距地表水每远一公里，转入地下水主导状态的平均边际概率高8.9个百分点。抽水量与季节水位下降的估计区间包含零。",
+      "implications": "水源选择证据和含水层响应证据强度不同，短期面板难以衡量长期储量。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1002/ird.70267",
+      "text": "对Chalan Beel地区24村360户的三轮调查估计水源转换模型和固定效应模型。距地表水每远一公里，转入地下水主导状态的平均边际概率高8.9个百分点。抽水量与季节水位下降的估计区间包含零。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1002/ird.70267",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Md. Sakib Zubayer, Lamia Ferdous (2026). Groundwater Dependence and Irrigation‐Source Transitions: Service Access, Farm Economics and Seasonal Groundwater Drawdown in a Seasonal Wetland System. Irrigation and Drainage. https://doi.org/10.1002/ird.70267",
+    "publishedDate": "2026-11-28"
+  },
+  {
+    "authors": [
+      "Meijing Ma",
+      "Juqin Shen",
+      "Fuhua Sun",
+      "Yong Zheng"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/w18243210",
+    "metadataChecked": "2026-12-22",
+    "title": "Improved Methodology for Calculating Irrigation Water Use Efficiency Based on Water Asset Accounting",
+    "journal": "Water",
+    "id": "L102",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/w18243210",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "方法与基础数据"
+    ],
+    "families": [
+      "投入产出与资源核算"
+    ],
+    "regions": [
+      "中国"
+    ],
+    "method": "投入产出与资源核算",
+    "summary": "三年平均利用系数由传统口径0.555变为0.62，作者估计超过一半的复用水源于渠系渗漏。",
+    "analysis": {
+      "background": "渠系渗漏是否都应算作失去的水量？",
+      "methods": "用陕西泾惠渠灌区2022—2024年资料，在灌溉水实物量账户中计入内部可复用水。",
+      "conclusions": "三年平均利用系数由传统口径0.555变为0.62，作者估计超过一半的复用水源于渠系渗漏。",
+      "implications": "口径改变本身就会改变系数，不能将两种算法的差值解释成新增节水。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/w18243210",
+      "text": "用陕西泾惠渠灌区2022—2024年资料，在灌溉水实物量账户中计入内部可复用水。三年平均利用系数由传统口径0.555变为0.62，作者估计超过一半的复用水源于渠系渗漏。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/w18243210",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Meijing Ma, Juqin Shen, Fuhua Sun, Yong Zheng (2026). Improved Methodology for Calculating Irrigation Water Use Efficiency Based on Water Asset Accounting. Water. https://doi.org/10.3390/w18243210",
+    "publishedDate": "2026-12-20"
+  },
+  {
+    "authors": [
+      "Xuetong Zhao",
+      "Lijuan Huo",
+      "Shuting Tian",
+      "Rui Yang",
+      "Gaiqiang Yang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/su182312084",
+    "metadataChecked": "2026-12-22",
+    "title": "Coordinated Water Allocation for Rural Domestic Use and Irrigation: A Review",
+    "journal": "Sustainability",
+    "id": "L103",
+    "year": 2026,
+    "url": "https://doi.org/10.3390/su182312084",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "政策与分配效应"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "水源能否互补取决于补给、水质与输配条件，灌溉调度还受作物阶段和土壤约束。",
+    "analysis": {
+      "background": "农村生活与灌溉用水如何共用供水设施？",
+      "methods": "比较222篇出版物，考察生活供水安全、作物缺水反应和设施运行之间的联系。",
+      "conclusions": "水源能否互补取决于补给、水质与输配条件，灌溉调度还受作物阶段和土壤约束。",
+      "implications": "除了源头水量，还应记录到户供水、作物损失和设施运行表现。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/su182312084",
+      "text": "比较222篇出版物，考察生活供水安全、作物缺水反应和设施运行之间的联系。水源能否互补取决于补给、水质与输配条件，灌溉调度还受作物阶段和土壤约束。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/su182312084",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Xuetong Zhao, Lijuan Huo, Shuting Tian, Rui Yang, Gaiqiang Yang (2026). Coordinated Water Allocation for Rural Domestic Use and Irrigation: A Review. Sustainability. https://doi.org/10.3390/su182312084",
+    "publishedDate": "2026-11-26"
+  },
+  {
+    "authors": [
+      "S S Sheik",
+      "M Meyyappan",
+      "S Kandasamy",
+      "P Sudhakar",
+      "P Poonkodi",
+      "M Dhayanethi",
+      "D Senthilkumar",
+      "C Raajkiran",
+      "M P Raja",
+      "D K Akshaya"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.14719/pst.17192",
+    "metadataChecked": "2026-12-22",
+    "title": "Integrated circular agricultural water management: Linking tank revitalisation, drainage water recycling and resource recovery for climate resilience",
+    "journal": "Plant Science Today",
+    "id": "L104",
+    "year": 2026,
+    "url": "https://doi.org/10.14719/pst.17192",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "回用方案可能伴随盐分累积和养分失衡，长期可行性取决于水质与运行条件。",
+    "analysis": {
+      "background": "农业循环用水的代价在哪里？",
+      "methods": "综述传统蓄水设施修复、排水循环和资源回收策略。",
+      "conclusions": "回用方案可能伴随盐分累积和养分失衡，长期可行性取决于水质与运行条件。",
+      "implications": "田间试验应同时报告回用比例、盐分与养分变化。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.14719/pst.17192",
+      "text": "综述传统蓄水设施修复、排水循环和资源回收策略。回用方案可能伴随盐分累积和养分失衡，长期可行性取决于水质与运行条件。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.14719/pst.17192",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "S S Sheik, M Meyyappan, S Kandasamy, P Sudhakar, P Poonkodi, M Dhayanethi, D Senthilkumar, C Raajkiran, M P Raja, D K Akshaya (2026). Integrated circular agricultural water management: Linking tank revitalisation, drainage water recycling and resource recovery for climate resilience. Plant Science Today. https://doi.org/10.14719/pst.17192",
+    "publishedDate": "2026-12-15"
+  },
+  {
+    "authors": [
+      "Aurup Ratan Dhar"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/environments12050167",
+    "metadataChecked": "2026-12-22",
+    "title": "Building Climate-Resilient Food Systems Through the Water–Energy–Food–Environment Nexus",
+    "journal": "Environments",
+    "id": "L105",
+    "year": 2025,
+    "url": "https://doi.org/10.3390/environments12050167",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "能源转型",
+      "气候风险与适应"
+    ],
+    "families": [
+      "综述与证据综合"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "综述与证据综合",
+    "summary": "研究强调跨部门政策、治理创新和利益相关方参与是落实综合方案的条件。",
+    "analysis": {
+      "background": "气候韧性如何进入粮食系统规划？",
+      "methods": "从水能粮和生态的相互作用梳理资源效率与适应策略。",
+      "conclusions": "研究强调跨部门政策、治理创新和利益相关方参与是落实综合方案的条件。",
+      "implications": "可用产量稳定性和生态压力检验组合策略，框架建议不能代替量化检验。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.3390/environments12050167",
+      "text": "从水能粮和生态的相互作用梳理资源效率与适应策略。研究强调跨部门政策、治理创新和利益相关方参与是落实综合方案的条件。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.3390/environments12050167",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Aurup Ratan Dhar (2025). Building Climate-Resilient Food Systems Through the Water–Energy–Food–Environment Nexus. Environments. https://doi.org/10.3390/environments12050167",
+    "publishedDate": "2025-05-19"
+  },
+  {
+    "authors": [
+      "Nde I. Zama",
+      "Fang Lan",
+      "Eric F. Zama",
+      "Yvette Baninla",
+      "Agnes Millimouno",
+      "Yaofeng Yang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s43621-025-01671-2",
+    "metadataChecked": "2026-12-22",
+    "title": "Drivers of the water–energy–food nexus in Cameroon and implications for sustainable development",
+    "journal": "Discover Sustainability",
+    "id": "L106",
+    "year": 2025,
+    "url": "https://doi.org/10.1007/s43621-025-01671-2",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "能源转型",
+      "方法与基础数据"
+    ],
+    "families": [
+      "计量与因果推断"
+    ],
+    "regions": [
+      "喀麦隆"
+    ],
+    "method": "计量与因果推断",
+    "summary": "作者发现人口增长与多个子系统相关，水资源子系统受到的负向影响突出。",
+    "analysis": {
+      "background": "发展中经济体如何估计资源系统的相互影响？",
+      "methods": "用喀麦隆2000—2021年全国数据建立联立方程，以两阶段最小二乘估计。",
+      "conclusions": "作者发现人口增长与多个子系统相关，水资源子系统受到的负向影响突出。",
+      "implications": "全国短时间序列需核查工具变量有效性与趋势，结果不代表所有发展中经济体。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1007/s43621-025-01671-2",
+      "text": "用喀麦隆2000—2021年全国数据建立联立方程，以两阶段最小二乘估计。作者发现人口增长与多个子系统相关，水资源子系统受到的负向影响突出。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1007/s43621-025-01671-2",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Nde I. Zama, Fang Lan, Eric F. Zama, Yvette Baninla, Agnes Millimouno, Yaofeng Yang (2025). Drivers of the water–energy–food nexus in Cameroon and implications for sustainable development. Discover Sustainability. https://doi.org/10.1007/s43621-025-01671-2",
+    "publishedDate": "2025-08-26"
+  },
+  {
+    "authors": [
+      "Sona Razaghi",
+      "Ali Mohammad Ahmadvand",
+      "Marzieh Samadi-Foroushani"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1108/k-05-2024-1362",
+    "metadataChecked": "2026-12-22",
+    "title": "The dynamic model of Iran’s electrical energy supply system based on water-food-energy-climate change nexus",
+    "journal": "Kybernetes",
+    "id": "L107",
+    "year": 2025,
+    "url": "https://doi.org/10.1108/k-05-2024-1362",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "能源转型",
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ],
+    "families": [
+      "情景与系统模型"
+    ],
+    "regions": [
+      "伊朗"
+    ],
+    "method": "情景与系统模型",
+    "summary": "模型提出调整电源结构、推进联合循环及工业余热回收等组合方案。",
+    "analysis": {
+      "background": "电力供应如何适应水资源和气候约束？",
+      "methods": "构建伊朗2020—2050年系统动力学模型，比较供给、可再生能源、需求与气候适应策略，并做蒙特卡洛敏感性分析。",
+      "conclusions": "模型提出调整电源结构、推进联合循环及工业余热回收等组合方案。",
+      "implications": "情景建议受需求增长和技术参数约束，不能当作已实施的发电结构变化。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1108/k-05-2024-1362",
+      "text": "构建伊朗2020—2050年系统动力学模型，比较供给、可再生能源、需求与气候适应策略，并做蒙特卡洛敏感性分析。模型提出调整电源结构、推进联合循环及工业余热回收等组合方案。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1108/k-05-2024-1362",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Sona Razaghi, Ali Mohammad Ahmadvand, Marzieh Samadi-Foroushani (2025). The dynamic model of Iran’s electrical energy supply system based on water-food-energy-climate change nexus. Kybernetes. https://doi.org/10.1108/k-05-2024-1362",
+    "publishedDate": "2025-01-29"
+  },
+  {
+    "authors": [
+      "Wenqin Li",
+      "Sirui Wu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1108/jadee-03-2026-0208",
+    "metadataChecked": "2026-12-22",
+    "title": "Institutional frictions as drivers of food loss: a system dynamics simulation of the Sino-Kazakhstan agri-food corridor",
+    "journal": "Journal of Agribusiness in Developing and Emerging Economies",
+    "id": "L108",
+    "year": 2026,
+    "url": "https://doi.org/10.1108/jadee-03-2026-0208",
+    "categories": [
+      "前沿文献",
+      "研究方法"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "研究方法"
+    ],
+    "themes": [
+      "粮食与农业",
+      "贸易与供应链",
+      "政策与分配效应",
+      "方法与基础数据"
+    ],
+    "families": [
+      "情景与系统模型",
+      "市场与一般均衡"
+    ],
+    "regions": [
+      "中国",
+      "哈萨克斯坦",
+      "全球或跨国"
+    ],
+    "method": "情景与系统模型、市场与一般均衡",
+    "summary": "模拟的实物损失约6%，在合理参数范围内约为4%至10%。",
+    "analysis": {
+      "background": "通关摩擦怎样转为易腐食品实物损失？",
+      "methods": "在中哈贸易走廊把系统动力学模型的货损率接入GTAP，以边境时间与检疫措施校准。",
+      "conclusions": "模拟的实物损失约6%，在合理参数范围内约为4%至10%。",
+      "implications": "这是走廊情景值，外推前需核对品类、冷链能力与口岸延误。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1108/jadee-03-2026-0208",
+      "text": "在中哈贸易走廊把系统动力学模型的货损率接入GTAP，以边境时间与检疫措施校准。模拟的实物损失约6%，在合理参数范围内约为4%至10%。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1108/jadee-03-2026-0208",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Wenqin Li, Sirui Wu (2026). Institutional frictions as drivers of food loss: a system dynamics simulation of the Sino-Kazakhstan agri-food corridor. Journal of Agribusiness in Developing and Emerging Economies. https://doi.org/10.1108/jadee-03-2026-0208",
+    "publishedDate": "2026-12-08"
+  },
+  {
+    "authors": [
+      "Fayia Christian Kassoh",
+      "Mohamed Paul Ngegba",
+      "Alieu Mohamed Bah"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.9734/ajaees/2026/v44i123058",
+    "metadataChecked": "2026-12-22",
+    "title": "Climate-Smart Agriculture Adoption and Household Food Security among Rice Farmers in Sierra Leone",
+    "journal": "Asian Journal of Agricultural Extension, Economics & Sociology",
+    "id": "L109",
+    "year": 2026,
+    "url": "https://doi.org/10.9734/ajaees/2026/v44i123058",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统",
+      "气候变化"
+    ],
+    "themes": [
+      "粮食与农业",
+      "气候风险与适应",
+      "政策与分配效应"
+    ],
+    "families": [
+      "计量与因果推断"
+    ],
+    "regions": [
+      "塞拉利昂"
+    ],
+    "method": "计量与因果推断",
+    "summary": "调整后，每多采用一项实践与家庭食物充足期增加约0.31个月相关。",
+    "analysis": {
+      "background": "气候智慧型农业实践的数量与家庭供粮有何关系？",
+      "methods": "对三个地区385名小农稻作者做多元回归和倾向得分匹配。",
+      "conclusions": "调整后，每多采用一项实践与家庭食物充足期增加约0.31个月相关。",
+      "implications": "横截面匹配不能排除未观测的采用选择，不能作为补贴政策预期增益。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.9734/ajaees/2026/v44i123058",
+      "text": "对三个地区385名小农稻作者做多元回归和倾向得分匹配。调整后，每多采用一项实践与家庭食物充足期增加约0.31个月相关。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.9734/ajaees/2026/v44i123058",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Fayia Christian Kassoh, Mohamed Paul Ngegba, Alieu Mohamed Bah (2026). Climate-Smart Agriculture Adoption and Household Food Security among Rice Farmers in Sierra Leone. Asian Journal of Agricultural Extension, Economics & Sociology. https://doi.org/10.9734/ajaees/2026/v44i123058",
+    "publishedDate": "2026-11-28"
+  },
+  {
+    "authors": [
+      "Brent Clothier"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/ael2.70110",
+    "metadataChecked": "2026-12-22",
+    "title": "Future options for the food–water–energy nexus",
+    "journal": "Agricultural & Environmental Letters",
+    "id": "L110",
+    "year": 2026,
+    "url": "https://doi.org/10.1002/ael2.70110",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "农食系统"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "能源转型"
+    ],
+    "families": [
+      "制度与治理分析"
+    ],
+    "regions": [
+      "未标注"
+    ],
+    "method": "制度与治理分析",
+    "summary": "文章提醒效率提升可能推高资源总使用量，管理方案也会因利益相关者目标不同而变化。",
+    "analysis": {
+      "background": "提高地下水利用效率后如何避免总量反弹？",
+      "methods": "以地下水自然资本为视角，讨论效率激励与苦咸水淡化浓水再利用等方案。",
+      "conclusions": "文章提醒效率提升可能推高资源总使用量，管理方案也会因利益相关者目标不同而变化。",
+      "implications": "可将总抽水量和复用水去向作为评估条件，观点性材料不作为量化效应证据。"
+    },
+    "abstract": {
+      "kind": "中文概述",
+      "source": "https://api.crossref.org/works/10.1002/ael2.70110",
+      "text": "以地下水自然资本为视角，讨论效率激励与苦咸水淡化浓水再利用等方案。文章提醒效率提升可能推高资源总使用量，管理方案也会因利益相关者目标不同而变化。"
+    },
+    "status": "书目与出版商提交至 Crossref 的摘要已核对",
+    "source": "https://api.crossref.org/works/10.1002/ael2.70110",
+    "added": "2026-12-22",
+    "note": "依据摘要整理，未核查全文或复现。",
+    "citation": "Brent Clothier (2026). Future options for the food–water–energy nexus. Agricultural & Environmental Letters. https://doi.org/10.1002/ael2.70110",
+    "publishedDate": "2026-11-15"
   }
 ]

@@ -57,6 +57,8 @@ for x in literature:
  if x.get('publishedDate'):body+='<p class="source-note">在线发表：'+e(x['publishedDate'])+'</p>'
  if x.get('abstract',{}).get('text'):body+='<section id="abstract"><h2>摘要 · '+e(x['abstract'].get('kind','中文概述'))+'</h2><p>'+e(x['abstract']['text'])+'</p></section>'
  for key,title in [('background','研究背景'),('methods','研究方法'),('conclusions','主要结论'),('implications','研究启示')]:body+='<section id="'+key+'"><h2>'+title+'</h2><p>'+e(analysis.get(key,''))+'</p></section>'
+ if x.get('metadataChecked') and x.get('abstract',{}).get('source') and '摘要已核对' in x['status']:
+  body+='<p class="source-note">'+e(x['metadataChecked'])+' · '+e(x['status'])+'，未核查全文或复现。<a href="'+e(x['abstract']['source'])+'">核验依据 ↗</a></p>'
  body+=reading_html(x.get('reading',[]))
  if x.get('relatedDataIds'):body+='<section><h2>关联论文数据集</h2>'+''.join('<p><a href="../data/'+e(r)+'.html">'+e(recordmap[r]['title'])+' ↗</a></p>' for r in x['relatedDataIds'])+'</section>'
  body+='<p class="source-note">中文导读依据研究材料整理。</p><a class="primary" href="'+e(x['url'])+'" target="_blank" rel="noopener noreferrer">阅读官方原文 ↗</a>'

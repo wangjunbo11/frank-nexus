@@ -2,19 +2,6 @@
   {
     "batch": "资源纽带",
     "journalPriority": true,
-    "id": "A69331123dd90",
-    "title": "An inclusive water–energy–food plus (WEF+) nexus framework for integrated planetary health outcomes that leaves no one behind",
-    "url": "https://doi.org/10.1088/1748-9326/aece22",
-    "journal": "Environmental Research Letters",
-    "year": 2026,
-    "publishedDate": "2026-12-21",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": true,
     "id": "A175fd3fb9e64",
     "title": "Hyperbolic PDE-constrained decision-dependent robust planning of hydrogen energy storage systems for resilient electricity-water-gas nexus",
     "url": "https://doi.org/10.1016/j.apenergy.2026.128429",
@@ -22,34 +9,26 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "粮食与气候",
-    "journalPriority": true,
-    "id": "A71322942fd69",
-    "title": "Attributing global food security impacts to anthropogenic climate change and trade policy: the 2010 Russian wheat failure",
-    "url": "https://doi.org/10.1088/1748-9326/aec17c",
-    "journal": "Environmental Research Letters",
-    "year": 2026,
-    "publishedDate": "2026-12-04",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "粮食与气候",
-    "journalPriority": true,
-    "id": "A4a354a0b3fa4",
-    "title": "National goals, sub-national trade-offs: Food security, land use and climate mitigation in India",
-    "url": "https://doi.org/10.1088/1748-9326/aeceb1",
-    "journal": "Environmental Research Letters",
-    "year": 2026,
-    "publishedDate": "2026-12-15",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Zhihao Hua",
+      "Yingping Cao",
+      "Bin Zhou",
+      "Siu Wing Or",
+      "Fan Yang",
+      "Canbing Li",
+      "Ziqiang Wang",
+      "Yuexin Sun",
+      "Xiangbin Yu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.apenergy.2026.128429",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -61,34 +40,20 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "气候与产量",
-    "journalPriority": true,
-    "id": "A429f21aec1da",
-    "title": "Crop yield response to drought-pluvial volatility over the contiguous United States",
-    "url": "https://doi.org/10.1038/s41467-026-79786-x",
-    "journal": "Nature Communications",
-    "year": 2026,
-    "publishedDate": "2026-12-05",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": true,
-    "id": "A0791555c2ec7",
-    "title": "Managing nitrogen to achieve sustainable food-energy-water nexus in China",
-    "url": "https://doi.org/10.1038/s41467-025-60098-5",
-    "journal": "Nature Communications",
-    "year": 2025,
-    "publishedDate": "2025-05-23",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Srinivasa Rao Peddinti",
+      "Allan Fulton",
+      "Isaya Kisekka"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.agwat.2026.110981",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -100,8 +65,28 @@
     "year": 2025,
     "publishedDate": "2025-08-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Chunqing Wang",
+      "Liangliang Zhang",
+      "Dong Liu",
+      "Nan Sun",
+      "Mo Li",
+      "Muhammad Abrar Faiz",
+      "Muhammad Imran Khan",
+      "Tianxiao Li",
+      "Song Cui"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.agwat.2025.109666",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -113,8 +98,22 @@
     "year": 2025,
     "publishedDate": "2025-08-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Adil K. Salman",
+      "Isam Kh. Alhadeethi",
+      "Ahmed M. Mohammed",
+      "Magdalena Sut-Lohmann"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.agwat.2025.109665",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -126,8 +125,25 @@
     "year": 2025,
     "publishedDate": "2025-02-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Qiuling Yuan",
+      "Fanxin Meng",
+      "Weijiao Li",
+      "Jianyi Lin",
+      "Jose A. Puppim de Oliveira",
+      "Zhifeng Yang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.apenergy.2024.124987",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "贸易与供应链"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -139,8 +155,24 @@
     "year": 2025,
     "publishedDate": "2025-02-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Marcello Di Martino",
+      "Sarah Namany",
+      "Farhat Mahmood",
+      "Tareq Al-Ansari",
+      "Patrick Linke",
+      "Efstratios N. Pistikopoulos"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.apenergy.2024.124900",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -152,34 +184,24 @@
     "year": 2025,
     "publishedDate": "2025-01-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": true,
-    "id": "Ae4a0a067e536",
-    "title": "WEFE nexus unveiled: a comprehensive review of monitoring and modelling methods in the water-energy-food-ecosystems nexus",
-    "url": "https://doi.org/10.1088/1748-9326/ae0da3",
-    "journal": "Environmental Research Letters",
-    "year": 2025,
-    "publishedDate": "2025-10-28",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": false,
-    "id": "A4d9b975321ae",
-    "title": "Future options for the food–water–energy nexus",
-    "url": "https://doi.org/10.1002/ael2.70110",
-    "journal": "Agricultural &amp; Environmental Letters",
-    "year": 2026,
-    "publishedDate": "2026-11-15",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Xing Fan",
+      "Jinshan Peng",
+      "Yuqing Han",
+      "Jie Chang",
+      "Ying Ge",
+      "Dan Song"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.apenergy.2024.124824",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -191,8 +213,23 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Sajjad Torkaman Asadi",
+      "Mostafa Panahi",
+      "Mohammad Reza Tabesh",
+      "Farzam Babaei Semiromi",
+      "Nargess Kargari"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100874",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -204,21 +241,25 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": false,
-    "id": "A1dc805a39e5f",
-    "title": "Disconnected Currents: Water–Energy Nexus or De‐Nexus in Algeria?",
-    "url": "https://doi.org/10.1111/geoj.70157",
-    "journal": "The Geographical Journal",
-    "year": 2026,
-    "publishedDate": "2026-12-21",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Oteniel Epalanga",
+      "Rabi. Mohtar",
+      "Jafaru M. Egieya",
+      "Efstratios Pistikopoulos",
+      "Mahmoud El-Halwagi",
+      "Bassel Daher"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100865",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -230,8 +271,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Samira Ebrahimi",
+      "Mohammad Reza Fathi",
+      "Meisam Shahbazi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100847",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -243,8 +297,22 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Haseeb Akbar",
+      "Pariyapat Nilsalab",
+      "Shabbir H. Gheewala"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.egycc.2025.100231",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -256,8 +324,28 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Huazhu Zheng",
+      "Yu Li",
+      "Rongrong Gong",
+      "Jungang Lu",
+      "Xun Zhang",
+      "Zhaowei Hou",
+      "Shun Yang",
+      "Christopher Gomez",
+      "Yongjiao Wu",
+      "Hongming He"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.energy.2026.143045",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -269,8 +357,26 @@
     "year": 2026,
     "publishedDate": "2026-11-11",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Hai-Ying Liu",
+      "Mirela Sertić Perić",
+      "Edyta Hewelke",
+      "Juliana Gomes Chediek",
+      "Svetlana Klessova",
+      "Monika Suškevičs",
+      "Janez Sušnik",
+      "Ivar Zekker"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1080/09640568.2026.2757826",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -282,8 +388,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Andrea Cusva-García",
+      "Nicanor Quijano",
+      "Guillermo Jiménez-Estévez"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100906",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -291,25 +410,16 @@
     "id": "Aa382262f343b",
     "title": "Correction to “Environmental Governance, Urban Sustainability, and Adaptation Strategies: The Nexus of Food–Water–Energy”",
     "url": "https://doi.org/10.1002/ldr.70939",
-    "journal": "Land Degradation &amp; Development",
+    "journal": "Land Degradation & Development",
     "year": 2026,
     "publishedDate": "2026-11-18",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": false,
-    "id": "Acca235616068",
-    "title": "Spatiotemporal Shifts in Agricultural Water–Energy–Food–Carbon Nexus Risks: Changing Constraints and Coordinated Mitigation",
-    "url": "https://doi.org/10.3390/agriculture16232670",
-    "journal": "Agriculture",
-    "year": 2026,
-    "publishedDate": "2026-12-03",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "更正通知或关联的原文需比对",
+    "reviewQueue": "优先核验",
+    "authors": [],
+    "metadataSource": "https://api.crossref.org/works/10.1002/ldr.70939",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "更正通知或关联的原文需比对"
   },
   {
     "batch": "资源纽带",
@@ -321,8 +431,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Xuebo Liu",
+      "Lawryn Kiboma",
+      "Vincent Amanor-Boadu",
+      "Alex Modarresi",
+      "Mary Hill",
+      "Hongyu Wu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.ref.2026.100875",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -334,8 +460,22 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Ana Glavina",
+      "Filip Jurić",
+      "Bohong Wang",
+      "Hrvoje Mikulčić"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.egyr.2026.109854",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -347,8 +487,22 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Yi Huang",
+      "Shiwei Liu",
+      "Bo Su",
+      "Cunde Xiao"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.geosus.2026.100551",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -360,8 +514,22 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Reyhaneh Loni",
+      "Matin Jarahzadeh",
+      "Amir Mohammad Moghani"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100883",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -373,8 +541,21 @@
     "year": 2026,
     "publishedDate": "2026-11-21",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Katarzyna Wartalska",
+      "Anna Jurga",
+      "Martyna Grzegorzek",
+      "Bartosz Kaźmierczak"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s11269-026-04935-2",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -386,21 +567,24 @@
     "year": 2026,
     "publishedDate": "2026-11-20",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": false,
-    "id": "A921ca3905f2a",
-    "title": "Integrated Assessment and Optimization of the Water–Food Nexus in Avocado Production",
-    "url": "https://doi.org/10.3390/resources15110149",
-    "journal": "Resources",
-    "year": 2026,
-    "publishedDate": "2026-11-09",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Nora Schütze",
+      "Enrica Garau",
+      "Andreas Thiel",
+      "Antonio Castro",
+      "Yasmine A. Farhat",
+      "Irene Pérez-Ramírez"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1080/02508060.2026.2746320",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -412,8 +596,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Jerome El Jeitany",
+      "Alexandra E. Spyropoulou",
+      "Enrica Caporali"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.jenvman.2026.131379",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -425,8 +622,21 @@
     "year": 2026,
     "publishedDate": "2026-12-03",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "هيوا رشيد علي الزنكنة"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.21608/jle.2026.537180.1233",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "气候风险与适应",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -438,8 +648,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Sibulele Bongoza",
+      "Hezekiel Bheki Magagula",
+      "Leocadia Zhou",
+      "Emmanuel Tolulope Busayo"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.wds.2026.100333",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -451,8 +674,23 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Yuling Wen",
+      "Zhenjie Chen",
+      "Manchun Li",
+      "Jiale Liang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.agsy.2026.104923",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -464,8 +702,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Peixi Tang",
+      "Fan Zhang",
+      "Yue Li",
+      "Dongyang Ren",
+      "Yufei Han",
+      "Guanhua Huang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.agsy.2026.104902",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -477,21 +731,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": false,
-    "id": "A4257fc0f1d73",
-    "title": "Integrating technologies, governance and decision support in the energy–water–pollution nexus",
-    "url": "https://doi.org/10.1007/s43621-026-05287-y",
-    "journal": "Discover Sustainability",
-    "year": 2026,
-    "publishedDate": "2026-11-16",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Muhammad Javid",
+      "Amro M. Elshurafa"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.egyr.2026.109752",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -503,8 +757,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Tondi Satria Harahap",
+      "Tri Edhi Budhi Soesilo",
+      "Mahawan Karuniasa",
+      "Vevin Syoviawati Ardiwijaya",
+      "Kosuke Mizuno"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.jemecp.2026.100028",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "贸易与供应链"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -516,8 +786,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Pantea Sahraee",
+      "Arash Shahee",
+      "Rahim Zahedi",
+      "Sadegh Alhosseini",
+      "Mahmood Abdoos",
+      "Mojtaba Mollaei"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100875",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -529,8 +815,23 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Hong Tan",
+      "Bei Xu",
+      "Qiujie Wang",
+      "Zhiwei Zhang",
+      "Mohamed A. Mohamed"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.horiz.2026.100209",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -542,8 +843,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "A.A. Mana",
+      "T. Kousksou"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.resglo.2026.100395",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -555,8 +869,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Thunwadee Tachapattaworakul Suksaroj",
+      "Jeevan Bhatta",
+      "Noppadon Kowsuvon",
+      "Songsak Puttrawutichai",
+      "Chaisri Suksaroj"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.sftr.2026.102170",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -568,21 +898,21 @@
     "year": 2026,
     "publishedDate": "2026-12-15",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": false,
-    "id": "Ac2ece6019be8",
-    "title": "Causal Interaction Analysis of the Water–Food–Ecosystem Nexus in Representative Irrigation Districts of Morocco",
-    "url": "https://doi.org/10.3390/su182311948",
-    "journal": "Sustainability",
-    "year": 2026,
-    "publishedDate": "2026-11-24",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Nicolás Sacco",
+      "Fernanda Miranda Zoppas",
+      "Fernanda Albana Marchesini"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1080/21622515.2026.2769810",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -594,21 +924,27 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": false,
-    "id": "Af432a7fc705e",
-    "title": "The Food–Energy Nexus and the Sustainability of Global Food Security: A Hierarchical Frequency-Domain and Panel Analysis, 1990–2025",
-    "url": "https://doi.org/10.3390/su182211807",
-    "journal": "Sustainability",
-    "year": 2026,
-    "publishedDate": "2026-11-19",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Oluwaseun T. Bamigboye",
+      "Benjamin N. Chukwu",
+      "Paul O. Joseph",
+      "Reason R. Charachimwe",
+      "Sarah E. Edewor",
+      "Paige E. Price",
+      "Fatima Laghchim",
+      "Jafaru M. Egieya",
+      "Laura S. Olabisi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.sciaf.2026.e03735",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -620,21 +956,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": false,
-    "id": "Ac247d31d1320",
-    "title": "Water-energy-carbon nexus analysis under whole-process water system management scenarios: a case study of Jinan City",
-    "url": "https://doi.org/10.1007/s10668-026-08185-5",
-    "journal": "Environment, Development and Sustainability",
-    "year": 2026,
-    "publishedDate": "2026-11-09",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Shahad Ahmed Alhosani",
+      "Adolf Acquaye",
+      "Andrei Sleptchenko"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100887",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -646,8 +982,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Ammar A. Albalasmeh",
+      "Mutawakil Obeidat",
+      "Mufleh A. Alalaween",
+      "Mohammed O.J. Azzam",
+      "Wasim S. Barham",
+      "Atheer Talafha"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100823",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -659,21 +1011,21 @@
     "year": 2026,
     "publishedDate": "2026-12-16",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": false,
-    "id": "A9411e30c76a9",
-    "title": "From Resource Efficiency to Livelihood Resilience: The Role of the “Water–Energy–Food” Nexus Efficiency in the Middle and Lower Yellow River Basin, China",
-    "url": "https://doi.org/10.3390/land15122504",
-    "journal": "Land",
-    "year": 2026,
-    "publishedDate": "2026-12-19",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "G.-Fivos Sargentis",
+      "Nikolaos Papadodimas",
+      "Demetris Koutsoyiannis"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.21926/aeer.2604043",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -685,8 +1037,20 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Ali Kharrazi",
+      "Ram Avtar",
+      "Gang Liu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nerpsj.2026.100056",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -698,8 +1062,22 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Xihang Xu",
+      "Xi Wang",
+      "Min Zheng",
+      "Sha Li",
+      "Songnan Zhang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.desal.2026.120678",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -711,8 +1089,18 @@
     "year": 2026,
     "publishedDate": "2026-12-06",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Xiaodong Chen"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41598-026-83299-4",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -724,8 +1112,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Mohammad Hosein Aghvami",
+      "Mohammad Raie"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.ecmx.2026.102354",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -737,8 +1138,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Meita Rumbayan",
+      "Sherwin R․U Sompie",
+      "Dirko G․S Ruindungan",
+      "Rilya Rumbayan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100879",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -750,8 +1164,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Behnam Zakeri",
+      "Kavita Surana",
+      "Julian David Hunt",
+      "Volker Krey",
+      "Keywan Riahi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.egycc.2026.100259",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "能源转型"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -763,8 +1190,20 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Mohammad Hosein Aghvami",
+      "Mohammad Raie"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.rineng.2026.112411",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -776,8 +1215,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Kabbir Ali",
+      "Immanuvel Paul",
+      "MD Islam",
+      "Mohamed I Hassan Ali"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100842",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -789,8 +1241,22 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Montasir Alam",
+      "Md. Sakib Abdullah"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.sftr.2026.102136",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "能源转型",
+      "粮食与农业",
+      "气候风险与适应",
+      "贸易与供应链",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -802,8 +1268,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Hailong Cui",
+      "Shiyi Shi",
+      "Shibo Liu",
+      "Xia Zhao"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.epsr.2026.113451",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -815,21 +1294,48 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Yuheng Li",
+      "Gang Lin",
+      "Shenggong Li",
+      "Jingying Fu",
+      "Chenglong Cao",
+      "Dong Jiang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100912",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "资源纽带",
     "journalPriority": false,
     "id": "A1ec9d86464c9",
-    "title": "The sociopolitical nexus of food and energy:\n                    <scp>l</scp>\n                    essons from commons-based initiatives in Italy and Belgium",
+    "title": "The sociopolitical nexus of food and energy:\n                    l\n                    essons from commons-based initiatives in Italy and Belgium",
     "url": "https://doi.org/10.1080/13511610.2026.2771861",
     "journal": "Innovation: The European Journal of Social Science Research",
     "year": 2026,
     "publishedDate": "2026-12-03",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Felipe de Brito e Cunha",
+      "Ana Margarida Esteves"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1080/13511610.2026.2771861",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -841,21 +1347,17 @@
     "year": 2026,
     "publishedDate": "2026-11-16",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": false,
-    "id": "A342cd8a002f2",
-    "title": "Nitrous Oxide as a Dynamic Coupling Node in the Water–Energy–Carbon Nexus of Wastewater Treatment: A Review",
-    "url": "https://doi.org/10.3390/w18243082",
-    "journal": "Water",
-    "year": 2026,
-    "publishedDate": "2026-12-08",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "S. V. Lingeswara Rao"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.9734/ajoger/2026/v9i3317",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -867,21 +1369,29 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "资源纽带",
-    "journalPriority": false,
-    "id": "A50041560f06d",
-    "title": "Coordinating the Water–Land–Food–Ecosystem Nexus to Advance the SDGs Achievement: A Case Study of the Fenhe River Basin",
-    "url": "https://doi.org/10.3390/land15122450",
-    "journal": "Land",
-    "year": 2026,
-    "publishedDate": "2026-12-14",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Lien-Chieh Lee",
+      "Xudong Yuan",
+      "Yuan Wang",
+      "Yu-Rui Huang",
+      "Cristhian Chicaiza-Ortiz",
+      "Haixiao Li",
+      "Zaimeng Li",
+      "Jian Zuo",
+      "Chenxue Feng",
+      "Ting Wu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.sftr.2026.102247",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "政策与分配效应",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -893,8 +1403,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Mariam El-Adl",
+      "Mina Shawky Adly",
+      "S.E. Samra",
+      "Awad I. Ahmed",
+      "S.A. El-Hakam",
+      "Amr Awad Ibrahim"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.desal.2026.120684",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "资源纽带",
@@ -906,8 +1432,22 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Vo Quoc Thanh",
+      "Thanapon Piman",
+      "Chayanis Krittasudthacheewa",
+      "Vo Thi Phuong Linh"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.wen.2026.11.002",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -919,8 +1459,18 @@
     "year": 2026,
     "publishedDate": "2026-11-24",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Dmitry Nikolaenko"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.66659/scsrg226",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -932,8 +1482,23 @@
     "year": 2026,
     "publishedDate": "2026-12-17",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Abdiaziz Hassan Nur",
+      "Omar Aweis Ali",
+      "Yasir Mohamed Abdinur",
+      "Fatima Abdijabbar Ibrahim",
+      "Nasro Salad Ahmed",
+      "Md. Faruq Hasan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3389/fclim.2026.1952688",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -945,8 +1510,19 @@
     "year": 2026,
     "publishedDate": "2026-12-21",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Dikshant Bachhar",
+      "Ramesh Rawat"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3126/njf.v13i2.99050",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -958,8 +1534,19 @@
     "year": 2026,
     "publishedDate": "2026-11-10",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Okito Omonigho Kelvin",
+      "Enoh Hilda Olele"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.67693/bjcr-d6r2j4ds",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -971,8 +1558,24 @@
     "year": 2026,
     "publishedDate": "2026-12-11",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Mioara Costache",
+      "Nicole Petculescu",
+      "Silvia Radu",
+      "Nicoleta Dobrotă",
+      "Mariana Cristina Arcade",
+      "Marinela Gancea",
+      "Magda Tenciu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.51258/aar.2026.08.44",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -984,8 +1587,19 @@
     "year": 2026,
     "publishedDate": "2026-12-13",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Waheed Ullah",
+      "Sher Ali"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.59075/jssd.v5i10.530",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -997,8 +1611,19 @@
     "year": 2026,
     "publishedDate": "2026-11-10",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Kouakou Martinien KOFFI",
+      "Yapo Kambo Paul Rodrigue ALLE"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.24818/mer/2026.03-05",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1010,8 +1635,18 @@
     "year": 2026,
     "publishedDate": "2026-11-10",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Joseph Kwesi Asomah"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.56201/ijgem.v10.no1.2024.pg19.35",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1023,8 +1658,19 @@
     "year": 2026,
     "publishedDate": "2026-12-19",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Vaidehi Mishra",
+      "Abhishek Tiwari"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.9734/acri/2026/v26i122342",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1036,8 +1682,18 @@
     "year": 2026,
     "publishedDate": "2026-11-10",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Adamaagashi Izuchukwu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.56201/ijgem.v10.no3.2024.pg18.36",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1049,8 +1705,21 @@
     "year": 2026,
     "publishedDate": "2026-11-13",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "M.A. Ramli",
+      "A.R. Kasa",
+      "N.A. Fadzillah",
+      "M.F.M. Ariffin"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.26656/fr.2017.10(6).193",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1062,8 +1731,23 @@
     "year": 2026,
     "publishedDate": "2026-12-04",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Tahir Massod Fawad",
+      "Muhammad Atiq-ur-Rehman",
+      "Maryam Sajjad",
+      "Naseem Akhtar",
+      "Fatima Akhtar",
+      "Sadaf Javed"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s41748-026-01391-1",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1075,8 +1759,12 @@
     "year": 2026,
     "publishedDate": "2026-11-13",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "登记未列作者",
+    "reviewQueue": "常规核验",
+    "authors": [],
+    "metadataSource": "https://api.crossref.org/works/10.1002/vetr.71423",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "登记未列作者"
   },
   {
     "batch": "粮食与气候",
@@ -1088,8 +1776,20 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Milad Nouri",
+      "Shadman Veysi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.sftr.2026.102144",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1101,8 +1801,19 @@
     "year": 2026,
     "publishedDate": "2026-11-19",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Agness Shimilimo",
+      "Courage Chandipwisa"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s44197-026-00661-5",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1114,8 +1825,18 @@
     "year": 2026,
     "publishedDate": "2026-11-10",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Ogar Elizabeth Ehi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.56201/ijgem.v10.no3.2024.pg37.57",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1127,8 +1848,18 @@
     "year": 2026,
     "publishedDate": "2026-11-09",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "E.E Umoh"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.56201/ijaes.v10.no7.2024.pg168.185",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1140,21 +1871,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "粮食与气候",
-    "journalPriority": false,
-    "id": "A11c8a66d208f",
-    "title": "Climate Change Adaptation and Food Security: Effectiveness of Western Science-based Agrarian Strategies in Borolong Sub-district, Botswana",
-    "url": "https://doi.org/10.1177/09750878261509568",
-    "journal": "Insight on Africa",
-    "year": 2026,
-    "publishedDate": "2026-12-08",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Gloria Elva Dorado-González",
+      "Alberto Muro-Reyes",
+      "Sergio de los Santos-Villalobos",
+      "Daniel García-Cervantes",
+      "Jesús Gerardo García-Olivares",
+      "Héctor Manuel Robles-Berlanga",
+      "Héctor Gutiérrez-Bañuelos"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.crmicr.2026.100636",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1166,8 +1900,20 @@
     "year": 2026,
     "publishedDate": "2026-12-07",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Deriadi Hamida",
+      "Saadaoui Kamelia"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.18623/rvd.v23.20.037",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1179,8 +1925,18 @@
     "year": 2026,
     "publishedDate": "2026-12-09",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Bethuel Sibongiseni Ngcamu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3389/frma.2026.2003855",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1192,8 +1948,19 @@
     "year": 2026,
     "publishedDate": "2026-12-07",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Abdulrazak Ghazal"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.48077/scihor4.2026.76",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1205,21 +1972,59 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Arjun Shreepad Hegde",
+      "Subash Nataraja Pillai",
+      "Samarth Shreepad Hegde",
+      "Joydeep Mukerjee",
+      "Bidisha Chakrabarti",
+      "Harbir Singh",
+      "Ram Swaroop Bana",
+      "Salim Khan",
+      "Sk Asraful Ali",
+      "Rajbir Singh",
+      "Ghadah Shukri Albakri",
+      "Muhammad Tahir",
+      "Sudhir S. Shende",
+      "Shiv Vendra Singh"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.ecoinf.2026.104114",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
     "journalPriority": false,
     "id": "A6035dc6d9bc2",
-    "title": "&lt;b&gt;Analysis of the Impacts of Climate Change on Food Crop Production Patterns and Food Security in Banggai Regency&lt;/b&gt;",
+    "title": "Analysis of the Impacts of Climate Change on Food Crop Production Patterns and Food Security in Banggai Regency",
     "url": "https://doi.org/10.37251/isej.v7i6.3765",
     "journal": "Integrated Science Education Journal",
     "year": 2026,
     "publishedDate": "2026-11-12",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Firga Nabila Lige",
+      "Alwia Samaduri",
+      "Nurfajrin Lumalaga",
+      "Siti Marwah Sulaeman",
+      "Suci In Zahra",
+      "Wahyudin Abd Karim"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.37251/isej.v7i6.3765",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1231,8 +2036,20 @@
     "year": 2026,
     "publishedDate": "2026-12-04",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Umar Daraz",
+      "Štefan Bojnec"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/land15122364",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1244,8 +2061,19 @@
     "year": 2026,
     "publishedDate": "2026-11-15",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Ghassan Al-Masbhi",
+      "Cathal O’Donoghue"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s10797-026-10014-4",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1257,21 +2085,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "粮食与气候",
-    "journalPriority": false,
-    "id": "Af523832f7be3",
-    "title": "Interconnections of climate change, water scarcity, and conflict in shaping food security in the twenty-first century: a systematic review",
-    "url": "https://doi.org/10.1186/s40066-026-00653-5",
-    "journal": "Agriculture &amp; Food Security",
-    "year": 2026,
-    "publishedDate": "2026-11-14",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Mutairu Abiodun Adejumo",
+      "Idris Olawale Raimi",
+      "Ayobola Moninuola Sakpere"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s44372-026-01030-z",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1283,8 +2111,18 @@
     "year": 2026,
     "publishedDate": "2026-12-21",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Lal Krishna B.C."
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.68148/fx8gn146",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1296,21 +2134,22 @@
     "year": 2026,
     "publishedDate": "2026-12-17",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "粮食与气候",
-    "journalPriority": false,
-    "id": "Ad052d61685d5",
-    "title": "Trade, food security and climate risk: Connecting global policy to local realities",
-    "url": "https://doi.org/10.1371/journal.pgph.0007528",
-    "journal": "PLOS Global Public Health",
-    "year": 2026,
-    "publishedDate": "2026-11-11",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Alanoud Al‐Maadid",
+      "Fawziya Al‐Kubaisi",
+      "Kamal Si Mohammed",
+      "Mohamed Sami Ben Ali"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/sd.72033",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应",
+      "贸易与供应链"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1322,8 +2161,18 @@
     "year": 2026,
     "publishedDate": "2026-12-14",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Oversea Nabileyo"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.38159/ehass.202671204",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1335,8 +2184,18 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Sudhir Kumar Upadhyay"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.plantsci.2026.113469",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1348,8 +2207,22 @@
     "year": 2026,
     "publishedDate": "2026-12-09",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Nahian Tasnim",
+      "Muhammad Asaduzzaman Nayon",
+      "Mst. Arzuma Akter",
+      "Md. Sabbir Hosain",
+      "A. H. M. Monzurul Mamun"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s10113-026-02752-2",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1361,21 +2234,22 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "粮食与气候",
-    "journalPriority": false,
-    "id": "A8dc89e68a54b",
-    "title": "Climate Change and Food Self-Sufficiency in Africa: Does Institutional Quality Matter ?",
-    "url": "https://doi.org/10.83817/rfreg.v7i12.3209",
-    "journal": "Revue Française d'Economie et de Gestion",
-    "year": 2026,
-    "publishedDate": "2026-12-15",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Yeni Budiawati",
+      "Siti Widiati",
+      "Tatang Sutisna",
+      "Suherna",
+      "Rifqy Hafizh"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1088/1755-1315/1691/1/012031",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1387,21 +2261,23 @@
     "year": 2026,
     "publishedDate": "2026-12-15",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "粮食与气候",
-    "journalPriority": false,
-    "id": "A74d00b513242",
-    "title": "Inland aquatic food systems under climate change: a systematic review and synthesis",
-    "url": "https://doi.org/10.1007/s10584-026-04349-4",
-    "journal": "Climatic Change",
-    "year": 2026,
-    "publishedDate": "2026-12-08",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Amna Munawar",
+      "Kamardeen Mohamed Aafir",
+      "Selvanayagam Narmathan",
+      "Aathem Labbe Manasar",
+      "Ginthota Vidanage Akila Shanaka",
+      "Ariyareththinam Anojan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.56810/jkjagri.006.s1.0520",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1413,8 +2289,23 @@
     "year": 2026,
     "publishedDate": "2026-12-17",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Suryani",
+      "Irmawan",
+      "Sri Yuni Murtiwidayanti",
+      "Slamet Rahmat Topo Susilo",
+      "Endro Winarno",
+      "Cecep Soleh Kurniawan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.24090/mnh.v20i2.16324",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1426,8 +2317,19 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Md Abdullah Al Mamun",
+      "Pu Hao"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.pdisas.2026.100790",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1439,8 +2341,18 @@
     "year": 2026,
     "publishedDate": "2026-12-06",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Sejabaledi A. Rankoana"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.63212/ijds25102701",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1452,8 +2364,25 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Geetanjali Shukla",
+      "Priyvart Choudhary",
+      "Vinay Kumar Pandey",
+      "Diksha Joshi",
+      "Aum Garg",
+      "Amritanshu Pathak",
+      "Dhyal Singh",
+      "Neha Saini"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.foohum.2026.101482",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1465,8 +2394,21 @@
     "year": 2026,
     "publishedDate": "2026-11-08",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Vanisha Sharma",
+      "Anna David Thottappilly",
+      "Shree Saha",
+      "Prabhu Pingali"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/sd.71862",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1478,8 +2420,22 @@
     "year": 2026,
     "publishedDate": "2026-12-10",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Syamsu Alam",
+      "Muhammad Taufik",
+      "Azhar Ansi",
+      "Nurchalisah Rustan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.55537/j-ibm.v6i2.2052",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "能源转型",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1491,8 +2447,20 @@
     "year": 2026,
     "publishedDate": "2026-12-15",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Habtamu Achenef Tesema",
+      "Antensay Mekoya Jemaneh",
+      "Hailie Shiferaw Wolle"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1080/03071375.2026.2772292",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1504,8 +2472,20 @@
     "year": 2026,
     "publishedDate": "2026-11-10",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Edison D. Macusi",
+      "John Edward M. Jimenez",
+      "Erna S. Macusi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s44218-026-00156-7",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1517,8 +2497,23 @@
     "year": 2026,
     "publishedDate": "2026-12-05",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Jayashree Dey Sarkar",
+      "Amrita Kumar Sarkar",
+      "Chowdhury Nazmul Haque",
+      "Shilpi Gupta",
+      "Nandini Roy",
+      "Prithusayak Mondal"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.9734/ijecc/2026/v16i125825",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1530,8 +2525,19 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Yuslida John",
+      "Obed Abel Hungu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.sbr.2026.100105",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "粮食与气候",
@@ -1539,12 +2545,24 @@
     "id": "A6d104597347e",
     "title": "Agro‐Diversity Pattern Along Slope and Disturbance Gradient: A Climate Resilience Approach for Food Security",
     "url": "https://doi.org/10.1002/ldr.70937",
-    "journal": "Land Degradation &amp; Development",
+    "journal": "Land Degradation & Development",
     "year": 2026,
     "publishedDate": "2026-11-22",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Sanoj Kumar Patel",
+      "Anil Sharma",
+      "Gopal Shankar Singh"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/ldr.70937",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1556,8 +2574,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Mohsen Nekooei",
+      "Prem Parajuli",
+      "Joel O. Paz",
+      "Mary Love Tagert"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.ejrh.2026.104176",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1569,8 +2600,24 @@
     "year": 2026,
     "publishedDate": "2026-12-12",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Wenjun Wang",
+      "Pei Zhang",
+      "Aihua Long",
+      "Yi Xiao",
+      "Jingzhou Zhang",
+      "Xuan Liang",
+      "Shuo Wang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/agronomy16242517",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1582,8 +2629,21 @@
     "year": 2026,
     "publishedDate": "2026-12-02",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Mohamed El-Amine Benhassine",
+      "Lamine Hamida",
+      "Farid Oubraham",
+      "Rachid Chaibi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.64149/waterlines.v44i2.1417",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1595,8 +2655,23 @@
     "year": 2026,
     "publishedDate": "2026-12-13",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Nandita Mahanta",
+      "Shreerup Goswami",
+      "N. Subba Rao",
+      "K. V. Suryabhagavan",
+      "Rabindra Nath Hota",
+      "Abhilash Saini",
+      "Premsagar Mahanta"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s43621-026-05637-w",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1604,12 +2679,26 @@
     "id": "Ab6c3f575dd90",
     "title": "Assessment of groundwater quality for soil fertility and agricultural crop irrigation in two regions of Diyala Governorate, Iraq",
     "url": "https://doi.org/10.25252/se/2026/254184",
-    "journal": "Soil &amp; Environment",
+    "journal": "Soil & Environment",
     "year": 2026,
     "publishedDate": "2026-11-30",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Aswad H. Aswad",
+      "Mohammed M. Hamid",
+      "Saad Jabir Hafi",
+      "Abdullah Layth Saleh",
+      "Mohammed R. Ajeel"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.25252/se/2026/254184",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1621,8 +2710,18 @@
     "year": 2026,
     "publishedDate": "2026-11-13",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Piyasha Mondal"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.36948/ijfmr.2026.v08i06.91916",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1634,21 +2733,19 @@
     "year": 2026,
     "publishedDate": "2026-11-17",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "灌溉与地下水",
-    "journalPriority": false,
-    "id": "Aea7c266a881a",
-    "title": "Divergent Effects of High-Standard Farmland Construction on Irrigation Efficiency and Agricultural Water Use in China",
-    "url": "https://doi.org/10.3390/land15112199",
-    "journal": "Land",
-    "year": 2026,
-    "publishedDate": "2026-11-17",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Fatma Adel Abd EL-Fattah",
+      "Fathy Ibrahim Mohamed Zabady",
+      "Mohamed Fathi Hassan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.21608/mjae.2026.541190.1185",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1656,12 +2753,23 @@
     "id": "A1a6ec57ebb6a",
     "title": "Seasonal Evolution of Groundwater Salinity and Irrigation Suitability in a Typical Semi-Arid Irrigation Area",
     "url": "https://doi.org/10.1007/s11270-026-10248-2",
-    "journal": "Water, Air, &amp; Soil Pollution",
+    "journal": "Water, Air, & Soil Pollution",
     "year": 2026,
     "publishedDate": "2026-12-14",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Jiajun Li",
+      "Zhijun Li",
+      "Peng Qi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s11270-026-10248-2",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1673,8 +2781,17 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "登记年份与候选年份不一致",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Sharon Ntube Ngwese",
+      "Hassina Mouri",
+      "Richard Ayuk II Akoachere",
+      "Carla Candeias"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.hydrch.2026.100070",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "登记年份与候选年份不一致"
   },
   {
     "batch": "灌溉与地下水",
@@ -1686,8 +2803,22 @@
     "year": 2026,
     "publishedDate": "2026-12-15",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Anca ȘERBAN",
+      "Gabriela Alina CIOROMELE",
+      "Nicoleta CIOBOTARU",
+      "Nicoleta AXINTI",
+      "Andreea Raluca CHIRIAC"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.35219/mms.2026.4.19",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1699,8 +2830,22 @@
     "year": 2026,
     "publishedDate": "2026-11-17",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Francisco Roberto Estrada-Valdez",
+      "Yedid Guadalupe Zambrano-Medina",
+      "Irvin Mikhail Soto Zazueta",
+      "Marco A. Mora-Ramírez"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/geomatics6060146",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1712,21 +2857,20 @@
     "year": 2026,
     "publishedDate": "2026-12-08",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "灌溉与地下水",
-    "journalPriority": false,
-    "id": "A87d790cf6156",
-    "title": "Research Hotspots and Evolving Trends in Agricultural Irrigation–Groundwater Interactions in Arid and Semi-Arid Regions: A Bibliometric Analysis (1995–June 2025)",
-    "url": "https://doi.org/10.3390/su182312520",
-    "journal": "Sustainability",
-    "year": 2026,
-    "publishedDate": "2026-12-07",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Vinay Rahangdale",
+      "Dr. Anu Prabha",
+      "Dr. Sandhya Vasantrao Shinde"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.68108/intemed.v2.i11.29",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1738,8 +2882,21 @@
     "year": 2026,
     "publishedDate": "2026-11-25",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Shevan Jameel Jirjees",
+      "Nihayat Omar Ahmad",
+      "Rebar T. Mzuri",
+      "Danya Sami Hussian",
+      "Marwa Mohsen Ismail"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.21123/2411-7986.5446",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1751,8 +2908,22 @@
     "year": 2026,
     "publishedDate": "2026-11-25",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Roméo Naeder",
+      "Pascal Fénart",
+      "Isabelle La Jeunesse",
+      "Stéphane Bouissou"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/su182312028",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1764,8 +2935,20 @@
     "year": 2026,
     "publishedDate": "2026-12-04",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Tulus Joseph Herianto Marpaung",
+      "Riky S Situmorang",
+      "Abdul Floranda"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.32734/abdimastalenta.v11i2.27192",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1777,8 +2960,18 @@
     "year": 2026,
     "publishedDate": "2026-11-18",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Didem Yasin",
+      "Mustafa Berkay Sefain"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1134/s0097807826601342",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1790,8 +2983,19 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Shwetha Hiremath",
+      "RB Hirekurubar",
+      "Pallavi G"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.33545/2618060x.2026.v9.i12d.93921",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1799,12 +3003,26 @@
     "id": "A111eecd7a48a",
     "title": "Assessment of Irrigation Water Quality and Its Implications for Soil Sustainability and Agricultural Safety in the Maggia Valley, Niger",
     "url": "https://doi.org/10.9734/ijpss/2026/v38i126468",
-    "journal": "International Journal of Plant &amp; Soil Science",
+    "journal": "International Journal of Plant & Soil Science",
     "year": 2026,
     "publishedDate": "2026-12-02",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Kaïgama Hamissou Salao",
+      "Rabé Kané",
+      "Habou Rabiou",
+      "Ali Mahamane",
+      "Abdoul Salam Mamane Ali"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.9734/ijpss/2026/v38i126468",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1816,8 +3034,19 @@
     "year": 2026,
     "publishedDate": "2026-11-10",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Bassma Taher",
+      "Ahmed S. El-Gendy"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/su182211460",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1829,8 +3058,19 @@
     "year": 2026,
     "publishedDate": "2026-12-04",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Demamu Tagele Haligamo",
+      "Tamru Tesseme Aragaw",
+      "Esayas Alemayehu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s43621-026-05564-w",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1842,21 +3082,28 @@
     "year": 2026,
     "publishedDate": "2026-12-21",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "灌溉与地下水",
-    "journalPriority": false,
-    "id": "A36c4174fa931",
-    "title": "Groundwater Dependence and Irrigation‐Source Transitions: Service Access, Farm Economics and Seasonal Groundwater Drawdown in a Seasonal Wetland System",
-    "url": "https://doi.org/10.1002/ird.70267",
-    "journal": "Irrigation and Drainage",
-    "year": 2026,
-    "publishedDate": "2026-11-28",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Zikun Ma",
+      "Beisheng Zhao",
+      "Hong Liu",
+      "Dongmei Ruan",
+      "Qiulan Zhang",
+      "Yong Xiao",
+      "Qichen Hao",
+      "Jie Wang",
+      "Wenxu Hu",
+      "Yanlong Li",
+      "Junting Liu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/wer.70729",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1868,8 +3115,20 @@
     "year": 2026,
     "publishedDate": "2026-12-05",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Akmaljon Abdullaev",
+      "Nikolay Vatin",
+      "Amarjit Singh"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.66901/vn2e4733",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1881,8 +3140,23 @@
     "year": 2026,
     "publishedDate": "2026-12-10",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Huaiyuan Liu",
+      "Weijia Qian",
+      "Ya Liu",
+      "Wenbo Kong",
+      "Yutong Tian",
+      "Ping Wang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/app162412256",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1894,8 +3168,26 @@
     "year": 2026,
     "publishedDate": "2026-11-16",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Mahesh Lal Maskey",
+      "Prachi Singh",
+      "Prathiksha Raghava",
+      "Abhishek Panchadi",
+      "Bipin Bastakoti",
+      "Jose Pablo Ortiz Partida",
+      "Vivek Venishetty",
+      "Prakash Kumar Jha"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s10113-026-02725-5",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1907,8 +3199,18 @@
     "year": 2026,
     "publishedDate": "2026-11-27",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Chaitanya Kuchana"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.36948/ijfmr.2026.v08i06.92775",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1920,8 +3222,20 @@
     "year": 2026,
     "publishedDate": "2026-12-17",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Endalew Abera Yeshaw",
+      "Asimamaw Nigusie Asitatikie",
+      "Sisay Habtie Andargie",
+      "Yilikal Wondimu Kumilachew"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s43621-026-05704-2",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1933,8 +3247,20 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Nahid Sultana",
+      "M.M. Rizvi",
+      "G.M. Wali Ullah",
+      "Micah Nehring"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.htopen.2026.100091",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1942,12 +3268,26 @@
     "id": "Adca1348a16a1",
     "title": "Public perceptions on reusing treated wastewater in agricultural irrigation: A systematic review",
     "url": "https://doi.org/10.1016/j.ssaho.2026.103392",
-    "journal": "Social Sciences &amp; Humanities Open",
+    "journal": "Social Sciences & Humanities Open",
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Nasser Mansour",
+      "Hiba Naccache",
+      "Manar Yaseen",
+      "Sophia Ghanimeh",
+      "Helmi Hamdi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.ssaho.2026.103392",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1959,21 +3299,22 @@
     "year": 2026,
     "publishedDate": "2026-12-11",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "灌溉与地下水",
-    "journalPriority": false,
-    "id": "A477742329c97",
-    "title": "Improved Methodology for Calculating Irrigation Water Use Efficiency Based on Water Asset Accounting",
-    "url": "https://doi.org/10.3390/w18243210",
-    "journal": "Water",
-    "year": 2026,
-    "publishedDate": "2026-12-20",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Zhenlong Xiao",
+      "Guoqiang Qin",
+      "Kai Yuan",
+      "Qiang Guo",
+      "Runbo Wang",
+      "Shanshan Liu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1080/27678490.2026.2765041",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1985,8 +3326,23 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Johnbosco C. Egbueri",
+      "Sani I. Abba",
+      "Abdullahi G. Usman",
+      "Johnson C. Agbasi",
+      "Samirah Saad AlSaleh",
+      "Mohd Yawar Ali Khan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1061/jidedh.ireng-10832",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -1998,8 +3354,24 @@
     "year": 2026,
     "publishedDate": "2026-11-16",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Juan C. Neri",
+      "José Jesús Tejada-Alvarado",
+      "Eyner Huaman",
+      "Amilcar Valle-Lopez",
+      "Luis Alberto Huaman-Reyna",
+      "Manuel Oliva-Cruz"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s44447-026-00201-4",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2011,8 +3383,19 @@
     "year": 2026,
     "publishedDate": "2026-11-21",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Antonio R. Hurtado",
+      "Julio Berbel"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/su182311856",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2024,8 +3407,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Lallébila Tampo",
+      "Goumpoukini Boguido",
+      "Kossitse Venyo Akpataku",
+      "Seyf-Laye Alfa-Sika Mande"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.envc.2026.101698",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2037,8 +3433,18 @@
     "year": 2026,
     "publishedDate": "2026-12-03",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Drielly Souza Rodrigues",
+      "José Eloi Guimarães Campos"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.24425/jwld.2026.7880",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2046,12 +3452,23 @@
     "id": "A1e362904e45a",
     "title": "Salinity correspondence between treated wastewater and groundwater in the Gaza strip: implications for irrigation reuse",
     "url": "https://doi.org/10.2166/wpt.2026.573",
-    "journal": "Water Practice &amp; Technology",
+    "journal": "Water Practice & Technology",
     "year": 2026,
     "publishedDate": "2026-12-03",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Kamal Shikh Eleid",
+      "Mohammad R. Al Agha",
+      "Khalid F. Ubeid"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.2166/wpt.2026.573",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2063,8 +3480,19 @@
     "year": 2026,
     "publishedDate": "2026-11-14",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "OrevaOghene Aliku",
+      "Suarau Odutola Oshunsanya",
+      "EmilOlorun Ambrose Aiyelari"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s00271-026-01203-4",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2076,8 +3504,25 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Ahmed Mahmoud Ahmed Oubeid",
+      "Ismail Hilal",
+      "Mohamed Sadiki",
+      "Ali El Mansour",
+      "Morad Chahid",
+      "Mohamed Qurtobi",
+      "Abdellahi Mohamedou Idriss",
+      "Mourad Aqnouy",
+      "Aminetou Kebd"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.sciaf.2026.e03756",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2089,8 +3534,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Mekhled M. Alenazi",
+      "Abdullah A. Alsadon",
+      "Yaser H. Dewir",
+      "Ibrahim M. Alhelal",
+      "Abdullah A. Ibrahim",
+      "Wadei A. Al-Selwey",
+      "Abdulhakim A. Aldubai"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/horticulturae12121518",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2102,8 +3563,18 @@
     "year": 2026,
     "publishedDate": "2026-12-17",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Badr El Atifi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.66499/2665-7112.1821",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2115,8 +3586,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Zhicheng Zhong",
+      "Haomiao Cheng",
+      "Yun Ge",
+      "Xuecheng Jiang",
+      "Dongsheng Liu",
+      "Zhen Qin",
+      "Jilin Cheng"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.jclepro.2026.150023",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2128,8 +3615,17 @@
     "year": 2026,
     "publishedDate": "2026-11-09",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Konul Allahverdiyeva Konul Allahverdiyeva"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.36962/cesajsc68032026-03",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2141,8 +3637,20 @@
     "year": 2026,
     "publishedDate": "2026-12-09",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Oakley James",
+      "Alexis Vigil",
+      "Lincoln Jacobs",
+      "Kendal Beazer"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.29074/ascls.2026003385",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2154,8 +3662,18 @@
     "year": 2026,
     "publishedDate": "2026-11-23",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Xu Ming"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.53104/j.acad.res.adv.2026.09004",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2167,8 +3685,26 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Kuanyao Zhao",
+      "Qiang Xu",
+      "Wanlin Chen",
+      "Dalei Peng",
+      "Yongsong Li",
+      "Haoche Shui",
+      "Zhaozhao Liu",
+      "Beibei Zhou",
+      "Jiayu Qiu",
+      "Hongxuan Jiang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.catena.2026.110503",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2180,8 +3716,18 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Yunita Nur Azizah",
+      "Muhamad Khoiru Zaki"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1088/1755-1315/1692/1/012035",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2193,8 +3739,29 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "El Habib El Fakir",
+      "Hayat Loukili",
+      "Khalid Zaroual",
+      "Faycel Bendidi",
+      "Ahmed El-Bouzidi",
+      "Abdelkader Anouzla",
+      "Dounia Beqqour",
+      "Brahim Achiou",
+      "Saad Alami Younssi",
+      "Ali Moussadik",
+      "Abdellah Sellam",
+      "Younes Abrouki",
+      "Abdelkader Zarrouk"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nxsust.2026.100520",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2206,8 +3773,25 @@
     "year": 2026,
     "publishedDate": "2026-12-07",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Hatim Sanad",
+      "Rachid Moussadek",
+      "Houria Dakak",
+      "Latifa Mouhir",
+      "Majda Oueld Lhaj",
+      "Lhou Beniken",
+      "Souad El Hajjaji",
+      "Abdelmjid Zouahri"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3389/fsufs.2026.2015910",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2219,8 +3803,21 @@
     "year": 2026,
     "publishedDate": "2026-11-26",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Said Mohamed Ali",
+      "Alhasan Mohammed Azouz",
+      "Hamdy El-Ghetany"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.21608/auej.2026.516368.2194",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2232,21 +3829,25 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "灌溉与地下水",
-    "journalPriority": false,
-    "id": "A4405ac47fbc5",
-    "title": "Coordinated Water Allocation for Rural Domestic Use and Irrigation: A Review",
-    "url": "https://doi.org/10.3390/su182312084",
-    "journal": "Sustainability",
-    "year": 2026,
-    "publishedDate": "2026-11-26",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Futian Ren",
+      "Guang Yang",
+      "Hao Tian",
+      "Muhammad Arsalan Farid",
+      "Yi Li",
+      "Xinlin He",
+      "Yongli Gao",
+      "Fadong Li",
+      "Lianqing Xue"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.catena.2026.110647",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "batch": "灌溉与地下水",
@@ -2258,8 +3859,23 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Golden Odey",
+      "Gunho Cho",
+      "Mohammed Benaafi",
+      "Muhammad Zeeshan Ali",
+      "Mahfuzur Rahman"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s41748-026-01342-w",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "能源与农业",
@@ -2271,8 +3887,12 @@
     "year": 2026,
     "publishedDate": "2026-12-16",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "登记未列作者",
+    "reviewQueue": "常规核验",
+    "authors": [],
+    "metadataSource": "https://api.crossref.org/works/10.62460/tbps/2026.027",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "登记未列作者"
   },
   {
     "batch": "能源与农业",
@@ -2284,8 +3904,18 @@
     "year": 2026,
     "publishedDate": "2026-11-16",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Nadya Velinova-Sokolova"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.61308/hues3091",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "能源与农业",
@@ -2297,8 +3927,24 @@
     "year": 2026,
     "publishedDate": "2026-12-09",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Vijayasaro V.",
+      "Jayakumar D.",
+      "Sriananda Ganesh T.",
+      "Venkatesh P.M.",
+      "Niveatha Saro V.",
+      "Balamanikandan A."
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.46488/nept.2026.v25is1.bs106",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "能源与农业",
@@ -2310,8 +3956,20 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Singaravel Vijayapoopathi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.rineng.2026.114351",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "能源与农业",
@@ -2323,8 +3981,24 @@
     "year": 2026,
     "publishedDate": "2026-12-12",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Masoud Ghanbari Ghanbari Kashani",
+      "Gabriel Coelho Rodrigues Alvares",
+      "Abdullah G. Alharbi",
+      "Paulo Sérgio Barbosa dos Santos",
+      "Meisam Mahdavi",
+      "Leandro Oliveira Salviano"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/app162412344",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "能源与农业",
@@ -2336,8 +4010,21 @@
     "year": 2026,
     "publishedDate": "2026-12-22",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Rohit",
+      "Puneet Garg",
+      "Anjana Bhardwaj",
+      "Nandini Babbar"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41598-026-78684-y",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "能源与农业",
@@ -2349,8 +4036,18 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Sarah Lazem"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.54174/erdj8p97",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型"
+    ]
   },
   {
     "batch": "能源与农业",
@@ -2362,8 +4059,12 @@
     "year": 2026,
     "publishedDate": "2026-11-18",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "登记未列作者",
+    "reviewQueue": "常规核验",
+    "authors": [],
+    "metadataSource": "https://api.crossref.org/works/10.59765/mae63e",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "登记未列作者"
   },
   {
     "batch": "能源与农业",
@@ -2375,8 +4076,12 @@
     "year": 2026,
     "publishedDate": "2026-12-05",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "登记未列作者",
+    "reviewQueue": "常规核验",
+    "authors": [],
+    "metadataSource": "https://api.crossref.org/works/10.64643/ijirt211667",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "登记未列作者"
   },
   {
     "batch": "能源与农业",
@@ -2388,8 +4093,23 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Ma Jie",
+      "Mubarak Aliyu Danmaraya",
+      "Abubakar Hamid Danlami",
+      "Aminu Hassan Jakada",
+      "Ismail Aliyu Danmaraya"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.esd.2026.102108",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "能源与农业",
@@ -2401,8 +4121,20 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Piyush Gandhi",
+      "Nick Hagerty",
+      "Ariel Zucker"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.enpol.2026.115584",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型"
+    ]
   },
   {
     "batch": "能源与农业",
@@ -2414,21 +4146,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "足迹与贸易",
-    "journalPriority": false,
-    "id": "A39d4c511e10a",
-    "title": "Virtual Water and Water Footprint: Limits of Volumetric Metrics in International Trade Água virtual e pegada hídrica: Limites das métricas volumétricas no comércio internacional",
-    "url": "https://doi.org/10.24023/futurejournal/2175-5825/2026.v18i2.2031",
-    "journal": "Future Studies Research Journal: Trends and Strategies",
-    "year": 2026,
-    "publishedDate": "2026-12-05",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Ikram Beraoud",
+      "Mhamdi Hicham",
+      "Abdelkarim El Khantach",
+      "Reda Yaagoubi",
+      "Hakim Bennani",
+      "Jmili Mohammed",
+      "Guissi Khalid"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.rineng.2026.112306",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "足迹与贸易",
@@ -2440,8 +4175,18 @@
     "year": 2026,
     "publishedDate": "2026-11-28",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Hakan Pekey"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s00267-026-02668-x",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "贸易与供应链"
+    ]
   },
   {
     "batch": "足迹与贸易",
@@ -2453,8 +4198,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Sun Hui",
+      "Mo Shuhong",
+      "Deng Mingjiang",
+      "Li Peng",
+      "Li Xudong",
+      "Gai Yingying",
+      "Miao Jingbo"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.ecolind.2026.115864",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "贸易与供应链"
+    ]
   },
   {
     "batch": "足迹与贸易",
@@ -2462,12 +4223,23 @@
     "id": "A92d02139a9f4",
     "title": "Global virtual water trade reconfiguration and crop pattern optimization: an integrated approach for sustainable agricultural blue water use",
     "url": "https://doi.org/10.1016/j.ecohyd.2026.100808",
-    "journal": "Ecohydrology &amp; Hydrobiology",
+    "journal": "Ecohydrology & Hydrobiology",
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Muhammed Sungur Demir"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.ecohyd.2026.100808",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "贸易与供应链"
+    ]
   },
   {
     "batch": "足迹与贸易",
@@ -2479,8 +4251,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Iman Hajirad",
+      "Mani Jabbari",
+      "Mitra Jabbari"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.jxh.2026.100027",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "足迹与贸易",
@@ -2492,21 +4277,39 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "足迹与贸易",
-    "journalPriority": false,
-    "id": "Aea7141df7d08",
-    "title": "Grey water footprint in agriculture: A review of concepts, methods and applications",
-    "url": "https://doi.org/10.35208/ertjournal.355",
-    "journal": "Environmental Research and Technology",
-    "year": 2026,
-    "publishedDate": "2026-12-09",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Rakesh Kumar",
+      "Arti Kumari",
+      "Bhagwati Prasad Bhatt",
+      "Janki Sharan Mishra",
+      "Shishpal Poonia",
+      "Chaitanya Prasad Nath",
+      "Mausam Verma",
+      "Pawan Jeet",
+      "Sanjeev Kumar",
+      "Ashutosh Upadhyaya",
+      "Jaipal Singh Choudhary",
+      "Surajit Mondal",
+      "Saurabh Kumar",
+      "Kirti Saurabh",
+      "Ved Prakash",
+      "Anup Das",
+      "Virender Kumar",
+      "Amitesh Kumar Singh",
+      "Ram Kanwar Malik",
+      "Andrew McDonald"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100857",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "贸易与供应链",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "足迹与贸易",
@@ -2518,8 +4321,22 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "María Castrillo",
+      "Jaime Iglesias Blanco",
+      "Judith Sáinz-Pardo Díaz",
+      "Álvaro López García"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.suscom.2026.101473",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "足迹与贸易",
@@ -2531,8 +4348,24 @@
     "year": 2026,
     "publishedDate": "2026-11-11",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Mohit Shokta",
+      "Prabukumar Gnanasekaran",
+      "Senthivelu Muniyandi",
+      "Kannan Pandian",
+      "Babu Rajendra Prasad V",
+      "Sougat Satapathy"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1080/00103624.2026.2760347",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "足迹与贸易",
@@ -2544,8 +4377,25 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Junfan An",
+      "Yuechao Chao",
+      "Shifeng Hu",
+      "Da Lou",
+      "Jianjuan Yuan",
+      "Xuejing Zheng",
+      "Zhihua Zhou"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.energy.2026.143205",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "足迹与贸易",
@@ -2557,47 +4407,23 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "政策评估",
-    "journalPriority": false,
-    "id": "A686ba51f372a",
-    "title": "The Impacts of Climate Policy Uncertainty on China’s Agricultural Sector",
-    "url": "https://doi.org/10.3390/su182312090",
-    "journal": "Sustainability",
-    "year": 2026,
-    "publishedDate": "2026-11-27",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "政策评估",
-    "journalPriority": false,
-    "id": "Ac62b53c32ee0",
-    "title": "Agricultural water dependence, agricultural transformation, and climate-resilient food systems: econometric and machine learning evidence from Sub-Saharan Africa",
-    "url": "https://doi.org/10.3389/fsufs.2026.1947606",
-    "journal": "Frontiers in Sustainable Food Systems",
-    "year": 2026,
-    "publishedDate": "2026-12-15",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "政策评估",
-    "journalPriority": false,
-    "id": "A0d7adfb6ad2a",
-    "title": "Integrated circular agricultural water management: Linking tank revitalisation, drainage water recycling and resource recovery for climate resilience",
-    "url": "https://doi.org/10.14719/pst.17192",
-    "journal": "Plant Science Today",
-    "year": 2026,
-    "publishedDate": "2026-12-15",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Ahmed Elmahdy",
+      "Saad Ismaeil",
+      "Yehia Nasr",
+      "Mohamed Dardiry",
+      "Mahmoud Bakr"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.21608/agro.2026.482868.2120",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "政策评估",
@@ -2609,8 +4435,26 @@
     "year": 2026,
     "publishedDate": "2026-12-17",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Gunawan Prayitno",
+      "Eddi Basuki Kurniawan",
+      "Surjono",
+      "Rahmawati",
+      "Fajar Fadhilatun Nisak",
+      "Rahma Indah Permata Nurlan",
+      "Achmad Tjachja Nugraha",
+      "Enock Siankwilimba",
+      "Cristopher L. Atkinson"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.36956/rwae.v7i4.105792",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "模型与优化",
@@ -2622,8 +4466,26 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Wei Wu",
+      "Rongqin Zhao",
+      "Wenkai Liu",
+      "Hanbing Li",
+      "Liangang Xiao",
+      "Zhixiang Xie",
+      "Ruifang Ma",
+      "Xucan Sun"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.energy.2026.143070",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "模型与优化",
@@ -2635,8 +4497,20 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Mohammad Karami Morasa",
+      "Mohammad Hassan Shahverdian",
+      "Hoseyn Sayyaadi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.rineng.2026.113243",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2648,8 +4522,29 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Md.Abu Shahen",
+      "Md.Fakrul Islam",
+      "Md.Al Amin",
+      "Azmira Arefin",
+      "Tanushree Barman",
+      "Rifa Tamanna",
+      "Mst.Swapna Khatun",
+      "Most.Nahida Afrin",
+      "Shumsun Nahar",
+      "Md.Imran Ali",
+      "Mostafizur Rahman",
+      "Md Mukhtar Hossain"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.envc.2026.101686",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2661,8 +4556,24 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Liudmyla Yashchenko",
+      "Carl-Philipp Federolf",
+      "Andrii Melnyk",
+      "Antonia Panfilova",
+      "Mariia Kraina",
+      "Dmytro Koshkin",
+      "Oksana Kurach"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/agronomy16232431",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2674,8 +4585,18 @@
     "year": 2026,
     "publishedDate": "2026-12-02",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Endalew Assefa Abera"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s43621-026-05373-1",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2687,8 +4608,19 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Lesedi Molefe Maesela",
+      "Grany Mmatsatsi Senyolo"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.sciaf.2026.e03660",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2700,8 +4632,22 @@
     "year": 2026,
     "publishedDate": "2026-12-09",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Adama Fakoro Doumbia",
+      "Oscar Ngesa",
+      "Elfatih Abdel-Rahman",
+      "Susan Mwelu",
+      "Bonoukpoè Mawuko Sokame"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.28919/cmbn/10301",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2713,8 +4659,21 @@
     "year": 2026,
     "publishedDate": "2026-11-26",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Hayrettin Kuşçu",
+      "Ali Kaan Yetik",
+      "Bilge Arslan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s41742-026-01304-0",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2726,8 +4685,27 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Tanishk Thapa",
+      "Sujan Shrestha",
+      "Sujal Soti",
+      "Sujal Parajuli",
+      "Sujan Bhatta",
+      "Vivek Gautam",
+      "Govinda Prasad Poudel",
+      "Rajendra Bahadur Chhetri",
+      "Nirajan Devkota"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.htopen.2026.100094",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2739,8 +4717,24 @@
     "year": 2026,
     "publishedDate": "2026-12-10",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Ludmilla Ferreira Justino",
+      "David Henriques da Matta",
+      "Marcos Vinício Cesario dos Santos",
+      "Luís Fernando Stone",
+      "Daniel de Castro Victoria",
+      "Santiago Vianna Cuadra",
+      "Alexandre Bryan Heinemann"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s00704-026-06794-8",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2752,8 +4746,23 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Sara Al-Naabi",
+      "Meshal Abdullah",
+      "Rabi Mohtar",
+      "Yassine Gharabi",
+      "Midhun Mohan",
+      "Waad Ali"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2026.100866",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2765,8 +4774,20 @@
     "year": 2026,
     "publishedDate": "2026-11-16",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "S. Kumudini",
+      "G. W. Y. Priyadarshani",
+      "A. S. Kumara"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.4038/jepsl.v15i1.7935",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2774,12 +4795,23 @@
     "id": "Ab485286d2087",
     "title": "CMIP6-Based Assessment of climate projection variability and future crop yield: a case study of sub basin of Godavari, India",
     "url": "https://doi.org/10.2166/wpt.2026.563",
-    "journal": "Water Practice &amp; Technology",
+    "journal": "Water Practice & Technology",
     "year": 2026,
     "publishedDate": "2026-11-30",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Pavan Dhone",
+      "Ishtiyaq Ahmad"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.2166/wpt.2026.563",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2791,8 +4823,21 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Yared Tesfaye",
+      "Nigussie Dechassa",
+      "Yibekal Alemayehu",
+      "Dereje Ademe Birhan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.envc.2026.101701",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2804,8 +4849,18 @@
     "year": 2026,
     "publishedDate": "2026-11-24",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Omar A. Alkhateeb"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/su182311945",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2817,8 +4872,20 @@
     "year": 2026,
     "publishedDate": "2026-11-17",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Inna Wolfson",
+      "Bakhrom Mirkasimov",
+      "Ziyodullo Parpiev"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.16997/sr.935",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2830,8 +4897,19 @@
     "year": 2026,
     "publishedDate": "2026-11-19",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Adamu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.68500/bh.v1i2.17",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2843,21 +4921,20 @@
     "year": 2026,
     "publishedDate": "2026-11-21",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "batch": "气候与产量",
-    "journalPriority": false,
-    "id": "Ad46c00bc1bb9",
-    "title": "Crop-Season-Matched Climate Risks to Wheat and Maize Production in Henan Province, China: Evidence from a 29-Year Two-Way Fixed-Effects Panel",
-    "url": "https://doi.org/10.3390/atmos17111110",
-    "journal": "Atmosphere",
-    "year": 2026,
-    "publishedDate": "2026-11-11",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Joyce Kamene Ndewa",
+      "John M. Muchiri",
+      "Festus Murithi Meme"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.37284/eajab.9.3.6359",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2869,8 +4946,22 @@
     "year": 2026,
     "publishedDate": "2026-11-09",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Purnama Wirawan",
+      "Ridwan Ridwan",
+      "Maruli Tua",
+      "Juliarni Juliarni",
+      "Mahmud Muzaki"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.47709/joa.v5i03.9880",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2882,8 +4973,19 @@
     "year": 2026,
     "publishedDate": "2026-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Trinh Thi Viet Ha",
+      "Hongliang Lu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.cliser.2026.100728",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2891,12 +4993,24 @@
     "id": "A7bc757ccbb4e",
     "title": "Small scale irrigation and climate adaptation strategies in Ethiopia",
     "url": "https://doi.org/10.1186/s40066-026-00658-0",
-    "journal": "Agriculture &amp; Food Security",
+    "journal": "Agriculture & Food Security",
     "year": 2026,
     "publishedDate": "2026-12-07",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Terefe Megersa",
+      "Teferi Tolera",
+      "Reta Hailu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1186/s40066-026-00658-0",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "气候与产量",
@@ -2908,8 +5022,19 @@
     "year": 2026,
     "publishedDate": "2026-11-15",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Şaha Akıl",
+      "Sabri Akın"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.47115/bsagriculture.2012167",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -2917,12 +5042,23 @@
     "id": "A91efbe4104ed",
     "title": "A typology of water-energy-food nexus research",
     "url": "https://doi.org/10.1016/j.envsci.2025.104131",
-    "journal": "Environmental Science &amp; Policy",
+    "journal": "Environmental Science & Policy",
     "year": 2025,
     "publishedDate": "2025-09-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "J. Leah Jones-Crank"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.envsci.2025.104131",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -2934,21 +5070,24 @@
     "year": 2025,
     "publishedDate": "2025-02-24",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A8d8a77844efd",
-    "title": "Building Climate-Resilient Food Systems Through the Water–Energy–Food–Environment Nexus",
-    "url": "https://doi.org/10.3390/environments12050167",
-    "journal": "Environments",
-    "year": 2025,
-    "publishedDate": "2025-05-19",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Daohan Huang",
+      "Yulong Li",
+      "Han Su",
+      "Guijun Li",
+      "Jie Zhuang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s42524-025-5006-1",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -2960,8 +5099,25 @@
     "year": 2025,
     "publishedDate": "2025-07-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Lina Zhang",
+      "Haolin Yang",
+      "Yixin Chen",
+      "Yung-ho Chiu",
+      "Qinghua Pang",
+      "Chenyu Sun",
+      "Zhen Shi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.foodpol.2025.102902",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -2973,8 +5129,21 @@
     "year": 2025,
     "publishedDate": "2025-04-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Wei Li",
+      "Philip J. Ward",
+      "Lia van Wesenbeeck"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.rser.2024.115280",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -2986,8 +5155,22 @@
     "year": 2025,
     "publishedDate": "2025-02-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Luxon Nhamo",
+      "Sylvester Mpandeli",
+      "Stanley Liphadzi",
+      "Tafadzwanashe Mabhaudhi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.isci.2025.111902",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -2999,8 +5182,18 @@
     "year": 2025,
     "publishedDate": "2025-01-23",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "更正通知或关联的原文需比对",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Sumaiya Tabassum",
+      "Jenny M. Dauer",
+      "Hannah H. Scherer",
+      "Nicole D. Sintov",
+      "Hui-Hui Wang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s13412-024-01000-5",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "更正通知或关联的原文需比对"
   },
   {
     "batch": "历年回溯",
@@ -3012,8 +5205,18 @@
     "year": 2025,
     "publishedDate": "2025-07-15",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "更正通知或关联的原文需比对",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Sumaiya Tabassum",
+      "Jenny M. Dauer",
+      "Hannah H. Scherer",
+      "Nicole D. Sintov",
+      "Hui-Hui Wang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s13412-025-01040-5",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "更正通知或关联的原文需比对"
   },
   {
     "batch": "历年回溯",
@@ -3021,12 +5224,25 @@
     "id": "A1c1ba1f153de",
     "title": "Addressing gaps in integrative water-energy-food-forest (WEFF) nexus governance",
     "url": "https://doi.org/10.1016/j.envsci.2025.104195",
-    "journal": "Environmental Science &amp; Policy",
+    "journal": "Environmental Science & Policy",
     "year": 2025,
     "publishedDate": "2025-10-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "HM Tuihedur Rahman",
+      "David Natcher"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.envsci.2025.104195",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3038,8 +5254,20 @@
     "year": 2025,
     "publishedDate": "2025-11-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Adrija Roy",
+      "Hamid Moradkhani"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.hydroa.2025.100205",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3051,8 +5279,22 @@
     "year": 2025,
     "publishedDate": "2025-01-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Yaxin Shi",
+      "Yao Wang",
+      "Suning Liu",
+      "Haiyun Shi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.59717/j.xinn-geo.2025.100172",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3064,21 +5306,22 @@
     "year": 2025,
     "publishedDate": "2025-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A6b909b8bbf39",
-    "title": "A food‐energy‐water nexus lens on urban food ecosystem: Benefits, barriers, and solutions",
-    "url": "https://doi.org/10.1002/uar2.70031",
-    "journal": "Urban Agriculture &amp; Regional Food Systems",
-    "year": 2025,
-    "publishedDate": "2025-11-26",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Arman Koohizadeh Dehkordi",
+      "Esmaeil Mahboubi-Moghaddam",
+      "Masoumehsadat Seyedyazdi",
+      "Mohammad Hassan Khooban"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2025.100588",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3090,8 +5333,23 @@
     "year": 2025,
     "publishedDate": "2025-01-14",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Mohammed Elhabnouny",
+      "Salma Ouadrhiri",
+      "Youssef Menchafou",
+      "Driss Zejli",
+      "Aouatif Saad"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1051/e3sconf/202560201004",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3103,21 +5361,22 @@
     "year": 2025,
     "publishedDate": "2025-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A6fa71a3f4660",
-    "title": "Water–energy–food–ecosystem nexus: how to frame and how to govern",
-    "url": "https://doi.org/10.1007/s11625-025-01691-x",
-    "journal": "Sustainability Science",
-    "year": 2025,
-    "publishedDate": "2025-05-28",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Marcill van den Berg",
+      "Bennie Grové",
+      "Nicolette Matthews",
+      "Johan Barnard"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2025.100559",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3129,8 +5388,25 @@
     "year": 2025,
     "publishedDate": "2025-07-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Qiuling Yuan",
+      "Fanxin Meng",
+      "Yingxuan Liu",
+      "Jose A. Puppim de Oliveira",
+      "Lixiao Zhang",
+      "Wenting Cai",
+      "Zhifeng Yang"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.eng.2025.01.021",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3138,25 +5414,25 @@
     "id": "A23add770aeea",
     "title": "Overcoming modeling and computational complexity challenges in food–energy–water nexus optimization",
     "url": "https://doi.org/10.1016/j.compchemeng.2024.108902",
-    "journal": "Computers &amp; Chemical Engineering",
+    "journal": "Computers & Chemical Engineering",
     "year": 2025,
     "publishedDate": "2025-01-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "Af08f15aa91c8",
-    "title": "Significance of the Water-Energy-Food Nexus on the Watershed Health Status",
-    "url": "https://doi.org/10.1007/s11269-024-04064-8",
-    "journal": "Water Resources Management",
-    "year": 2025,
-    "publishedDate": "2025-01-07",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Marcello Di Martino",
+      "Patrick Linke",
+      "Efstratios N. Pistikopoulos"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.compchemeng.2024.108902",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3168,8 +5444,21 @@
     "year": 2025,
     "publishedDate": "2025-03-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Meixi Pan",
+      "Zishu Tang",
+      "Guishen Zhao"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.agsy.2024.104247",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3181,8 +5470,25 @@
     "year": 2025,
     "publishedDate": "2025-11-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Lyu Wenhui",
+      "Wing-Keung Wong",
+      "Siao-Yun Wei",
+      "Zilola Shamansurova",
+      "Gadah Albasher",
+      "Akbar mansor"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.esr.2025.101961",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3194,8 +5500,22 @@
     "year": 2025,
     "publishedDate": "2025-10-14",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Seok Hyeong Bu",
+      "Yunseop Jeong",
+      "Hanhee Cho",
+      "Chiyoung Park"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/smll.202507801",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3207,8 +5527,21 @@
     "year": 2025,
     "publishedDate": "2025-10-10",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Sailaja V. Elchuri",
+      "Majeti Narasimha Vara Prasad"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.2478/eces-2025-0015",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3220,8 +5553,26 @@
     "year": 2025,
     "publishedDate": "2025-09-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Muhammad Kashif",
+      "Amrit Kumar Thakur",
+      "TM Abir Ahsan",
+      "M Saif Islam",
+      "Mohammad Ismail Hossain",
+      "Wayesh Qarony",
+      "Michael Salvador",
+      "Md Shamim Ahamed"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2025.100469",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3233,47 +5584,22 @@
     "year": 2025,
     "publishedDate": "2025-02-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "Ab7b8956bb6fc",
-    "title": "Transforming Agricultural Water Management Through the Water–Energy–Food Nexus: Trends, Opportunities, Barriers and Solutions",
-    "url": "https://doi.org/10.1002/ird.70032",
-    "journal": "Irrigation and Drainage",
-    "year": 2025,
-    "publishedDate": "2025-09-19",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A2753f91e6ab5",
-    "title": "Sustainable Water Optimization Tool (SUWO): An Optimization Framework for the Water–Energy–Food–Ecosystem Nexus",
-    "url": "https://doi.org/10.3390/w17091280",
-    "journal": "Water",
-    "year": 2025,
-    "publishedDate": "2025-04-25",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A4fd4d4ff7954",
-    "title": "A Policy Framework to Mainstream the Water–Food–Energy–Environment Nexus Into Water Resources Management",
-    "url": "https://doi.org/10.1002/wwp2.12251",
-    "journal": "World Water Policy",
-    "year": 2025,
-    "publishedDate": "2025-01-16",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Fatemeh Bayat",
+      "Abbas Roozbahani",
+      "Seied Mehdy Hashemy Shahdany"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.compag.2024.109659",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3285,21 +5611,20 @@
     "year": 2025,
     "publishedDate": "2025-12-09",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A6f0b60170ee4",
-    "title": "Water–Energy–Land–Food Nexus to Assess the Environmental Impacts from Coal Mining",
-    "url": "https://doi.org/10.3390/land14071360",
-    "journal": "Land",
-    "year": 2025,
-    "publishedDate": "2025-06-26",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Marisa Gobeia",
+      "Marcelino de Souza Souza"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.51359/2238-8052.2025.266007",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3311,8 +5636,23 @@
     "year": 2025,
     "publishedDate": "2025-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Elham Sedighi",
+      "Hanifreza Golzar",
+      "Brian D. Fath",
+      "Ali Kharrazi",
+      "Elena Rovenskaya"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2025.100510",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3324,8 +5664,50 @@
     "year": 2025,
     "publishedDate": "2025-02-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "更正通知或关联的原文需比对",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Enrico Lucca",
+      "Dimitris Kofinas",
+      "Tamara Avellán",
+      "Janina Kleemann",
+      "Caro E. Mooren",
+      "Malgorzata Blicharska",
+      "Claudia Teutschbein",
+      "Anna Sperotto",
+      "Janez Sušnik",
+      "Sarah Milliken",
+      "Marianela Fader",
+      "Dejana Đorđević",
+      "Tina Dašić",
+      "Violeta Vasilić",
+      "Bamgboye Taiwo",
+      "Aziza Baubekova",
+      "Rocío Pineda-Martos",
+      "Alexandra Spyropoulou",
+      "Gösta F.M. Baganz",
+      "Jerome el Jeitany",
+      "Hasan Volkan Oral",
+      "Mohammad Merheb",
+      "Giulio Castelli",
+      "Alessandro Pagano",
+      "Beatrice Sambo",
+      "Monika Suškevičs",
+      "Mona Arnold",
+      "Tamara Rađenović",
+      "Alexander Psomas",
+      "Sara Masia",
+      "Isabelle La Jeunesse",
+      "Henry Amorocho-Daza",
+      "Sherin S Das",
+      "Elena Bresci",
+      "Stefania Munaretto",
+      "Floor Brouwer",
+      "Chrysi Laspidou"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.scitotenv.2025.178600",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "更正通知或关联的原文需比对"
   },
   {
     "batch": "历年回溯",
@@ -3337,21 +5719,26 @@
     "year": 2025,
     "publishedDate": "2025-06-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A58435e50c803",
-    "title": "Explainable AI-Driven Integration of Water–Energy–Food Nexus into Supply–Demand Networks",
-    "url": "https://doi.org/10.3390/land14091920",
-    "journal": "Land",
-    "year": 2025,
-    "publishedDate": "2025-09-20",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Evi Siti Sofiyah",
+      "Imelda Masni Juniaty Sianipar",
+      "Ari Rahman",
+      "Naila Putri Caesarina",
+      "Sapta Suhardono",
+      "I Wayan Koko Suryawan",
+      "Chun-Hung Lee"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.wds.2025.100220",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3359,38 +5746,26 @@
     "id": "A922847a48332",
     "title": "Environmental Governance, Urban Sustainability, and Adaptation Strategies: The Nexus of Food—Water—Energy",
     "url": "https://doi.org/10.1002/ldr.70344",
-    "journal": "Land Degradation &amp; Development",
+    "journal": "Land Degradation & Development",
     "year": 2025,
     "publishedDate": "2025-12-30",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A66dcfaa247d2",
-    "title": "Sustainable hydroponic production using solar energy and treated greywater within the water-energy-food-environment nexus",
-    "url": "https://doi.org/10.1038/s41598-025-16030-4",
-    "journal": "Scientific Reports",
-    "year": 2025,
-    "publishedDate": "2025-08-25",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A2f3de009e08b",
-    "title": "Evaluating Sustainability of Water–Energy–Food–Ecosystems Nexus in Water-Scarce Regions via Coupled Simulation Model",
-    "url": "https://doi.org/10.3390/agriculture15121271",
-    "journal": "Agriculture",
-    "year": 2025,
-    "publishedDate": "2025-06-12",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "更正通知或关联的原文需比对",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Imaneh Goli",
+      "Hiva Khalili Marandi",
+      "Farhad Lashgarara",
+      "Zita Kriaučiūnienė",
+      "Ahsen Işık Özgüven",
+      "Rando Värnik",
+      "Christine Fürst",
+      "Petr Sklenicka",
+      "Hossein Azadi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1002/ldr.70344",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "更正通知或关联的原文需比对"
   },
   {
     "batch": "历年回溯",
@@ -3402,8 +5777,22 @@
     "year": 2025,
     "publishedDate": "2025-03-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Nairomi Eriksson",
+      "Tamara Avellán",
+      "Claudia Teutschbein",
+      "Malgorzata Blicharska"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.scitotenv.2025.178775",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3415,8 +5804,21 @@
     "year": 2025,
     "publishedDate": "2025-02-05",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Cody Googin",
+      "Haihui Pu",
+      "Junhong Chen"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1080/19498241.2025.2454188",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3428,34 +5830,21 @@
     "year": 2025,
     "publishedDate": "2025-05-13",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A48eb960e18c7",
-    "title": "A bibliometric analysis of water-energy-food nexus approach to wastewater treatment and reuse",
-    "url": "https://doi.org/10.1007/s43832-025-00310-1",
-    "journal": "Discover Water",
-    "year": 2025,
-    "publishedDate": "2025-11-23",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "Abac0d589ce0a",
-    "title": "Synergistic Regulation of Water–Land–Energy–Food–Carbon Nexus in Large Agricultural Irrigation Areas",
-    "url": "https://doi.org/10.3390/agronomy15122776",
-    "journal": "Agronomy",
-    "year": 2025,
-    "publishedDate": "2025-11-30",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Ei Ngwe Zin Mai",
+      "Norikazu Inoue",
+      "Yoshihiro Uenishi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/su17104428",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3467,8 +5856,21 @@
     "year": 2025,
     "publishedDate": "2025-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Li Guanghui",
+      "Zhang Pengyan",
+      "Song Yongpeng"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.sftr.2025.101276",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3480,8 +5882,24 @@
     "year": 2025,
     "publishedDate": "2025-10-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Xiaoshan Cheng",
+      "Weijing Ma",
+      "Jingjing Yang",
+      "Qiyu Yang",
+      "Yuheng Yue",
+      "Meena Kumari Kolli"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.esd.2025.101782",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3493,8 +5911,23 @@
     "year": 2025,
     "publishedDate": "2025-11-30",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Svetlana Gutman",
+      "Maya Egorova",
+      "Andrey Zatrsev",
+      "Dmitriy Rodionov",
+      "Mukesh Kumar Barua"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3390/su172310739",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3506,8 +5939,20 @@
     "year": 2025,
     "publishedDate": "2025-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Livia Bizikova"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.indic.2025.100970",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "政策与分配效应"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3519,21 +5964,26 @@
     "year": 2025,
     "publishedDate": "2025-10-23",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A870d338a4329",
-    "title": "Drivers of the water–energy–food nexus in Cameroon and implications for sustainable development",
-    "url": "https://doi.org/10.1007/s43621-025-01671-2",
-    "journal": "Discover Sustainability",
-    "year": 2025,
-    "publishedDate": "2025-08-26",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Selamawite Kassaw",
+      "Mengistie Mossie",
+      "Belachew Getnet",
+      "Yetwale Alemayehu",
+      "Girmachew Siraw",
+      "Bilisuma Hailu",
+      "Solomon Addisu"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s44279-025-00394-2",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3545,21 +5995,24 @@
     "year": 2025,
     "publishedDate": "2025-12-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
-  },
-  {
-    "batch": "历年回溯",
-    "journalPriority": false,
-    "id": "A282207cf052e",
-    "title": "The dynamic model of Iran’s electrical energy supply system based on water-food-energy-climate change nexus",
-    "url": "https://doi.org/10.1108/k-05-2024-1362",
-    "journal": "Kybernetes",
-    "year": 2025,
-    "publishedDate": "2025-01-29",
-    "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Sa’d Shannak",
+      "Raka Jovanovic",
+      "Antonio Sanfilippo",
+      "Sarah Namany",
+      "Abdellah Kafi",
+      "Tareq Al-Ansari"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.nexus.2025.100568",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3571,8 +6024,24 @@
     "year": 2025,
     "publishedDate": "2025-04-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Elizabeth Levario",
+      "Jorge Saldivar",
+      "Irina Cobos-Mercado",
+      "Lilian Torres-Montijo",
+      "Luis H. Alvarez",
+      "Francisco J. Cervantes"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.esd.2025.101688",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "batch": "历年回溯",
@@ -3584,8 +6053,22 @@
     "year": 2025,
     "publishedDate": "2025-04-01",
     "discovered": "2026-12-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Lucy Khofi",
+      "Lenore Manderson",
+      "Memory Reid",
+      "Eileen Moyer"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.jenvman.2025.124938",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "journalPriority": false,
@@ -3596,8 +6079,18 @@
     "year": 2026,
     "publishedDate": "2026-12-20",
     "discovered": "2026-12-20",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Ivailo Simeonov"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.51582/interconf.19-20.12.2026.001",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "贸易与供应链"
+    ]
   },
   {
     "journalPriority": false,
@@ -3608,8 +6101,18 @@
     "year": 2026,
     "publishedDate": "2026-12-19",
     "discovered": "2026-12-20",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Ranita Rope",
+      "Ekaria Ekaria"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.22194/jgias/26.2339",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业"
+    ]
   },
   {
     "journalPriority": false,
@@ -3620,8 +6123,17 @@
     "year": 2026,
     "publishedDate": "2026-12-18",
     "discovered": "2026-12-18",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Luisa Marti"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1108/cr-09-2026-0420",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业"
+    ]
   },
   {
     "journalPriority": false,
@@ -3632,8 +6144,20 @@
     "year": 2026,
     "publishedDate": "2026-12-16",
     "discovered": "2026-12-16",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Aglis Andhita Hatmawan",
+      "Affandi",
+      "Noval Suhendra",
+      "Rollis Juliansyah"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.70716/ecoma.v4i4.903",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业"
+    ]
   },
   {
     "id": "A7c2500a1ab74",
@@ -3643,8 +6167,18 @@
     "year": 2026,
     "discovered": "2026-12-14",
     "journalPriority": true,
-    "status": "出版商记录已发现；待核查方法、结果和数据对应关系",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Yuheng Yang",
+      "Ruiying Zhao"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s41558-026-02819-2",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉"
+    ]
   },
   {
     "journalPriority": false,
@@ -3655,8 +6189,18 @@
     "year": 2026,
     "publishedDate": "2026-12-13",
     "discovered": "2026-12-13",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Marat V. Berdyev"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.33693/2541-8025-2026-22-5-87-91",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "能源转型",
+      "粮食与农业"
+    ]
   },
   {
     "journalPriority": false,
@@ -3667,20 +6211,18 @@
     "year": 2026,
     "publishedDate": "2026-12-11",
     "discovered": "2026-12-11",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "id": "A2b42671d959b",
-    "title": "Global Drought Synchronization Intensifies With Severity and Expands Over Time",
-    "url": "https://doi.org/10.1029/2026EF009015",
-    "journal": "Earth’s Future",
-    "year": 2026,
-    "publishedDate": "2026-12-04",
-    "discovered": "2026-12-10",
-    "journalPriority": true,
-    "status": "出版商记录已发现；留待前沿轮值核查方法、结果及数据",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Yifan chen",
+      "Norkhairul Hafiz Bajuri"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.36956/rwae.v7i4.105735",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业"
+    ]
   },
   {
     "journalPriority": false,
@@ -3691,8 +6233,18 @@
     "year": 2026,
     "publishedDate": "2026-12-09",
     "discovered": "2026-12-09",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Faqin Lin"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1108/caer-10-2026-633",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "贸易与供应链"
+    ]
   },
   {
     "journalPriority": false,
@@ -3703,19 +6255,22 @@
     "year": 2026,
     "publishedDate": "2026-12-09",
     "discovered": "2026-12-09",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "id": "A830045",
-    "title": "A data-driven system dynamics water-food nexus model for assessing the coherence of water scarcity adaptation policies in Iran",
-    "url": "https://doi.org/10.1038/s41598-026-83004-5",
-    "journal": "Scientific Reports",
-    "year": 2026,
-    "publishedDate": "2026-12-07",
-    "discovered": "2026-12-08",
-    "status": "出版商已刊出可引用的接收稿；后续核查模型校准与数据限制，尚未纳入正式核心文献",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Huidrom Dayananda Singh",
+      "Prem Ranjan",
+      "Hijam Jiten Singh",
+      "Sadokpam Gojendro Singh",
+      "Samarendra Hazarika"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1186/s44365-026-00054-6",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "journalPriority": false,
@@ -3726,20 +6281,17 @@
     "year": 2026,
     "publishedDate": "2026-12-08",
     "discovered": "2026-12-08",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "journalPriority": false,
-    "id": "A51ac5ba2d8db",
-    "title": "Institutional frictions as drivers of food loss: a system dynamics simulation of the Sino-Kazakhstan agri-food corridor",
-    "url": "https://doi.org/10.1108/jadee-03-2026-0208",
-    "journal": "Journal of Agribusiness in Developing and Emerging Economies",
-    "year": 2026,
-    "publishedDate": "2026-12-08",
-    "discovered": "2026-12-08",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Alem Shumiye"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1108/jadee-05-2026-0372",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业"
+    ]
   },
   {
     "journalPriority": false,
@@ -3750,44 +6302,42 @@
     "year": 2026,
     "publishedDate": "2026-12-07",
     "discovered": "2026-12-07",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Betty Nasambu Opilo"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1108/dpm-10-2025-0346",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应",
+      "碳排放与环境足迹"
+    ]
   },
   {
     "journalPriority": false,
     "id": "Aaa26ecb40110",
     "title": "Quantifying the Nexus Between Energy Insecurity, Poverty, and Climate Change: A Multi-Criteria Composite Index Applied to BRICS Countries",
     "url": "https://doi.org/10.56868/cesi.v2i1.47",
-    "journal": "Climate, Economics &amp; Social Impact",
+    "journal": "Climate, Economics & Social Impact",
     "year": 2026,
     "publishedDate": "2026-12-05",
     "discovered": "2026-12-06",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "journalPriority": false,
-    "id": "A579189d147fa",
-    "title": "The impact of guaranteed income on food security: findings from a randomised controlled trial in Los Angeles, California, USA",
-    "url": "https://doi.org/10.1071/pu26001",
-    "journal": "Public Health Research &amp; Practice",
-    "year": 2026,
-    "publishedDate": "2026-12-04",
-    "discovered": "2026-12-05",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "id": "A69c1547a47e5",
-    "title": "Agricultural data source choice as a dominant control on nitrogen surplus uncertainty",
-    "url": "https://doi.org/10.1038/s41893-026-01992-8",
-    "journal": "Nature Sustainability",
-    "year": 2026,
-    "publishedDate": "2026-11-10",
-    "discovered": "2026-12-03",
-    "journalPriority": true,
-    "status": "出版社记录已发现；留待后续核心阅读与方法结果核验，不计入今日正式文献",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Niaz Muhammad Saqib"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.56868/cesi.v2i1.47",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "能源转型",
+      "气候风险与适应",
+      "政策与分配效应"
+    ]
   },
   {
     "journalPriority": false,
@@ -3798,8 +6348,22 @@
     "year": 2026,
     "publishedDate": "2026-12-02",
     "discovered": "2026-12-02",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Christian Bux",
+      "Mariarosaria Lombardi",
+      "Vera Amicarelli",
+      "Georgiana-Raluca Ladaru",
+      "Erica Varese",
+      "Roberto Leonardo Rana"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1108/ijppm-07-2026-0838",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业"
+    ]
   },
   {
     "journalPriority": false,
@@ -3810,20 +6374,22 @@
     "year": 2026,
     "publishedDate": "2026-11-28",
     "discovered": "2026-11-29",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "journalPriority": false,
-    "id": "Abab1d151c864",
-    "title": "Climate-Smart Agriculture Adoption and Household Food Security among Rice Farmers in Sierra Leone",
-    "url": "https://doi.org/10.9734/ajaees/2026/v44i123058",
-    "journal": "Asian Journal of Agricultural Extension, Economics &amp; Sociology",
-    "year": 2026,
-    "publishedDate": "2026-11-28",
-    "discovered": "2026-11-29",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Abdiaziz Hassan Nur",
+      "Omar Aweis Ali",
+      "Ismail Abdullahi Mohamed",
+      "Abdulakdir Mohamed Hassan",
+      "Md. Faruq Hasan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s43832-026-00484-2",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "气候风险与适应"
+    ]
   },
   {
     "journalPriority": false,
@@ -3834,20 +6400,42 @@
     "year": 2026,
     "publishedDate": "2026-11-28",
     "discovered": "2026-11-29",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Dina S. Ghallab"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1007/s00299-026-04022-1",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "journalPriority": false,
     "id": "A7f8bafd21de7",
     "title": "Determinants of agricultural income in Somalia: the roles of fertilizer use, labor productivity, food inflation, and climate variability",
     "url": "https://doi.org/10.1080/23311932.2026.2766664",
-    "journal": "Cogent Food &amp; Agriculture",
+    "journal": "Cogent Food & Agriculture",
     "year": 2026,
     "publishedDate": "2026-11-27",
     "discovered": "2026-11-28",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Farhia Hassan Mohamed",
+      "Anas Idle Abdirahman",
+      "Abdimalik Mohamed Hassan"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1080/23311932.2026.2766664",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "journalPriority": false,
@@ -3858,8 +6446,19 @@
     "year": 2026,
     "publishedDate": "2026-11-26",
     "discovered": "2026-11-26",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Juan Cristóbal Hernández-Arzaba",
+      "Alba Rocío Muñoz-Madrid",
+      "Sandra Nelly Leyva-Hernández"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.3389/fsufs.2026.1996788",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业"
+    ]
   },
   {
     "journalPriority": false,
@@ -3870,8 +6469,19 @@
     "year": 2026,
     "publishedDate": "2026-11-24",
     "discovered": "2026-11-24",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待获取可核摘要",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Anusha Ramesh",
+      "Mary R. L’Abbe",
+      "Daniel A. Zaltz"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1186/s40795-026-01562-3",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业"
+    ]
   },
   {
     "journalPriority": false,
@@ -3882,8 +6492,18 @@
     "year": 2026,
     "publishedDate": "2026-11-21",
     "discovered": "2026-11-22",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "New Euro Vision: exhibitions, marketing, research s.r.o."
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.66659/6e93kf50",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "journalPriority": false,
@@ -3894,8 +6514,22 @@
     "year": 2026,
     "publishedDate": "2026-11-20",
     "discovered": "2026-11-21",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "J P Nima",
+      "S Angles",
+      "K R Karunakaran",
+      "Ga Dheebakaran",
+      "R Vasanthi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.14719/pst.17002",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "id": "A487a3e752489",
@@ -3906,9 +6540,18 @@
     "publishedDate": "2026-11-18",
     "discovered": "2026-11-20",
     "journalPriority": true,
-    "status": "候选",
+    "status": "书目已核 · 待获取可核摘要",
     "reason": "官方检索记录已定位；出版商全文或摘要访问受限，尚不足以核实方法与结论，暂不收入正式库。",
-    "reviewQueue": "优先核验"
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Jiayi Zhou"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s43016-026-01456-4",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "粮食与农业"
+    ]
   },
   {
     "id": "A9912a73c59a9",
@@ -3919,9 +6562,41 @@
     "publishedDate": "2026-11-20",
     "discovered": "2026-11-20",
     "journalPriority": true,
-    "status": "候选",
+    "status": "书目已核 · 待获取可核摘要",
     "reason": "官方检索记录已定位；出版商全文或摘要访问受限，尚不足以核实方法与结论，暂不收入正式库。",
-    "reviewQueue": "优先核验"
+    "reviewQueue": "优先核验",
+    "authors": [
+      "Pramod K. Singh",
+      "Himangana Gupta",
+      "Julio Díaz-José",
+      "Pamela D. McElwee",
+      "Maria Cristina Tirado",
+      "Francesco Cherubini",
+      "Helena Duchková",
+      "Marcos Llope",
+      "Mariana M. Vale",
+      "Shabana Khan",
+      "Akihiko Ito",
+      "Masakazu Hori",
+      "Siri H. Eriksen",
+      "Lakshmikant Tiwari",
+      "Sui Chian Phang",
+      "Daniel Mason-D’Croz",
+      "Xiyan Xu",
+      "Tiff van Huysen",
+      "Mario Herrero",
+      "Taylor H. Ricketts",
+      "Paula A. Harrison",
+      "Pete Smith"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1016/j.isci.2026.117734",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待获取可核摘要",
+    "indexTopics": [
+      "水资源与灌溉",
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "journalPriority": false,
@@ -3932,8 +6607,20 @@
     "year": 2026,
     "publishedDate": "2026-11-20",
     "discovered": "2026-11-20",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Abdul Samed Muntaka",
+      "Isaac Akurugu Apike",
+      "David Antwi"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.4102/jtscm.v20i0.1410",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "贸易与供应链"
+    ]
   },
   {
     "journalPriority": false,
@@ -3944,8 +6631,19 @@
     "year": 2026,
     "publishedDate": "2026-11-20",
     "discovered": "2026-11-20",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Amirhossein Tohidi",
+      "Flavio Boccia"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1108/jadee-09-2025-0426",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "贸易与供应链"
+    ]
   },
   {
     "journalPriority": false,
@@ -3956,8 +6654,20 @@
     "year": 2026,
     "publishedDate": "2026-11-20",
     "discovered": "2026-11-20",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Astha Agrawal",
+      "Srikant Gupta",
+      "Naveen Virmani"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.1108/fs-01-2026-0027",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "贸易与供应链"
+    ]
   },
   {
     "journalPriority": false,
@@ -3968,20 +6678,18 @@
     "year": 2026,
     "publishedDate": "2026-11-20",
     "discovered": "2026-11-20",
-    "status": "Crossref检索候选·待相关性与官网核验",
-    "reviewQueue": "常规核验"
-  },
-  {
-    "id": "A8d38ee19f03b",
-    "title": "The dual impact of trade on the water–energy–food nexus globally",
-    "url": "https://doi.org/10.1038/s41893-026-01796-w",
-    "journal": "Nature Sustainability",
-    "year": 2026,
-    "discovered": "2026-11-18",
-    "journalPriority": true,
-    "status": "候选",
-    "reason": "已核对Crossref元数据；出版商摘要访问受限，未据题名编写正式结论。",
-    "reviewQueue": "优先核验"
+    "status": "书目已核 · 待内容审读",
+    "reviewQueue": "常规核验",
+    "authors": [
+      "Jahongir Keldibekov"
+    ],
+    "metadataSource": "https://api.crossref.org/works/10.51582/interconf.19-20.11.2026.034",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "书目已核 · 待内容审读",
+    "indexTopics": [
+      "粮食与农业",
+      "气候风险与适应"
+    ]
   },
   {
     "id": "Aae90e3f0216a",
@@ -3992,8 +6700,12 @@
     "publishedDate": "2026-11-17",
     "discovered": "2026-11-18",
     "journalPriority": true,
-    "status": "候选",
+    "status": "登记未列作者",
     "reason": "官方搜索记录标为Editorial；全文访问受限，保留候选，不补写实证结论。",
-    "reviewQueue": "优先核验"
+    "reviewQueue": "优先核验",
+    "authors": [],
+    "metadataSource": "https://api.crossref.org/works/10.1038/s44221-026-00762-2",
+    "metadataChecked": "2026-12-22",
+    "auditStage": "登记未列作者"
   }
 ]
