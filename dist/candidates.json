@@ -1,5 +1,18 @@
 [
   {
+    "batch": "资源纽带",
+    "journalPriority": true,
+    "id": "Aa20984a16a14",
+    "title": "Reframing Data Centers as Strategic Producers: Energy-Data Nexus",
+    "url": "https://doi.org/10.1016/j.apenergy.2026.128618",
+    "journal": "Applied Energy",
+    "year": 2026,
+    "publishedDate": "2026-12-01",
+    "discovered": "2026-12-23",
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "优先核验"
+  },
+  {
     "batch": "灌溉与地下水",
     "journalPriority": false,
     "id": "Aec6c4b59d521",
@@ -788,6 +801,45 @@
     "journal": "Journal of Economics and Technology Research",
     "year": 2024,
     "publishedDate": "2024-07-13",
+    "discovered": "2026-12-23",
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
+  },
+  {
+    "batch": "灌溉与地下水",
+    "journalPriority": false,
+    "id": "Aa43636aef902",
+    "title": "Water Productivity and Deficit Irrigation Strategies for Sustainable Agriculture in Water-Scarce Regions",
+    "url": "https://doi.org/10.59232/rls-v2i1p105",
+    "journal": "DS Reviews of Research in Life Sciences",
+    "year": 2026,
+    "publishedDate": "2026-12-23",
+    "discovered": "2026-12-23",
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
+  },
+  {
+    "batch": "灌溉与地下水",
+    "journalPriority": false,
+    "id": "Ac5f5b0104841",
+    "title": "Corrigendum/Erratum “Critical fluctuations in the arsenic concentration of tube-well water in Nepal: Influences of monsoon and groundwater irrigation” [Heliyon 12, 15, September 2026, Article e45446]",
+    "url": "https://doi.org/10.1016/j.heliyon.2026.e45925",
+    "journal": "Heliyon",
+    "year": 2026,
+    "publishedDate": "2026-12-01",
+    "discovered": "2026-12-23",
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
+  },
+  {
+    "batch": "气候与产量",
+    "journalPriority": false,
+    "id": "Aae3c4c3f3868",
+    "title": "Biotechnology for Climate-Resilient Crop Development",
+    "url": "https://doi.org/10.59232/rls-v2i2p102",
+    "journal": "DS Reviews of Research in Life Sciences",
+    "year": 2026,
+    "publishedDate": "2026-12-23",
     "discovered": "2026-12-23",
     "status": "Crossref检索候选·待相关性与官网核验",
     "reviewQueue": "常规核验"

@@ -1073,6 +1073,21 @@
     "origin": "网站补充核对"
   },
   {
+    "id": "ref-224f62da93b7",
+    "text": "Mitra, A., Balasubramanya, S., & Brouwer, R. (2023). Can cash incentives modify groundwater pumping behaviors? Evidence from an experiment in Punjab. American Journal of Agricultural Economics, 105(3), 861–887. https://doi.org/10.1111/ajae.12340",
+    "author": "Mitra",
+    "year": "2023",
+    "aliases": [
+      "Mitra"
+    ],
+    "url": "https://doi.org/10.1111/ajae.12340",
+    "usedIn": [
+      "chapter-10-section-1"
+    ],
+    "verifiedSource": "https://onlinelibrary.wiley.com/doi/10.1111/ajae.12340",
+    "origin": "网站补充核对"
+  },
+  {
     "id": "ref-8d20bb339d2a",
     "text": "Hirth, L. (2013). The market value of variable renewables. Energy Economics, 38, 218-236. https://doi.org/10.1016/j.eneco.2013.02.004",
     "author": "Hirth",

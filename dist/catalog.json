@@ -8350,5 +8350,50 @@
     "note": "依据摘要整理，未核查全文或复现。",
     "citation": "Brent Clothier (2026). Future options for the food–water–energy nexus. Agricultural & Environmental Letters. https://doi.org/10.1002/ael2.70110",
     "publishedDate": "2026-11-15"
+  },
+  {
+    "id": "L111",
+    "title": "Can cash incentives modify groundwater pumping behaviors? Evidence from an experiment in Punjab",
+    "authors": [
+      "Archisman Mitra",
+      "Soumya Balasubramanya",
+      "Roy Brouwer"
+    ],
+    "year": 2023,
+    "journal": "American Journal of Agricultural Economics",
+    "url": "https://doi.org/10.1111/ajae.12340",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "地下水",
+      "农业用电"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "能源转型",
+      "粮食与农业"
+    ],
+    "families": [
+      "因果识别与政策评估"
+    ],
+    "regions": [
+      "印度"
+    ],
+    "summary": "研究旁遮普邦免费农业用电制度下，以节电奖励和白天供电改变抽水行为的政策组合。",
+    "abstract": {
+      "text": "研究结合农户调查与供电线路数据，考察未使用电力配额现金奖励。参与者自报灌溉时长下降，线路电耗结果方向一致，水稻单产未见显著变化。结果针对组合干预，不能直接解释为含水层储量恢复。",
+      "kind": "中文概述",
+      "source": "https://onlinelibrary.wiley.com/doi/10.1111/ajae.12340"
+    },
+    "analysis": {
+      "background": "免费电力降低抽水私人边际成本，直接提高电价面临实施阻力。研究考察节约奖励能否改变资源使用的机会成本。",
+      "methods": "使用横截面农户调查，以工具变量处理自愿参保，并以合成控制比较试点供电线路电耗。两层分析样本和结局不同。",
+      "conclusions": "自报抽水时长与试点线路电耗下降，水稻单产未见显著变化。计量安装、奖励与白天供电的作用不能全部分别识别。",
+      "implications": "Nexus政策评价应同时跟踪电量、抽水、产出及长期地下水状态；短期行为变化不能替代资源存量证据。"
+    },
+    "status": "已核对出版商全文第6节与研究设计；未运行代码",
+    "added": "2026-12-23"
   }
 ]
