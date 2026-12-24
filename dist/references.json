@@ -1088,6 +1088,21 @@
     "origin": "网站补充核对"
   },
   {
+    "id": "ref-5ef6a75219be",
+    "text": "Arrow, K. J., Chenery, H. B., Minhas, B. S., & Solow, R. M. (1961). Capital-labor substitution and economic efficiency. The Review of Economics and Statistics, 43(3), 225–250. https://doi.org/10.2307/1927286",
+    "author": "Arrow",
+    "year": "1961",
+    "aliases": [
+      "Arrow"
+    ],
+    "url": "https://doi.org/10.2307/1927286",
+    "usedIn": [
+      "chapter-10-section-2"
+    ],
+    "verifiedSource": "https://doi.org/10.2307/1927286",
+    "origin": "网站补充核对"
+  },
+  {
     "id": "ref-8d20bb339d2a",
     "text": "Hirth, L. (2013). The market value of variable renewables. Energy Economics, 38, 218-236. https://doi.org/10.1016/j.eneco.2013.02.004",
     "author": "Hirth",
@@ -1269,6 +1284,21 @@
       "chapter-9-section-6"
     ],
     "verifiedSource": "https://www.fao.org/gaez/en",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-c70ca6dc4a42",
+    "text": "Rutherford, T. F. (1995, December). Constant elasticity of substitution functions: Some hints and useful formulae. GAMS General Equilibrium Workshop. https://www.gams.com/latest/docs/UG_MPSGE_CES.html",
+    "author": "Rutherford",
+    "year": "1995",
+    "aliases": [
+      "Rutherford"
+    ],
+    "url": "https://www.gams.com/latest/docs/UG_MPSGE_CES.html",
+    "usedIn": [
+      "chapter-10-section-2"
+    ],
+    "verifiedSource": "https://www.gams.com/latest/docs/UG_MPSGE_CES.html",
     "origin": "网站补充核对"
   }
 ]

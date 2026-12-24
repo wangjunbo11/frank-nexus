@@ -289,5 +289,31 @@
     "usedIn": [],
     "verifiedSource": "https://onlinelibrary.wiley.com/doi/10.1111/ajae.12340",
     "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-5ef6a75219be",
+    "text": "Arrow, K. J., Chenery, H. B., Minhas, B. S., & Solow, R. M. (1961). Capital-labor substitution and economic efficiency. The Review of Economics and Statistics, 43(3), 225–250. https://doi.org/10.2307/1927286",
+    "author": "Arrow",
+    "year": "1961",
+    "aliases": [
+      "Arrow"
+    ],
+    "url": "https://doi.org/10.2307/1927286",
+    "usedIn": [],
+    "verifiedSource": "https://doi.org/10.2307/1927286",
+    "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-c70ca6dc4a42",
+    "text": "Rutherford, T. F. (1995, December). Constant elasticity of substitution functions: Some hints and useful formulae. GAMS General Equilibrium Workshop. https://www.gams.com/latest/docs/UG_MPSGE_CES.html",
+    "author": "Rutherford",
+    "year": "1995",
+    "aliases": [
+      "Rutherford"
+    ],
+    "url": "https://www.gams.com/latest/docs/UG_MPSGE_CES.html",
+    "usedIn": [],
+    "verifiedSource": "https://www.gams.com/latest/docs/UG_MPSGE_CES.html",
+    "origin": "网站补充核对"
   }
 ]
