@@ -8471,5 +8471,50 @@
     ],
     "status": "书目及作者回顾已核；公式据GAMS技术文档整理，原文表格未全部复核",
     "added": "2026-12-24"
+  },
+  {
+    "id": "L113",
+    "title": "Efficient irrigation and water conservation: Evidence from South India",
+    "authors": [
+      "Ram Fishman",
+      "Xavier Giné",
+      "Hanan G. Jacoby"
+    ],
+    "year": 2023,
+    "journal": "Journal of Development Economics",
+    "url": "https://doi.org/10.1016/j.jdeveco.2023.103051",
+    "categories": [
+      "前沿文献"
+    ],
+    "tags": [
+      "Nexus",
+      "地下水",
+      "滴灌",
+      "资源反弹"
+    ],
+    "themes": [
+      "水资源与灌溉",
+      "粮食与农业"
+    ],
+    "families": [
+      "因果识别与政策评估"
+    ],
+    "regions": [
+      "印度"
+    ],
+    "summary": "印度安得拉邦随机实验表明，滴灌推广带来的生产收益和资源保护结果需要分别评价。",
+    "abstract": {
+      "text": "研究通过印度安得拉邦的随机对照实验评价小农滴灌的生产与节水收益。出版商摘要及亮点报告，抽水未见差异，农业电力配给构成约束；获得滴灌机会的农户调整作物、提高经营利润并出售水。结论针对当地制度条件，不是所有滴灌技术的普遍效果。",
+      "kind": "中文概述",
+      "source": "https://www.sciencedirect.com/science/article/abs/pii/S0304387823000068"
+    },
+    "analysis": {
+      "background": "高效灌溉常被视为兼顾增产增收与地下水保护的技术方案，实际结果还取决于采用后的生产调整。",
+      "methods": "在印度安得拉邦开展随机实验，比较滴灌推广后的生产、抽水及水资源交易；本条据正式发表摘要与亮点整理，未复核全部回归表。",
+      "conclusions": "出版商报告抽水活动未见差异，电力配给构成约束；作物调整、经营利润和售水行为发生变化。不能由此推断所有地区耗水或含水层存量的变化。",
+      "implications": "政策评价应同时观察技术采用、生产规模、跨主体水交易与资源总量。田间工程效率与流域真实节水属于不同评价层次。"
+    },
+    "status": "正式发表书目、出版商摘要及亮点已核；未复现",
+    "added": "2026-12-28"
   }
 ]

@@ -315,5 +315,18 @@
     "usedIn": [],
     "verifiedSource": "https://www.gams.com/latest/docs/UG_MPSGE_CES.html",
     "origin": "网站补充核对"
+  },
+  {
+    "id": "ref-27c85525be61",
+    "text": "Fishman, R., Giné, X., & Jacoby, H. G. (2023). Efficient irrigation and water conservation: Evidence from South India. Journal of Development Economics, 162, Article 103051. https://doi.org/10.1016/j.jdeveco.2023.103051",
+    "author": "Fishman",
+    "year": "2023",
+    "aliases": [
+      "Fishman"
+    ],
+    "url": "https://doi.org/10.1016/j.jdeveco.2023.103051",
+    "usedIn": [],
+    "verifiedSource": "https://www.sciencedirect.com/science/article/abs/pii/S0304387823000068",
+    "origin": "网站补充核对"
   }
 ]

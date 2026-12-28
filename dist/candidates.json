@@ -143,6 +143,32 @@
     "reviewQueue": "常规核验"
   },
   {
+    "batch": "粮食与气候",
+    "journalPriority": false,
+    "id": "A77af5bcfa186",
+    "title": "Climate-informed timely planting in rainfed systems for supporting sustainable food security in sub-Saharan Africa",
+    "url": "https://doi.org/10.1016/j.cliser.2026.100750",
+    "journal": "Climate Services",
+    "year": 2026,
+    "publishedDate": "2026-12-01",
+    "discovered": "2026-12-28",
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
+  },
+  {
+    "batch": "政策评估",
+    "journalPriority": false,
+    "id": "Adc2ec5b8b189",
+    "title": "From Policy to Practice: Agricultural Insurance and Adoption of Climate-Smart Agricultural Practices: The Case of Abia State Cooperatives Support Scheme in Nigeria",
+    "url": "https://doi.org/10.15316/selcukjafsci.1912735",
+    "journal": "Selcuk Journal of Agriculture and Food Sciences",
+    "year": 2026,
+    "publishedDate": "2026-12-25",
+    "discovered": "2026-12-28",
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
+  },
+  {
     "batch": "历年回溯",
     "journalPriority": true,
     "id": "A1df79a88ff55",
