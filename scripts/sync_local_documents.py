@@ -2,7 +2,7 @@
 Reads originals without modifying them. No network calls or guessed references.
 """
 from pathlib import Path
-import argparse,datetime,hashlib,json,re,unicodedata,zipfile
+import argparse,datetime,hashlib,json,re,unicodedata,zipfile,os
 import xml.etree.ElementTree as E
 ROOT=Path(__file__).resolve().parents[1];DIST=ROOT/'dist'
 NS={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main'};W='{'+NS['w']+'}'
@@ -112,15 +112,33 @@ def import_review(path,supplements=None):
  audit={'source':path.name,'referenceCount':len(refs),'linkedReferences':sum(bool(r['usedIn']) for r in refs),'ambiguous':ambiguous,'unmatched':unmatched,'unlinkedReferenceIds':[r['id'] for r in refs if not r['usedIn']]}
  return parts,refs,audit
 
+SOURCE_SUFFIXES={'.docx','.xlsx','.pdf','.csv','.dta','.do'}
+def source_path_allowed(path,source_root):
+ try: rel=path.relative_to(source_root)
+ except ValueError:return False
+ if any(part.startswith(('.', '~$')) for part in rel.parts):return False
+ if ROOT==path or ROOT in path.parents:return False
+ for parent in path.parents:
+  if parent==source_root:break
+  if (parent/'.git').exists() or ((parent/'dist/catalog.json').is_file() and (parent/'scripts/build_pages.py').is_file()):return False
+ return True
+
+def iter_source_files(source_root):
+ for directory,dirs,names in os.walk(source_root,followlinks=False):
+  directory=Path(directory)
+  dirs[:]=sorted(name for name in dirs if not (directory/name).is_symlink() and source_path_allowed(directory/name,source_root))
+  for name in sorted(names):
+   path=directory/name
+   if path.suffix.lower() in SOURCE_SUFFIXES and not path.is_symlink() and source_path_allowed(path,source_root) and path.is_file():yield path
+
 def sync(source_root,force=False):
  private=ROOT/'.local';private.mkdir(mode=0o700,exist_ok=True)
  state_path=private/'source-state.json';old=json.loads(state_path.read_text()) if state_path.exists() else {'files':{}}
  files={}
- for p in sorted(source_root.rglob('*')):
-  if not p.is_file() or ROOT in p.parents or p.name.startswith('~$') or p.suffix.lower() not in ['.docx','.xlsx','.pdf','.csv','.dta','.do']:continue
+ for p in iter_source_files(source_root):
   st=p.stat();files[str(p.relative_to(source_root))]={'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'size':st.st_size,'mtimeNs':st.st_mtime_ns}
  changed=[k for k,v in files.items() if old.get('files',{}).get(k,{}).get('sha256')!=v['sha256']]
- removed=[k for k in old.get('files',{}) if k not in files]
+ removed=[k for k in old.get('files',{}) if k not in files and source_path_allowed(source_root/k,source_root)]
  name='Nexus研究.docx'
  supplement_path=ROOT/'config/review-reference-supplements.json'
  supplement_hash=hashlib.sha256(supplement_path.read_bytes()).hexdigest() if supplement_path.exists() else ''
@@ -131,7 +149,7 @@ def sync(source_root,force=False):
   for filename,obj in [('reviews.json',parts),('references.json',refs)]:
    (DIST/filename).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
  # Keep non-review changes pending until the scheduled agent has reconciled them.
- pending=sorted(set(old.get('pendingFiles',[])+[k for k in changed if k!=name]))
+ pending=sorted(k for k in set(old.get('pendingFiles',[])+[k for k in changed if k!=name]) if source_path_allowed(source_root/k,source_root))
  state={'referenceSupplementHash':supplement_hash,'sourceRootLabel':source_root.name,'files':files,'pendingFiles':pending,'removedFiles':removed}
  state_path.write_text(json.dumps(state,ensure_ascii=False,indent=2)+'\n')
  print(json.dumps({'changed':changed,'pending':pending,'removed':removed},ensure_ascii=False))

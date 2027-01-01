@@ -12531,5 +12531,31 @@
     "metadataSource": "https://api.crossref.org/works/10.1038/s44221-026-00762-2",
     "metadataChecked": "2026-12-22",
     "auditStage": "登记未列作者"
+  },
+  {
+    "batch": "粮食与气候",
+    "journalPriority": false,
+    "id": "A4673e2a01b25",
+    "title": "Climate Change and Global Economic Performance: Agricultural Productivity, Energy Costs, and Food Security in the United States and Mexico",
+    "url": "https://doi.org/10.9734/ijecc/2027/v17i15868",
+    "journal": "International Journal of Environment and Climate Change",
+    "year": 2027,
+    "publishedDate": "2027-01-01",
+    "discovered": "2027-01-01",
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
+  },
+  {
+    "batch": "气候与产量",
+    "journalPriority": false,
+    "id": "Aaad2207774e1",
+    "title": "Understanding Assam’s Crop Productivity Dynamics: Climate Variations and Predictive Insights",
+    "url": "https://doi.org/10.4038/jas.v22i1.11941",
+    "journal": "Journal of Agricultural Sciences – Sri Lanka",
+    "year": 2027,
+    "publishedDate": "2027-01-01",
+    "discovered": "2027-01-01",
+    "status": "Crossref检索候选·待相关性与官网核验",
+    "reviewQueue": "常规核验"
   }
 ]

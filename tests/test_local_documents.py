@@ -59,3 +59,23 @@ class ReviewImportTests(unittest.TestCase):
   a,b,c=self.parse(self.source('Comparison (Li et al., 2026).',refs,True))
   self.assertEqual(c['linkedReferences'],0);self.assertEqual(len(c['ambiguous']),1)
 if __name__=='__main__':unittest.main()
+
+class SourceScanTests(unittest.TestCase):
+ def test_skip_private_generated_and_symlinked_sources(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   root=pathlib.Path(tmp)
+   for name in ['Nexus研究.docx','方法/来源.pdf','.nexus-private-backups/旧稿.docx','~$Nexus研究.docx','project/.local/private.csv','project/dist/data.csv']:
+    p=root/name;p.parent.mkdir(parents=True,exist_ok=True);p.write_text('fixture')
+   (root/'project/.git').mkdir()
+   (root/'link.pdf').symlink_to(root/'方法/来源.pdf')
+   found={str(p.relative_to(root)) for p in sync.iter_source_files(root)}
+   self.assertEqual(found,{'Nexus研究.docx','方法/来源.pdf'})
+ def test_skip_exported_website_without_git_metadata(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   root=pathlib.Path(tmp);site=root/'archive'
+   (site/'dist').mkdir(parents=True);(site/'scripts').mkdir()
+   (site/'dist/catalog.json').write_text('[]');(site/'scripts/build_pages.py').touch()
+   (site/'data.csv').write_text('private')
+   self.assertEqual(list(sync.iter_source_files(root)),[])
+   self.assertFalse(sync.source_path_allowed(root/'.nexus-private-backups/old.docx',root))
+   self.assertTrue(sync.source_path_allowed(root/'方法/removed.pdf',root))
